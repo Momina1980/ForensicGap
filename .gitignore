@@ -1,0 +1,33 @@
+# Executables and compiled files
+*.exe
+*.dll
+*.obj
+*.pdb
+*.lib
+build/
+.vs/
+
+# Python temporary files
+__pycache__/
+*.pyc
+.venv/
+
+# Malware and sensitive forensic evidence
+*.zip
+*.7z
+*.rar
+*.dmp
+*.evtx
+*.vmem
+*.vmdk
+*.vdi
+*.E01
+raw_evidence/
+malware_samples/
+
+# Credentials
+.env
+*.key
+
+# Temporary files
+*.tmp
