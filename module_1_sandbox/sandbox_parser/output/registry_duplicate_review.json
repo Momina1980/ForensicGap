@@ -1,0 +1,32 @@
+{
+    "original_observations": 30,
+    "distinct_fingerprints": 23,
+    "repeated_groups": [
+        [
+            "AR-REG-001",
+            "AR-REG-027"
+        ],
+        [
+            "AR-REG-002",
+            "AR-REG-028"
+        ],
+        [
+            "AR-REG-003",
+            "AR-REG-029"
+        ],
+        [
+            "AR-REG-004",
+            "AR-REG-030"
+        ],
+        [
+            "AR-REG-005",
+            "AR-REG-006",
+            "AR-REG-007"
+        ],
+        [
+            "AR-REG-009",
+            "AR-REG-010"
+        ]
+    ],
+    "original_evidence_preserved": true
+}

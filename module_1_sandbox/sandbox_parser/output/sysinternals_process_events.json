@@ -1,0 +1,384 @@
+[
+    {
+        "event_id": "SYS_PROC_001",
+        "analysis_id": "SYS_ANYRUN_001",
+        "evidence_source": "anyrun",
+        "category": "process",
+        "action": "process_execution_reported",
+        "target": "SysInternals[1].exe",
+        "timestamp_utc": null,
+        "relative_time_ms": 0,
+        "process_name": "SysInternals[1].exe",
+        "process_id": null,
+        "parent_process_id": null,
+        "observation_type": "artifact_metadata",
+        "source_file": "anyrun/logs/ANYRUN_Process_Information.txt",
+        "source_locator": "Process information header",
+        "details": {
+            "version": "2.0.0.1",
+            "description": "SysInternals Suite Downloader",
+            "username": "admin",
+            "command_line": "\"C:\\Users\\admin\\AppData\\Local\\Temp\\SysInternals[1].exe\"",
+            "reported_threat_score": 100,
+            "pid_available_in_source": false
+        },
+        "feature_ids": []
+    },
+    {
+        "event_id": "SYS_BEH_001",
+        "analysis_id": "SYS_ANYRUN_001",
+        "evidence_source": "anyrun",
+        "category": "behavioral_indicator",
+        "action": "sandbox_behavior_reported",
+        "target": "XORed URL has been found (YARA)",
+        "timestamp_utc": null,
+        "relative_time_ms": null,
+        "process_name": "SysInternals[1].exe",
+        "process_id": null,
+        "parent_process_id": null,
+        "observation_type": "behavioral_indicator",
+        "source_file": "anyrun/logs/ANYRUN_Process_Information.txt",
+        "source_locator": "Lines 23",
+        "details": {
+            "reported_severities": [
+                "malicious"
+            ],
+            "mitre_techniques": [],
+            "report_occurrences": 1,
+            "mapping_source": "ANY.RUN"
+        },
+        "feature_ids": []
+    },
+    {
+        "event_id": "SYS_BEH_002",
+        "analysis_id": "SYS_ANYRUN_001",
+        "evidence_source": "anyrun",
+        "category": "behavioral_indicator",
+        "action": "sandbox_behavior_reported",
+        "target": "Starts CMD.EXE for commands execution",
+        "timestamp_utc": null,
+        "relative_time_ms": null,
+        "process_name": "SysInternals[1].exe",
+        "process_id": null,
+        "parent_process_id": null,
+        "observation_type": "behavioral_indicator",
+        "source_file": "anyrun/logs/ANYRUN_Process_Information.txt",
+        "source_locator": "Lines 27",
+        "details": {
+            "reported_severities": [
+                "suspicious"
+            ],
+            "mitre_techniques": [
+                {
+                    "technique_id": "T1059.003",
+                    "technique_name": "Windows Command Shell"
+                }
+            ],
+            "report_occurrences": 1,
+            "mapping_source": "ANY.RUN"
+        },
+        "feature_ids": []
+    },
+    {
+        "event_id": "SYS_BEH_003",
+        "analysis_id": "SYS_ANYRUN_001",
+        "evidence_source": "anyrun",
+        "category": "behavioral_indicator",
+        "action": "sandbox_behavior_reported",
+        "target": "Checks Windows Trust Settings",
+        "timestamp_utc": null,
+        "relative_time_ms": null,
+        "process_name": "SysInternals[1].exe",
+        "process_id": null,
+        "parent_process_id": null,
+        "observation_type": "behavioral_indicator",
+        "source_file": "anyrun/logs/ANYRUN_Process_Information.txt",
+        "source_locator": "Lines 29",
+        "details": {
+            "reported_severities": [
+                "suspicious"
+            ],
+            "mitre_techniques": [
+                {
+                    "technique_id": "T1012",
+                    "technique_name": "Query Registry"
+                }
+            ],
+            "report_occurrences": 1,
+            "mapping_source": "ANY.RUN"
+        },
+        "feature_ids": []
+    },
+    {
+        "event_id": "SYS_BEH_004",
+        "analysis_id": "SYS_ANYRUN_001",
+        "evidence_source": "anyrun",
+        "category": "behavioral_indicator",
+        "action": "sandbox_behavior_reported",
+        "target": "Reads security settings of Internet Explorer",
+        "timestamp_utc": null,
+        "relative_time_ms": null,
+        "process_name": "SysInternals[1].exe",
+        "process_id": null,
+        "parent_process_id": null,
+        "observation_type": "behavioral_indicator",
+        "source_file": "anyrun/logs/ANYRUN_Process_Information.txt",
+        "source_locator": "Lines 30",
+        "details": {
+            "reported_severities": [
+                "suspicious"
+            ],
+            "mitre_techniques": [
+                {
+                    "technique_id": "T1012",
+                    "technique_name": "Query Registry"
+                }
+            ],
+            "report_occurrences": 1,
+            "mapping_source": "ANY.RUN"
+        },
+        "feature_ids": []
+    },
+    {
+        "event_id": "SYS_BEH_005",
+        "analysis_id": "SYS_ANYRUN_001",
+        "evidence_source": "anyrun",
+        "category": "behavioral_indicator",
+        "action": "sandbox_behavior_reported",
+        "target": "Process checks computer location settings",
+        "timestamp_utc": null,
+        "relative_time_ms": null,
+        "process_name": "SysInternals[1].exe",
+        "process_id": null,
+        "parent_process_id": null,
+        "observation_type": "behavioral_indicator",
+        "source_file": "anyrun/logs/ANYRUN_Process_Information.txt",
+        "source_locator": "Lines 34",
+        "details": {
+            "reported_severities": [
+                "informational"
+            ],
+            "mitre_techniques": [
+                {
+                    "technique_id": "T1614",
+                    "technique_name": "System Location Discovery"
+                }
+            ],
+            "report_occurrences": 1,
+            "mapping_source": "ANY.RUN"
+        },
+        "feature_ids": []
+    },
+    {
+        "event_id": "SYS_BEH_006",
+        "analysis_id": "SYS_ANYRUN_001",
+        "evidence_source": "anyrun",
+        "category": "behavioral_indicator",
+        "action": "sandbox_behavior_reported",
+        "target": "The process uses the downloaded file",
+        "timestamp_utc": null,
+        "relative_time_ms": null,
+        "process_name": "SysInternals[1].exe",
+        "process_id": null,
+        "parent_process_id": null,
+        "observation_type": "behavioral_indicator",
+        "source_file": "anyrun/logs/ANYRUN_Process_Information.txt",
+        "source_locator": "Lines 35",
+        "details": {
+            "reported_severities": [
+                "informational"
+            ],
+            "mitre_techniques": [],
+            "report_occurrences": 1,
+            "mapping_source": "ANY.RUN"
+        },
+        "feature_ids": []
+    },
+    {
+        "event_id": "SYS_BEH_007",
+        "analysis_id": "SYS_ANYRUN_001",
+        "evidence_source": "anyrun",
+        "category": "behavioral_indicator",
+        "action": "sandbox_behavior_reported",
+        "target": "Creates files or folders in the user directory",
+        "timestamp_utc": null,
+        "relative_time_ms": null,
+        "process_name": "SysInternals[1].exe",
+        "process_id": null,
+        "parent_process_id": null,
+        "observation_type": "behavioral_indicator",
+        "source_file": "anyrun/logs/ANYRUN_Process_Information.txt",
+        "source_locator": "Lines 36",
+        "details": {
+            "reported_severities": [
+                "informational"
+            ],
+            "mitre_techniques": [],
+            "report_occurrences": 1,
+            "mapping_source": "ANY.RUN"
+        },
+        "feature_ids": []
+    },
+    {
+        "event_id": "SYS_BEH_008",
+        "analysis_id": "SYS_ANYRUN_001",
+        "evidence_source": "anyrun",
+        "category": "behavioral_indicator",
+        "action": "sandbox_behavior_reported",
+        "target": "Reads the software policy settings",
+        "timestamp_utc": null,
+        "relative_time_ms": null,
+        "process_name": "SysInternals[1].exe",
+        "process_id": null,
+        "parent_process_id": null,
+        "observation_type": "behavioral_indicator",
+        "source_file": "anyrun/logs/ANYRUN_Process_Information.txt",
+        "source_locator": "Lines 38",
+        "details": {
+            "reported_severities": [
+                "informational"
+            ],
+            "mitre_techniques": [
+                {
+                    "technique_id": "T1012",
+                    "technique_name": "Query Registry"
+                }
+            ],
+            "report_occurrences": 1,
+            "mapping_source": "ANY.RUN"
+        },
+        "feature_ids": []
+    },
+    {
+        "event_id": "SYS_BEH_009",
+        "analysis_id": "SYS_ANYRUN_001",
+        "evidence_source": "anyrun",
+        "category": "behavioral_indicator",
+        "action": "sandbox_behavior_reported",
+        "target": "Reads the machine GUID from the registry",
+        "timestamp_utc": null,
+        "relative_time_ms": null,
+        "process_name": "SysInternals[1].exe",
+        "process_id": null,
+        "parent_process_id": null,
+        "observation_type": "behavioral_indicator",
+        "source_file": "anyrun/logs/ANYRUN_Process_Information.txt",
+        "source_locator": "Lines 39, 44",
+        "details": {
+            "reported_severities": [
+                "informational"
+            ],
+            "mitre_techniques": [
+                {
+                    "technique_id": "T1012",
+                    "technique_name": "Query Registry"
+                },
+                {
+                    "technique_id": "T1082",
+                    "technique_name": "System Information Discovery"
+                }
+            ],
+            "report_occurrences": 2,
+            "mapping_source": "ANY.RUN"
+        },
+        "feature_ids": []
+    },
+    {
+        "event_id": "SYS_BEH_010",
+        "analysis_id": "SYS_ANYRUN_001",
+        "evidence_source": "anyrun",
+        "category": "behavioral_indicator",
+        "action": "sandbox_behavior_reported",
+        "target": "Checks proxy server information",
+        "timestamp_utc": null,
+        "relative_time_ms": null,
+        "process_name": "SysInternals[1].exe",
+        "process_id": null,
+        "parent_process_id": null,
+        "observation_type": "behavioral_indicator",
+        "source_file": "anyrun/logs/ANYRUN_Process_Information.txt",
+        "source_locator": "Lines 40",
+        "details": {
+            "reported_severities": [
+                "informational"
+            ],
+            "mitre_techniques": [
+                {
+                    "technique_id": "T1012",
+                    "technique_name": "Query Registry"
+                }
+            ],
+            "report_occurrences": 1,
+            "mapping_source": "ANY.RUN"
+        },
+        "feature_ids": []
+    },
+    {
+        "event_id": "SYS_BEH_011",
+        "analysis_id": "SYS_ANYRUN_001",
+        "evidence_source": "anyrun",
+        "category": "behavioral_indicator",
+        "action": "sandbox_behavior_reported",
+        "target": "Reads the computer name",
+        "timestamp_utc": null,
+        "relative_time_ms": null,
+        "process_name": "SysInternals[1].exe",
+        "process_id": null,
+        "parent_process_id": null,
+        "observation_type": "behavioral_indicator",
+        "source_file": "anyrun/logs/ANYRUN_Process_Information.txt",
+        "source_locator": "Lines 41, 45",
+        "details": {
+            "reported_severities": [
+                "informational"
+            ],
+            "mitre_techniques": [
+                {
+                    "technique_id": "T1012",
+                    "technique_name": "Query Registry"
+                },
+                {
+                    "technique_id": "T1082",
+                    "technique_name": "System Information Discovery"
+                }
+            ],
+            "report_occurrences": 2,
+            "mapping_source": "ANY.RUN"
+        },
+        "feature_ids": []
+    },
+    {
+        "event_id": "SYS_BEH_012",
+        "analysis_id": "SYS_ANYRUN_001",
+        "evidence_source": "anyrun",
+        "category": "behavioral_indicator",
+        "action": "sandbox_behavior_reported",
+        "target": "Checks supported languages",
+        "timestamp_utc": null,
+        "relative_time_ms": null,
+        "process_name": "SysInternals[1].exe",
+        "process_id": null,
+        "parent_process_id": null,
+        "observation_type": "behavioral_indicator",
+        "source_file": "anyrun/logs/ANYRUN_Process_Information.txt",
+        "source_locator": "Lines 42, 46",
+        "details": {
+            "reported_severities": [
+                "informational"
+            ],
+            "mitre_techniques": [
+                {
+                    "technique_id": "T1012",
+                    "technique_name": "Query Registry"
+                },
+                {
+                    "technique_id": "T1082",
+                    "technique_name": "System Information Discovery"
+                }
+            ],
+            "report_occurrences": 2,
+            "mapping_source": "ANY.RUN"
+        },
+        "feature_ids": []
+    }
+]

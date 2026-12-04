@@ -1,0 +1,65 @@
+[
+  {
+    "event_id": "SYS_REG_001",
+    "analysis_id": "SYS_ANYRUN_001",
+    "evidence_source": "anyrun",
+    "category": "registry",
+    "action": "write",
+    "target": "HKEY_CURRENT_USER\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Internet Settings\\5.0\\Cache\\Content",
+    "relative_time_ms": 4903,
+    "process_name": null,
+    "process_id": null,
+    "observation_type": "direct_event",
+    "source_file": "anyrun/logs/ANYRUN_Registry_Events.txt",
+    "source_locator": "lines 5-9",
+    "details": {
+      "value_name": "CachePrefix",
+      "value_data": "(value not set)",
+      "raw_record": "+4903 ms\nwrite\nCachePrefix\nHKEY_CURRENT_USER\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Internet Settings\\5.0\\Cache\\Content\n(value not set)",
+      "process_attribution": "unknown"
+    },
+    "feature_ids": []
+  },
+  {
+    "event_id": "SYS_REG_002",
+    "analysis_id": "SYS_ANYRUN_001",
+    "evidence_source": "anyrun",
+    "category": "registry",
+    "action": "write",
+    "target": "HKEY_CURRENT_USER\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Internet Settings\\5.0\\Cache\\Cookies",
+    "relative_time_ms": 4903,
+    "process_name": null,
+    "process_id": null,
+    "observation_type": "direct_event",
+    "source_file": "anyrun/logs/ANYRUN_Registry_Events.txt",
+    "source_locator": "lines 10-14",
+    "details": {
+      "value_name": "CachePrefix",
+      "value_data": "Cookie:",
+      "raw_record": "+4903 ms\nwrite\nCachePrefix\nHKEY_CURRENT_USER\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Internet Settings\\5.0\\Cache\\Cookies\nCookie:",
+      "process_attribution": "unknown"
+    },
+    "feature_ids": []
+  },
+  {
+    "event_id": "SYS_REG_003",
+    "analysis_id": "SYS_ANYRUN_001",
+    "evidence_source": "anyrun",
+    "category": "registry",
+    "action": "write",
+    "target": "HKEY_CURRENT_USER\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Internet Settings\\5.0\\Cache\\History",
+    "relative_time_ms": 4903,
+    "process_name": null,
+    "process_id": null,
+    "observation_type": "direct_event",
+    "source_file": "anyrun/logs/ANYRUN_Registry_Events.txt",
+    "source_locator": "lines 15-19",
+    "details": {
+      "value_name": "CachePrefix",
+      "value_data": "Visited:",
+      "raw_record": "+4903 ms\nwrite\nCachePrefix\nHKEY_CURRENT_USER\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Internet Settings\\5.0\\Cache\\History\nVisited:",
+      "process_attribution": "unknown"
+    },
+    "feature_ids": []
+  }
+]

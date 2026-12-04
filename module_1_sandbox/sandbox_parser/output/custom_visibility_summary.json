@@ -1,0 +1,340 @@
+{
+    "case_id": "FG_CUSTOM_001",
+    "assessment_type": "preliminary_sandbox_visibility",
+    "total_planned_features": 25,
+    "ground_truth_feature_count": 20,
+    "status_counts": {
+        "directly_supported": 4,
+        "insufficient_evidence": 4,
+        "indirectly_supported": 9,
+        "outside_current_scope": 4,
+        "partially_supported": 4
+    },
+    "limitations": [
+        "Feature associations are not automatic confirmations.",
+        "Repeated observations may exist.",
+        "Ground truth refers to the ANY.RUN run only.",
+        "Sandbox runs have different environments.",
+        "Missing observations do not establish absence.",
+        "Final cross-source verification requires endpoint evidence."
+    ],
+    "features": [
+        {
+            "feature_id": "F01",
+            "description": "Process execution",
+            "ground_truth_records": 2,
+            "anyrun_observations": 1,
+            "triage_observations": 1,
+            "status": "directly_supported",
+            "reason": "Executable process observed.",
+            "supporting_event_ids": [
+                "AR-PROC-2932",
+                "TR-W10-001"
+            ]
+        },
+        {
+            "feature_id": "F02",
+            "description": "Child process creation",
+            "ground_truth_records": 3,
+            "anyrun_observations": 1,
+            "triage_observations": 0,
+            "status": "directly_supported",
+            "reason": "Calculator and reported parent relationship observed.",
+            "supporting_event_ids": [
+                "AR-PROC-5944"
+            ]
+        },
+        {
+            "feature_id": "F03",
+            "description": "Directory creation",
+            "ground_truth_records": 1,
+            "anyrun_observations": 0,
+            "triage_observations": 0,
+            "status": "insufficient_evidence",
+            "reason": "No mapped observation in the collected sources.",
+            "supporting_event_ids": []
+        },
+        {
+            "feature_id": "F04",
+            "description": "File creation",
+            "ground_truth_records": 1,
+            "anyrun_observations": 1,
+            "triage_observations": 1,
+            "status": "indirectly_supported",
+            "reason": "Associated artifacts observed; the complete programmed operation is not independently established.",
+            "supporting_event_ids": [
+                "AR-FS-002",
+                "TR-W10-010"
+            ]
+        },
+        {
+            "feature_id": "F05",
+            "description": "File reading",
+            "ground_truth_records": 1,
+            "anyrun_observations": 0,
+            "triage_observations": 0,
+            "status": "insufficient_evidence",
+            "reason": "No mapped observation in the collected sources.",
+            "supporting_event_ids": []
+        },
+        {
+            "feature_id": "F06",
+            "description": "File modification",
+            "ground_truth_records": 1,
+            "anyrun_observations": 1,
+            "triage_observations": 1,
+            "status": "indirectly_supported",
+            "reason": "Associated artifacts observed; the complete programmed operation is not independently established.",
+            "supporting_event_ids": [
+                "AR-FS-002",
+                "TR-W10-010"
+            ]
+        },
+        {
+            "feature_id": "F07",
+            "description": "File copying",
+            "ground_truth_records": 1,
+            "anyrun_observations": 2,
+            "triage_observations": 0,
+            "status": "indirectly_supported",
+            "reason": "Associated artifacts observed; the complete programmed operation is not independently established.",
+            "supporting_event_ids": [
+                "AR-FS-003",
+                "AR-DROP-002"
+            ]
+        },
+        {
+            "feature_id": "F08",
+            "description": "File renaming",
+            "ground_truth_records": 1,
+            "anyrun_observations": 1,
+            "triage_observations": 0,
+            "status": "indirectly_supported",
+            "reason": "Associated artifacts observed; the complete programmed operation is not independently established.",
+            "supporting_event_ids": [
+                "AR-FS-004"
+            ]
+        },
+        {
+            "feature_id": "F09",
+            "description": "File deletion",
+            "ground_truth_records": 2,
+            "anyrun_observations": 2,
+            "triage_observations": 1,
+            "status": "indirectly_supported",
+            "reason": "Associated artifacts observed; the complete programmed operation is not independently established.",
+            "supporting_event_ids": [
+                "AR-FS-005",
+                "AR-DROP-005",
+                "TR-W10-009"
+            ]
+        },
+        {
+            "feature_id": "F10",
+            "description": "Registry key creation",
+            "ground_truth_records": 1,
+            "anyrun_observations": 6,
+            "triage_observations": 0,
+            "status": "indirectly_supported",
+            "reason": "Associated artifacts observed; the complete programmed operation is not independently established.",
+            "supporting_event_ids": [
+                "AR-REG-001",
+                "AR-REG-002",
+                "AR-REG-003",
+                "AR-REG-027",
+                "AR-REG-028",
+                "AR-REG-029"
+            ]
+        },
+        {
+            "feature_id": "F11",
+            "description": "Registry value modification",
+            "ground_truth_records": 2,
+            "anyrun_observations": 4,
+            "triage_observations": 0,
+            "status": "directly_supported",
+            "reason": "Both programmed registry values observed.",
+            "supporting_event_ids": [
+                "AR-REG-001",
+                "AR-REG-002",
+                "AR-REG-027",
+                "AR-REG-028"
+            ]
+        },
+        {
+            "feature_id": "F12",
+            "description": "Registry value deletion",
+            "ground_truth_records": 2,
+            "anyrun_observations": 4,
+            "triage_observations": 0,
+            "status": "directly_supported",
+            "reason": "Explicit registry value deletion reported.",
+            "supporting_event_ids": [
+                "AR-REG-003",
+                "AR-REG-004",
+                "AR-REG-029",
+                "AR-REG-030"
+            ]
+        },
+        {
+            "feature_id": "F13",
+            "description": "Local network communication",
+            "ground_truth_records": 0,
+            "anyrun_observations": 0,
+            "triage_observations": 0,
+            "status": "outside_current_scope",
+            "reason": "Requires separate experiment or examination.",
+            "supporting_event_ids": []
+        },
+        {
+            "feature_id": "F14",
+            "description": "System information collection",
+            "ground_truth_records": 2,
+            "anyrun_observations": 0,
+            "triage_observations": 0,
+            "status": "insufficient_evidence",
+            "reason": "No mapped observation in the collected sources.",
+            "supporting_event_ids": []
+        },
+        {
+            "feature_id": "F15",
+            "description": "Ground-truth logging",
+            "ground_truth_records": 3,
+            "anyrun_observations": 5,
+            "triage_observations": 0,
+            "status": "indirectly_supported",
+            "reason": "Associated artifacts observed; the complete programmed operation is not independently established.",
+            "supporting_event_ids": [
+                "AR-FS-001",
+                "AR-FS-014",
+                "AR-FS-015",
+                "AR-DROP-001",
+                "AR-DROP-009"
+            ]
+        },
+        {
+            "feature_id": "F16",
+            "description": "File origin and MOTW",
+            "ground_truth_records": 0,
+            "anyrun_observations": 0,
+            "triage_observations": 0,
+            "status": "outside_current_scope",
+            "reason": "Requires separate experiment or examination.",
+            "supporting_event_ids": []
+        },
+        {
+            "feature_id": "F17",
+            "description": "PowerShell activity",
+            "ground_truth_records": 0,
+            "anyrun_observations": 0,
+            "triage_observations": 0,
+            "status": "outside_current_scope",
+            "reason": "Requires separate experiment or examination.",
+            "supporting_event_ids": []
+        },
+        {
+            "feature_id": "F18",
+            "description": "Document compression",
+            "ground_truth_records": 2,
+            "anyrun_observations": 3,
+            "triage_observations": 2,
+            "status": "indirectly_supported",
+            "reason": "Associated artifacts observed; the complete programmed operation is not independently established.",
+            "supporting_event_ids": [
+                "AR-FS-007",
+                "AR-FS-012",
+                "AR-DROP-003",
+                "TR-W10-011",
+                "TR-W10-012"
+            ]
+        },
+        {
+            "feature_id": "F19",
+            "description": "Memory-resident data",
+            "ground_truth_records": 3,
+            "anyrun_observations": 0,
+            "triage_observations": 2,
+            "status": "partially_supported",
+            "reason": "Static marker recovered; complete runtime marker not recovered from available regions.",
+            "supporting_event_ids": [
+                "TR-MEM-001",
+                "TR-MEM-002"
+            ]
+        },
+        {
+            "feature_id": "F20",
+            "description": "Executable identity and signature",
+            "ground_truth_records": 0,
+            "anyrun_observations": 0,
+            "triage_observations": 0,
+            "status": "partially_supported",
+            "reason": "Sample SHA-256 verified through report metadata; signature status requires separate examination.",
+            "supporting_event_ids": []
+        },
+        {
+            "feature_id": "F21",
+            "description": "Integrity verification",
+            "ground_truth_records": 5,
+            "anyrun_observations": 5,
+            "triage_observations": 2,
+            "status": "indirectly_supported",
+            "reason": "Associated artifacts observed; the complete programmed operation is not independently established.",
+            "supporting_event_ids": [
+                "AR-FS-008",
+                "AR-FS-009",
+                "AR-FS-013",
+                "AR-DROP-004",
+                "AR-DROP-006",
+                "TR-W10-013",
+                "TR-W10-014"
+            ]
+        },
+        {
+            "feature_id": "F22",
+            "description": "Post-execution evidence survival",
+            "ground_truth_records": 0,
+            "anyrun_observations": 0,
+            "triage_observations": 0,
+            "status": "outside_current_scope",
+            "reason": "Requires separate experiment or examination.",
+            "supporting_event_ids": []
+        },
+        {
+            "feature_id": "F23",
+            "description": "Multi-stage activity reconstruction",
+            "ground_truth_records": 2,
+            "anyrun_observations": 0,
+            "triage_observations": 0,
+            "status": "insufficient_evidence",
+            "reason": "No mapped observation in the collected sources.",
+            "supporting_event_ids": []
+        },
+        {
+            "feature_id": "F24",
+            "description": "Simulated AI API activity",
+            "ground_truth_records": 1,
+            "anyrun_observations": 2,
+            "triage_observations": 0,
+            "status": "partially_supported",
+            "reason": "Simulated prompt artifact observed; no external AI API execution established.",
+            "supporting_event_ids": [
+                "AR-FS-006",
+                "AR-DROP-008"
+            ]
+        },
+        {
+            "feature_id": "F25",
+            "description": "AI content and decision provenance",
+            "ground_truth_records": 2,
+            "anyrun_observations": 3,
+            "triage_observations": 0,
+            "status": "partially_supported",
+            "reason": "Simulated AI artifacts observed; contents and provenance require examination.",
+            "supporting_event_ids": [
+                "AR-FS-010",
+                "AR-FS-011",
+                "AR-DROP-007"
+            ]
+        }
+    ]
+}

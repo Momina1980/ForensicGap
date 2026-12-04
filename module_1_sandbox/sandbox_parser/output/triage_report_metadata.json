@@ -1,0 +1,40 @@
+{
+    "sample": {
+        "name": "ForensicGap_Test.exe",
+        "sha256": "D7B75E23EAE7A78C0141AD179B79FF2ECA28B0CA750F1ABF5CB1ED06314D7F8A",
+        "sample_type": "benign_emulator",
+        "size_bytes": null
+    },
+    "analysis": {
+        "analysis_id": "TRIAGE_WIN10_001",
+        "platform": "triage",
+        "operating_system": "Windows 10",
+        "run_id": "FG_Run_1796318735582540200_4224",
+        "report_url": "https://tria.ge/261203-vyn4kagy4v/behavioral1",
+        "network_configuration": "unknown",
+        "verdict": null,
+        "threat_score": null,
+        "source_files": [
+            "triage_windows10/reports/d7b75e23eae7a78c0141ad179b79ff2eca28b0ca750f1abf5cb1ed06314d7f8a _ Triage™.pdf",
+            "triage_windows10/logs/Triage_Windows10_Process_Events.txt"
+        ],
+        "limitations": [
+            "Structured API access unavailable",
+            "Activity logs are partial excerpts",
+            "Some PDF file paths are truncated",
+            "Network process attribution unavailable",
+            "Dedicated registry changes not recovered",
+            "PCAPNG unavailable",
+            "Windows 11 excluded from scope",
+            "Raw log timestamp units unverified"
+        ]
+    },
+    "platform_reported": "win10v2004-20260911-en",
+    "submitted_reported": "2026-12-03 17:24",
+    "kernel_duration_reported": "149s",
+    "network_duration_reported": "116s",
+    "memory_dump_files": [
+        "4224-44-0x00007FF6B5440000-0x00007FF6B55B4000-memory.dmp",
+        "4224-63-0x00007FF6B5440000-0x00007FF6B55B4000-memory.dmp"
+    ]
+}

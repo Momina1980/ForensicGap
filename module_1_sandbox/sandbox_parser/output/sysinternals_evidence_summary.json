@@ -1,0 +1,24 @@
+{
+    "case_id": "FG_SYSINTERNALS_001",
+    "raw_observations": 126,
+    "merged_observations": 13,
+    "retained_observations": 113,
+    "separate_ioc_entries": 38,
+    "linked_filesystem_observations": 8,
+    "category_counts": {
+        "filesystem": 16,
+        "registry": 3,
+        "network": 72,
+        "process": 7,
+        "behavioral_indicator": 15
+    },
+    "observation_type_counts": {
+        "artifact_metadata": 16,
+        "direct_event": 81,
+        "behavioral_indicator": 16
+    },
+    "integrity_verified_files": 11,
+    "schema_validation": "PASSED",
+    "endpoint_verification": "PENDING",
+    "ground_truth_available": false
+}

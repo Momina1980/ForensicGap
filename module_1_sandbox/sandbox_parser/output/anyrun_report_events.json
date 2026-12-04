@@ -1,0 +1,572 @@
+[
+    {
+        "event_id": "AR-PROC-1648",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "evidence_source": "anyrun",
+        "category": "process",
+        "action": "process_observed",
+        "timestamp_utc": null,
+        "relative_time_ms": null,
+        "process_name": "UsoClient.exe",
+        "process_id": 1648,
+        "parent_process_id": null,
+        "target": "C:\\Windows\\System32\\UsoClient.exe",
+        "observation_type": "direct_event",
+        "source_file": "anyrun_windows10/reports/c368a0e9-abe7-4a45-a043-a0220e713075.report.html",
+        "source_locator": "Process information row 2",
+        "details": {
+            "command_line": "\"C:\\WINDOWS\\System32\\usoclient.exe\" StartStoreUpdates",
+            "parent_process_name": "MoUsoCoreWorker.exe",
+            "reported_indicators": "—"
+        },
+        "feature_ids": []
+    },
+    {
+        "event_id": "AR-PROC-2932",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "evidence_source": "anyrun",
+        "category": "process",
+        "action": "process_observed",
+        "timestamp_utc": null,
+        "relative_time_ms": null,
+        "process_name": "ForensicGap_Test.exe",
+        "process_id": 2932,
+        "parent_process_id": null,
+        "target": "C:\\Users\\admin\\AppData\\Local\\Temp\\ForensicGap_Test.exe",
+        "observation_type": "direct_event",
+        "source_file": "anyrun_windows10/reports/c368a0e9-abe7-4a45-a043-a0220e713075.report.html",
+        "source_locator": "Process information row 4",
+        "details": {
+            "command_line": "\"C:\\Users\\admin\\AppData\\Local\\Temp\\ForensicGap_Test.exe\"",
+            "parent_process_name": "explorer.exe",
+            "reported_indicators": "—"
+        },
+        "feature_ids": [
+            "F01"
+        ]
+    },
+    {
+        "event_id": "AR-PROC-3548",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "evidence_source": "anyrun",
+        "category": "process",
+        "action": "process_observed",
+        "timestamp_utc": null,
+        "relative_time_ms": null,
+        "process_name": "slui.exe",
+        "process_id": 3548,
+        "parent_process_id": null,
+        "target": "C:\\Windows\\System32\\slui.exe",
+        "observation_type": "direct_event",
+        "source_file": "anyrun_windows10/reports/c368a0e9-abe7-4a45-a043-a0220e713075.report.html",
+        "source_locator": "Process information row 6",
+        "details": {
+            "command_line": "C:\\WINDOWS\\System32\\slui.exe -Embedding",
+            "parent_process_name": "svchost.exe",
+            "reported_indicators": "—"
+        },
+        "feature_ids": []
+    },
+    {
+        "event_id": "AR-PROC-4648",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "evidence_source": "anyrun",
+        "category": "process",
+        "action": "process_observed",
+        "timestamp_utc": null,
+        "relative_time_ms": null,
+        "process_name": "OpenWith.exe",
+        "process_id": 4648,
+        "parent_process_id": null,
+        "target": "C:\\Windows\\System32\\OpenWith.exe",
+        "observation_type": "direct_event",
+        "source_file": "anyrun_windows10/reports/c368a0e9-abe7-4a45-a043-a0220e713075.report.html",
+        "source_locator": "Process information row 8",
+        "details": {
+            "command_line": "C:\\WINDOWS\\system32\\OpenWith.exe -Embedding",
+            "parent_process_name": "svchost.exe",
+            "reported_indicators": "—"
+        },
+        "feature_ids": []
+    },
+    {
+        "event_id": "AR-PROC-4860",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "evidence_source": "anyrun",
+        "category": "process",
+        "action": "process_observed",
+        "timestamp_utc": null,
+        "relative_time_ms": null,
+        "process_name": "conhost.exe",
+        "process_id": 4860,
+        "parent_process_id": null,
+        "target": "C:\\Windows\\System32\\conhost.exe",
+        "observation_type": "direct_event",
+        "source_file": "anyrun_windows10/reports/c368a0e9-abe7-4a45-a043-a0220e713075.report.html",
+        "source_locator": "Process information row 10",
+        "details": {
+            "command_line": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0xffffffff -ForceV1",
+            "parent_process_name": "WaaSMedicAgent.exe",
+            "reported_indicators": "—"
+        },
+        "feature_ids": []
+    },
+    {
+        "event_id": "AR-PROC-4896",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "evidence_source": "anyrun",
+        "category": "process",
+        "action": "process_observed",
+        "timestamp_utc": null,
+        "relative_time_ms": null,
+        "process_name": "conhost.exe",
+        "process_id": 4896,
+        "parent_process_id": null,
+        "target": "C:\\Windows\\System32\\conhost.exe",
+        "observation_type": "direct_event",
+        "source_file": "anyrun_windows10/reports/c368a0e9-abe7-4a45-a043-a0220e713075.report.html",
+        "source_locator": "Process information row 12",
+        "details": {
+            "command_line": "\\??\\C:\\WINDOWS\\system32\\conhost.exe 0xffffffff -ForceV1",
+            "parent_process_name": "ForensicGap_Test.exe",
+            "reported_indicators": "—"
+        },
+        "feature_ids": []
+    },
+    {
+        "event_id": "AR-PROC-5944",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "evidence_source": "anyrun",
+        "category": "process",
+        "action": "process_observed",
+        "timestamp_utc": null,
+        "relative_time_ms": null,
+        "process_name": "calc.exe",
+        "process_id": 5944,
+        "parent_process_id": null,
+        "target": "C:\\Windows\\System32\\calc.exe",
+        "observation_type": "direct_event",
+        "source_file": "anyrun_windows10/reports/c368a0e9-abe7-4a45-a043-a0220e713075.report.html",
+        "source_locator": "Process information row 14",
+        "details": {
+            "command_line": "\"C:\\WINDOWS\\system32\\calc.exe\"",
+            "parent_process_name": "ForensicGap_Test.exe",
+            "reported_indicators": "—"
+        },
+        "feature_ids": [
+            "F02"
+        ]
+    },
+    {
+        "event_id": "AR-PROC-6308",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "evidence_source": "anyrun",
+        "category": "process",
+        "action": "process_observed",
+        "timestamp_utc": null,
+        "relative_time_ms": null,
+        "process_name": "MoUsoCoreWorker.exe",
+        "process_id": 6308,
+        "parent_process_id": null,
+        "target": "C:\\Windows\\System32\\MoUsoCoreWorker.exe",
+        "observation_type": "direct_event",
+        "source_file": "anyrun_windows10/reports/c368a0e9-abe7-4a45-a043-a0220e713075.report.html",
+        "source_locator": "Process information row 16",
+        "details": {
+            "command_line": "C:\\Windows\\System32\\mousocoreworker.exe -Embedding",
+            "parent_process_name": "svchost.exe",
+            "reported_indicators": "—"
+        },
+        "feature_ids": []
+    },
+    {
+        "event_id": "AR-PROC-6612",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "evidence_source": "anyrun",
+        "category": "process",
+        "action": "process_observed",
+        "timestamp_utc": null,
+        "relative_time_ms": null,
+        "process_name": "WaaSMedicAgent.exe",
+        "process_id": 6612,
+        "parent_process_id": null,
+        "target": "C:\\Windows\\System32\\WaaSMedicAgent.exe",
+        "observation_type": "direct_event",
+        "source_file": "anyrun_windows10/reports/c368a0e9-abe7-4a45-a043-a0220e713075.report.html",
+        "source_locator": "Process information row 18",
+        "details": {
+            "command_line": "C:\\WINDOWS\\System32\\WaaSMedicAgent.exe 00f3b8f8987d47c15a316dd6a4e192e4 TymHMjdVMUG6g6+LNLggOg.0.1.0.0.0",
+            "parent_process_name": "svchost.exe",
+            "reported_indicators": "—"
+        },
+        "feature_ids": []
+    },
+    {
+        "event_id": "AR-BEH-001",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "evidence_source": "anyrun",
+        "category": "behavioral_indicator",
+        "action": "indicator_reported",
+        "timestamp_utc": null,
+        "relative_time_ms": null,
+        "process_name": "ForensicGap_Test.exe",
+        "process_id": 2932,
+        "parent_process_id": null,
+        "target": "Create files in a temporary directory",
+        "observation_type": "behavioral_indicator",
+        "source_file": "anyrun_windows10/reports/c368a0e9-abe7-4a45-a043-a0220e713075.report.html",
+        "source_locator": "Behavior activities: Create files in a temporary directory",
+        "details": {
+            "severity": "info"
+        },
+        "feature_ids": []
+    },
+    {
+        "event_id": "AR-BEH-002",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "evidence_source": "anyrun",
+        "category": "behavioral_indicator",
+        "action": "indicator_reported",
+        "timestamp_utc": null,
+        "relative_time_ms": null,
+        "process_name": "ForensicGap_Test.exe",
+        "process_id": 2932,
+        "parent_process_id": null,
+        "target": "Manual execution by a user",
+        "observation_type": "behavioral_indicator",
+        "source_file": "anyrun_windows10/reports/c368a0e9-abe7-4a45-a043-a0220e713075.report.html",
+        "source_locator": "Behavior activities: Manual execution by a user",
+        "details": {
+            "severity": "info"
+        },
+        "feature_ids": []
+    },
+    {
+        "event_id": "AR-BEH-003",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "evidence_source": "anyrun",
+        "category": "behavioral_indicator",
+        "action": "indicator_reported",
+        "timestamp_utc": null,
+        "relative_time_ms": null,
+        "process_name": "ForensicGap_Test.exe",
+        "process_id": 2932,
+        "parent_process_id": null,
+        "target": "Checks supported languages",
+        "observation_type": "behavioral_indicator",
+        "source_file": "anyrun_windows10/reports/c368a0e9-abe7-4a45-a043-a0220e713075.report.html",
+        "source_locator": "Behavior activities: Checks supported languages",
+        "details": {
+            "severity": "info"
+        },
+        "feature_ids": []
+    },
+    {
+        "event_id": "AR-BEH-004",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "evidence_source": "anyrun",
+        "category": "behavioral_indicator",
+        "action": "indicator_reported",
+        "timestamp_utc": null,
+        "relative_time_ms": null,
+        "process_name": "calc.exe",
+        "process_id": 5944,
+        "parent_process_id": null,
+        "target": "Reads security settings of Internet Explorer",
+        "observation_type": "behavioral_indicator",
+        "source_file": "anyrun_windows10/reports/c368a0e9-abe7-4a45-a043-a0220e713075.report.html",
+        "source_locator": "Behavior activities: Reads security settings of Internet Explorer",
+        "details": {
+            "severity": "info"
+        },
+        "feature_ids": []
+    },
+    {
+        "event_id": "AR-BEH-005",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "evidence_source": "anyrun",
+        "category": "behavioral_indicator",
+        "action": "indicator_reported",
+        "timestamp_utc": null,
+        "relative_time_ms": null,
+        "process_name": "OpenWith.exe",
+        "process_id": 4648,
+        "parent_process_id": null,
+        "target": "Reads security settings of Internet Explorer",
+        "observation_type": "behavioral_indicator",
+        "source_file": "anyrun_windows10/reports/c368a0e9-abe7-4a45-a043-a0220e713075.report.html",
+        "source_locator": "Behavior activities: Reads security settings of Internet Explorer",
+        "details": {
+            "severity": "info"
+        },
+        "feature_ids": []
+    },
+    {
+        "event_id": "AR-BEH-006",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "evidence_source": "anyrun",
+        "category": "behavioral_indicator",
+        "action": "indicator_reported",
+        "timestamp_utc": null,
+        "relative_time_ms": null,
+        "process_name": "MoUsoCoreWorker.exe",
+        "process_id": 6308,
+        "parent_process_id": null,
+        "target": "Reads the time zone",
+        "observation_type": "behavioral_indicator",
+        "source_file": "anyrun_windows10/reports/c368a0e9-abe7-4a45-a043-a0220e713075.report.html",
+        "source_locator": "Behavior activities: Reads the time zone",
+        "details": {
+            "severity": "info"
+        },
+        "feature_ids": []
+    },
+    {
+        "event_id": "AR-DROP-001",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "evidence_source": "anyrun",
+        "category": "filesystem",
+        "action": "dropped_file_observed",
+        "timestamp_utc": null,
+        "relative_time_ms": null,
+        "process_name": "ForensicGap_Test.exe",
+        "process_id": 2932,
+        "parent_process_id": null,
+        "target": "C:\\Users\\admin\\AppData\\Local\\Temp\\experiments\\FG_Run_1796352141914096500_2932\\Experiment_Profile.json",
+        "observation_type": "artifact_metadata",
+        "source_file": "anyrun_windows10/reports/c368a0e9-abe7-4a45-a043-a0220e713075.report.html",
+        "source_locator": "Dropped files row 2",
+        "details": {
+            "file_name": "Experiment_Profile.json",
+            "file_type": "text/data",
+            "md5": "ae7313583ccf92d978f324630f7ad81a",
+            "sha256": "bab2c9dd1e64bb5ce48e0a69a77fa978b7f4327c3afc0207c404004eb2be9345"
+        },
+        "feature_ids": [
+            "F15"
+        ]
+    },
+    {
+        "event_id": "AR-DROP-002",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "evidence_source": "anyrun",
+        "category": "filesystem",
+        "action": "dropped_file_observed",
+        "timestamp_utc": null,
+        "relative_time_ms": null,
+        "process_name": "ForensicGap_Test.exe",
+        "process_id": 2932,
+        "parent_process_id": null,
+        "target": "C:\\Users\\admin\\AppData\\Local\\Temp\\experiments\\FG_Run_1796352141914096500_2932\\FG_ArtifactVault\\BlueTrace_Replica.txt",
+        "observation_type": "artifact_metadata",
+        "source_file": "anyrun_windows10/reports/c368a0e9-abe7-4a45-a043-a0220e713075.report.html",
+        "source_locator": "Dropped files row 4",
+        "details": {
+            "file_name": "BlueTrace_Replica.txt",
+            "file_type": "text/data",
+            "md5": "6e665f1a5a90c2d88f116d10effa488c",
+            "sha256": "05d5bf94bf174b80796e5339cc50a66f87fcf5fde875d9d2a5ba9c9b375c8221"
+        },
+        "feature_ids": [
+            "F07"
+        ]
+    },
+    {
+        "event_id": "AR-DROP-003",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "evidence_source": "anyrun",
+        "category": "filesystem",
+        "action": "dropped_file_observed",
+        "timestamp_utc": null,
+        "relative_time_ms": null,
+        "process_name": "ForensicGap_Test.exe",
+        "process_id": 2932,
+        "parent_process_id": null,
+        "target": "C:\\Users\\admin\\AppData\\Local\\Temp\\experiments\\FG_Run_1796352141914096500_2932\\FG_ArtifactVault\\Advanced_Evidence\\Project_Nebula_Report.txt",
+        "observation_type": "artifact_metadata",
+        "source_file": "anyrun_windows10/reports/c368a0e9-abe7-4a45-a043-a0220e713075.report.html",
+        "source_locator": "Dropped files row 6",
+        "details": {
+            "file_name": "Project_Nebula_Report.txt",
+            "file_type": "text/data",
+            "md5": "efc3e45c4876760a1895a58e8b016267",
+            "sha256": "7b7205f6b5925b2b12824aa1eeb74d051bb59d3f0baccf14bc9e9d00c57b74e8"
+        },
+        "feature_ids": [
+            "F18"
+        ]
+    },
+    {
+        "event_id": "AR-DROP-004",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "evidence_source": "anyrun",
+        "category": "filesystem",
+        "action": "dropped_file_observed",
+        "timestamp_utc": null,
+        "relative_time_ms": null,
+        "process_name": "ForensicGap_Test.exe",
+        "process_id": 2932,
+        "parent_process_id": null,
+        "target": "C:\\Users\\admin\\AppData\\Local\\Temp\\experiments\\FG_Run_1796352141914096500_2932\\FG_ArtifactVault\\Advanced_Evidence\\Integrity_Before.txt",
+        "observation_type": "artifact_metadata",
+        "source_file": "anyrun_windows10/reports/c368a0e9-abe7-4a45-a043-a0220e713075.report.html",
+        "source_locator": "Dropped files row 8",
+        "details": {
+            "file_name": "Integrity_Before.txt",
+            "file_type": "text/data",
+            "md5": "706f2b945312a964553fa4663506af1c",
+            "sha256": "80151fb56e133496399f8fef696d17fee1c9248d001514c8d745a630cd970f20"
+        },
+        "feature_ids": [
+            "F21"
+        ]
+    },
+    {
+        "event_id": "AR-DROP-005",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "evidence_source": "anyrun",
+        "category": "filesystem",
+        "action": "dropped_file_observed",
+        "timestamp_utc": null,
+        "relative_time_ms": null,
+        "process_name": "ForensicGap_Test.exe",
+        "process_id": 2932,
+        "parent_process_id": null,
+        "target": "C:\\Users\\admin\\AppData\\Local\\Temp\\experiments\\FG_Run_1796352141914096500_2932\\FG_ArtifactVault\\FG_TemporaryTrace.txt",
+        "observation_type": "artifact_metadata",
+        "source_file": "anyrun_windows10/reports/c368a0e9-abe7-4a45-a043-a0220e713075.report.html",
+        "source_locator": "Dropped files row 10",
+        "details": {
+            "file_name": "FG_TemporaryTrace.txt",
+            "file_type": "text/data",
+            "md5": "18b1cc24226f70d6ccb0154ff222e8c7",
+            "sha256": "e3526d6bdceaffaceb6bf405c8726e3ff45beb58db477f2f565ea2a74f64930d"
+        },
+        "feature_ids": [
+            "F09"
+        ]
+    },
+    {
+        "event_id": "AR-DROP-006",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "evidence_source": "anyrun",
+        "category": "filesystem",
+        "action": "dropped_file_observed",
+        "timestamp_utc": null,
+        "relative_time_ms": null,
+        "process_name": "ForensicGap_Test.exe",
+        "process_id": 2932,
+        "parent_process_id": null,
+        "target": "C:\\Users\\admin\\AppData\\Local\\Temp\\experiments\\FG_Run_1796352141914096500_2932\\FG_ArtifactVault\\Advanced_Evidence\\Integrity_Manifest.txt",
+        "observation_type": "artifact_metadata",
+        "source_file": "anyrun_windows10/reports/c368a0e9-abe7-4a45-a043-a0220e713075.report.html",
+        "source_locator": "Dropped files row 12",
+        "details": {
+            "file_name": "Integrity_Manifest.txt",
+            "file_type": "text/data",
+            "md5": "a65fad26e7d6c546efa683703228306a",
+            "sha256": "4abe6025bbff10b105b0b871ff5a0ece72ea5b0e2967246a19b25797b6d14907"
+        },
+        "feature_ids": [
+            "F21"
+        ]
+    },
+    {
+        "event_id": "AR-DROP-007",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "evidence_source": "anyrun",
+        "category": "filesystem",
+        "action": "dropped_file_observed",
+        "timestamp_utc": null,
+        "relative_time_ms": null,
+        "process_name": "ForensicGap_Test.exe",
+        "process_id": 2932,
+        "parent_process_id": null,
+        "target": "C:\\Users\\admin\\AppData\\Local\\Temp\\experiments\\FG_Run_1796352141914096500_2932\\FG_ArtifactVault\\Advanced_Evidence\\AI_Generated_Analysis.txt",
+        "observation_type": "artifact_metadata",
+        "source_file": "anyrun_windows10/reports/c368a0e9-abe7-4a45-a043-a0220e713075.report.html",
+        "source_locator": "Dropped files row 14",
+        "details": {
+            "file_name": "AI_Generated_Analysis.txt",
+            "file_type": "text/data",
+            "md5": "044dc9863026c64380c0893cd9f903e0",
+            "sha256": "101fa5a4b790afda548d84c9e2281bbd9e5334ad910233c13c89bfdc43f616f3"
+        },
+        "feature_ids": [
+            "F25"
+        ]
+    },
+    {
+        "event_id": "AR-DROP-008",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "evidence_source": "anyrun",
+        "category": "filesystem",
+        "action": "dropped_file_observed",
+        "timestamp_utc": null,
+        "relative_time_ms": null,
+        "process_name": "ForensicGap_Test.exe",
+        "process_id": 2932,
+        "parent_process_id": null,
+        "target": "C:\\Users\\admin\\AppData\\Local\\Temp\\experiments\\FG_Run_1796352141914096500_2932\\FG_ArtifactVault\\Advanced_Evidence\\AI_Prompt_Trace.json",
+        "observation_type": "artifact_metadata",
+        "source_file": "anyrun_windows10/reports/c368a0e9-abe7-4a45-a043-a0220e713075.report.html",
+        "source_locator": "Dropped files row 16",
+        "details": {
+            "file_name": "AI_Prompt_Trace.json",
+            "file_type": "text/data",
+            "md5": "d8f1eed55c01a59a6fa91731a9e398bb",
+            "sha256": "5ca1fadb7f30ea3bd854a9e30ffaba674293e3d488291fdd44ab8f1468b95f39"
+        },
+        "feature_ids": [
+            "F24"
+        ]
+    },
+    {
+        "event_id": "AR-DROP-009",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "evidence_source": "anyrun",
+        "category": "filesystem",
+        "action": "dropped_file_observed",
+        "timestamp_utc": null,
+        "relative_time_ms": null,
+        "process_name": "ForensicGap_Test.exe",
+        "process_id": 2932,
+        "parent_process_id": null,
+        "target": "C:\\Users\\admin\\AppData\\Local\\Temp\\experiments\\FG_Run_1796352141914096500_2932\\Experiment_Summary.json",
+        "observation_type": "artifact_metadata",
+        "source_file": "anyrun_windows10/reports/c368a0e9-abe7-4a45-a043-a0220e713075.report.html",
+        "source_locator": "Dropped files row 18",
+        "details": {
+            "file_name": "Experiment_Summary.json",
+            "file_type": "text/data",
+            "md5": "b21da42c26c4461606af69781b14c70b",
+            "sha256": "2ac954d581147a3fdeb5bb7d1f96b3ac79a8f08e623f2d577511edb56d260a49"
+        },
+        "feature_ids": [
+            "F15"
+        ]
+    },
+    {
+        "event_id": "AR-DROP-010",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "evidence_source": "anyrun",
+        "category": "filesystem",
+        "action": "dropped_file_observed",
+        "timestamp_utc": null,
+        "relative_time_ms": null,
+        "process_name": "MoUsoCoreWorker.exe",
+        "process_id": 6308,
+        "parent_process_id": null,
+        "target": "C:\\ProgramData\\USOPrivate\\UpdateStore\\store.db-journal",
+        "observation_type": "artifact_metadata",
+        "source_file": "anyrun_windows10/reports/c368a0e9-abe7-4a45-a043-a0220e713075.report.html",
+        "source_locator": "Dropped files row 20",
+        "details": {
+            "file_name": "store.db-journal",
+            "file_type": "other",
+            "md5": "7935185e9407100d8c86ccbc1788306d",
+            "sha256": "054acee04fca6744d44ffde26b1f8a2b58c997ddb7837aa6367eda152bb960e6"
+        },
+        "feature_ids": []
+    }
+]

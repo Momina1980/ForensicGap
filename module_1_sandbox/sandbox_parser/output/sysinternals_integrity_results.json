@@ -1,0 +1,68 @@
+[
+    {
+        "file": "anyrun\\logs\\ANYRUN_Connections.txt",
+        "expected_sha256": "2d1585f2ad0ab7cb8e9015195f0095de42549f48c06ac5a696773af3399d9444",
+        "actual_sha256": "2d1585f2ad0ab7cb8e9015195f0095de42549f48c06ac5a696773af3399d9444",
+        "status": "VERIFIED"
+    },
+    {
+        "file": "anyrun\\logs\\ANYRUN_DNS_Requests.txt",
+        "expected_sha256": "4ad23b337abb2f5ddcb4a6c21f334f974003824bdf1ae34cc0b669761389ce4d",
+        "actual_sha256": "4ad23b337abb2f5ddcb4a6c21f334f974003824bdf1ae34cc0b669761389ce4d",
+        "status": "VERIFIED"
+    },
+    {
+        "file": "anyrun\\logs\\ANYRUN_HTTP_Requests.txt",
+        "expected_sha256": "cb9a4501c4b7a5df9966266276ca39baf7d3d01f604660093fcdfd34026051dd",
+        "actual_sha256": "cb9a4501c4b7a5df9966266276ca39baf7d3d01f604660093fcdfd34026051dd",
+        "status": "VERIFIED"
+    },
+    {
+        "file": "anyrun\\logs\\ANYRUN_MITRE_ATTACK.txt",
+        "expected_sha256": "161bc22e31245a746acabcedebb724aed0637fd7d2c9a4a3a0034707479680e5",
+        "actual_sha256": "161bc22e31245a746acabcedebb724aed0637fd7d2c9a4a3a0034707479680e5",
+        "status": "VERIFIED"
+    },
+    {
+        "file": "anyrun\\logs\\ANYRUN_Modified_Files.txt",
+        "expected_sha256": "7f9aded4d5c7d66111a848605d3319491771a3309dfa854dee3cac2368d7338a",
+        "actual_sha256": "7f9aded4d5c7d66111a848605d3319491771a3309dfa854dee3cac2368d7338a",
+        "status": "VERIFIED"
+    },
+    {
+        "file": "anyrun\\logs\\ANYRUN_Network_Threats.txt",
+        "expected_sha256": "412626acaf9df41e690445b0587f17dfcb70435a1f0f56d2a7974bcea693edc0",
+        "actual_sha256": "412626acaf9df41e690445b0587f17dfcb70435a1f0f56d2a7974bcea693edc0",
+        "status": "VERIFIED"
+    },
+    {
+        "file": "anyrun\\logs\\ANYRUN_Process_Information.txt",
+        "expected_sha256": "12ac3234ec5b6d941fae0339e052baa67cbb5866ea87d6b2073442b3454acea2",
+        "actual_sha256": "12ac3234ec5b6d941fae0339e052baa67cbb5866ea87d6b2073442b3454acea2",
+        "status": "VERIFIED"
+    },
+    {
+        "file": "anyrun\\logs\\ANYRUN_Registry_Events.txt",
+        "expected_sha256": "5741ec5a719dce4e627c19e477558d6ae966fbe3bae4d9402fb13bc6e700d6d8",
+        "actual_sha256": "5741ec5a719dce4e627c19e477558d6ae966fbe3bae4d9402fb13bc6e700d6d8",
+        "status": "VERIFIED"
+    },
+    {
+        "file": "anyrun\\metadata\\iocs.json",
+        "expected_sha256": "d5b80313be526753a0fb7fd9333f72a63fff05700bdb0cc4fdaecf06c4bf50ba",
+        "actual_sha256": "d5b80313be526753a0fb7fd9333f72a63fff05700bdb0cc4fdaecf06c4bf50ba",
+        "status": "VERIFIED"
+    },
+    {
+        "file": "anyrun\\reports\\8e1a02c1-e5e0-453d-9a1c-2d372662a1e3.report.html",
+        "expected_sha256": "44919053978da4f7814eb274c7911cf693ab9250f08a7acfc47d26073237b6cf",
+        "actual_sha256": "44919053978da4f7814eb274c7911cf693ab9250f08a7acfc47d26073237b6cf",
+        "status": "VERIFIED"
+    },
+    {
+        "file": "anyrun\\reports\\Malware analysis SysInternals[1].exe Malicious activity _ ANY.RUN - Malware Sandbox Online.pdf",
+        "expected_sha256": "702d94b427deceecafcadb3d3784e84b6fe84cccdc77397810000ff4da8d29c3",
+        "actual_sha256": "702d94b427deceecafcadb3d3784e84b6fe84cccdc77397810000ff4da8d29c3",
+        "status": "VERIFIED"
+    }
+]

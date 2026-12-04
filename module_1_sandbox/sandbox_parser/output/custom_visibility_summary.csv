@@ -1,0 +1,26 @@
+﻿Feature ID,Description,Ground Truth Records,ANY.RUN Observations,Triage Observations,Status,Reason,Supporting Event IDs
+F01,Process execution,2,1,1,directly_supported,Executable process observed.,AR-PROC-2932; TR-W10-001
+F02,Child process creation,3,1,0,directly_supported,Calculator and reported parent relationship observed.,AR-PROC-5944
+F03,Directory creation,1,0,0,insufficient_evidence,No mapped observation in the collected sources.,
+F04,File creation,1,1,1,indirectly_supported,Associated artifacts observed; the complete programmed operation is not independently established.,AR-FS-002; TR-W10-010
+F05,File reading,1,0,0,insufficient_evidence,No mapped observation in the collected sources.,
+F06,File modification,1,1,1,indirectly_supported,Associated artifacts observed; the complete programmed operation is not independently established.,AR-FS-002; TR-W10-010
+F07,File copying,1,2,0,indirectly_supported,Associated artifacts observed; the complete programmed operation is not independently established.,AR-FS-003; AR-DROP-002
+F08,File renaming,1,1,0,indirectly_supported,Associated artifacts observed; the complete programmed operation is not independently established.,AR-FS-004
+F09,File deletion,2,2,1,indirectly_supported,Associated artifacts observed; the complete programmed operation is not independently established.,AR-FS-005; AR-DROP-005; TR-W10-009
+F10,Registry key creation,1,6,0,indirectly_supported,Associated artifacts observed; the complete programmed operation is not independently established.,AR-REG-001; AR-REG-002; AR-REG-003; AR-REG-027; AR-REG-028; AR-REG-029
+F11,Registry value modification,2,4,0,directly_supported,Both programmed registry values observed.,AR-REG-001; AR-REG-002; AR-REG-027; AR-REG-028
+F12,Registry value deletion,2,4,0,directly_supported,Explicit registry value deletion reported.,AR-REG-003; AR-REG-004; AR-REG-029; AR-REG-030
+F13,Local network communication,0,0,0,outside_current_scope,Requires separate experiment or examination.,
+F14,System information collection,2,0,0,insufficient_evidence,No mapped observation in the collected sources.,
+F15,Ground-truth logging,3,5,0,indirectly_supported,Associated artifacts observed; the complete programmed operation is not independently established.,AR-FS-001; AR-FS-014; AR-FS-015; AR-DROP-001; AR-DROP-009
+F16,File origin and MOTW,0,0,0,outside_current_scope,Requires separate experiment or examination.,
+F17,PowerShell activity,0,0,0,outside_current_scope,Requires separate experiment or examination.,
+F18,Document compression,2,3,2,indirectly_supported,Associated artifacts observed; the complete programmed operation is not independently established.,AR-FS-007; AR-FS-012; AR-DROP-003; TR-W10-011; TR-W10-012
+F19,Memory-resident data,3,0,2,partially_supported,Static marker recovered; complete runtime marker not recovered from available regions.,TR-MEM-001; TR-MEM-002
+F20,Executable identity and signature,0,0,0,partially_supported,Sample SHA-256 verified through report metadata; signature status requires separate examination.,
+F21,Integrity verification,5,5,2,indirectly_supported,Associated artifacts observed; the complete programmed operation is not independently established.,AR-FS-008; AR-FS-009; AR-FS-013; AR-DROP-004; AR-DROP-006; TR-W10-013; TR-W10-014
+F22,Post-execution evidence survival,0,0,0,outside_current_scope,Requires separate experiment or examination.,
+F23,Multi-stage activity reconstruction,2,0,0,insufficient_evidence,No mapped observation in the collected sources.,
+F24,Simulated AI API activity,1,2,0,partially_supported,Simulated prompt artifact observed; no external AI API execution established.,AR-FS-006; AR-DROP-008
+F25,AI content and decision provenance,2,3,0,partially_supported,Simulated AI artifacts observed; contents and provenance require examination.,AR-FS-010; AR-FS-011; AR-DROP-007

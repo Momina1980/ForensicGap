@@ -1,0 +1,59 @@
+{
+    "sample": {
+        "name": "ForensicGap_Test.exe",
+        "sha256": "D7B75E23EAE7A78C0141AD179B79FF2ECA28B0CA750F1ABF5CB1ED06314D7F8A",
+        "sample_type": "benign_emulator",
+        "size_bytes": null
+    },
+    "analysis": {
+        "analysis_id": "ANYRUN_WIN10_001",
+        "platform": "anyrun",
+        "operating_system": "Windows 10 Professional (build: 19044, 64 bit)",
+        "run_id": null,
+        "report_url": "https://app.any.run/tasks/c368a0e9-abe7-4a45-a043-a0220e713075",
+        "network_configuration": "disabled",
+        "verdict": "No threats detected",
+        "threat_score": null,
+        "source_files": [
+            "anyrun_windows10/reports/c368a0e9-abe7-4a45-a043-a0220e713075.report.html",
+            "anyrun_windows10/reports/iocs.json"
+        ],
+        "limitations": [
+            "Structured sandbox export unavailable",
+            "Text report omits some detailed events",
+            "External networking disabled",
+            "Absolute event timestamps unavailable"
+        ]
+    },
+    "original_report_information": {
+        "File name": "ForensicGap_Test.exe",
+        "Full analysis": "https://app.any.run/tasks/c368a0e9-abe7-4a45-a043-a0220e713075",
+        "Verdict": "No threats detected",
+        "Analysis date": "December 04, 2026, 02:42:16",
+        "OS": "Windows 10 Professional (build: 19044, 64 bit)",
+        "MIME": "application/vnd.microsoft.portable-executable",
+        "File info": "PE32+ executable (console) x86-64 (stripped to external PDB), for MS Windows, 10 sections",
+        "MD5": "C37302DAD2C05FD1F704865C2B1150E8",
+        "SHA1": "C28243644C57FB7174DA18CC74AD7BE8762144E9",
+        "SHA256": "D7B75E23EAE7A78C0141AD179B79FF2ECA28B0CA750F1ABF5CB1ED06314D7F8A",
+        "SSDEEP": "49152:MG2NT3R+wKRAfJeOogzsrd6cz2bR5hFRUvc03TzJ:QNnKOVbR5hFRUvc03TzJ"
+    },
+    "task_duration_reported": "120 seconds",
+    "additional_time_reported": "60 seconds",
+    "activity_sections": {
+        "registry": "",
+        "network": "Add for printing\nHTTP(S) requests\n0\nTCP/UDP connections\n0\nDNS requests\n0\nThreats\n0\nHTTP requests\nNo HTTP requests\nDownload PCAP, analyze network streams, HTTP content and a lot more at the\nfull report\nConnections\nNo data\nDNS requests\nNo data\nThreats\nNo threats detected"
+    },
+    "reported_iocs": {
+        "Main object": [
+            {
+                "category": "Main object",
+                "type": "sha256",
+                "name": "ForensicGap_Test.exe",
+                "ioc": "d7b75e23eae7a78c0141ad179b79ff2eca28b0ca750f1abf5cb1ed06314d7f8a",
+                "reputation": 0,
+                "discoveringEntryId": "6b122889a60ea894c6cc052f"
+            }
+        ]
+    }
+}

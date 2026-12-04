@@ -1,0 +1,50 @@
+{
+    "sample": {
+        "name": "SysInternals[1].exe",
+        "sha256": "72e6d1728a546c2f3ee32c063ed09fa6ba8c46ac33b0dd2e354087c1ad26ef48",
+        "sample_type": "malware",
+        "size_bytes": null
+    },
+    "analysis": {
+        "analysis_id": "SYS_ANYRUN_001",
+        "platform": "anyrun",
+        "operating_system": "Windows 10 Professional (build: 19045, 64 bit)",
+        "run_id": null,
+        "report_url": "https://app.any.run/tasks/8e1a02c1-e5e0-453d-9a1c-2d372662a1e3",
+        "network_configuration": "enabled",
+        "verdict": "Malicious activity",
+        "threat_score": null,
+        "source_files": [
+            "anyrun/reports/8e1a02c1-e5e0-453d-9a1c-2d372662a1e3.report.html"
+        ],
+        "limitations": [
+            "Existing historical sandbox report",
+            "Some observations lack process attribution",
+            "Absolute event timestamps unavailable",
+            "Sandbox activity may include background processes",
+            "Endpoint sample identity verification pending",
+            "No controlled malware ground truth available"
+        ]
+    },
+    "original_report_information": {
+        "File name": "SysInternals[1].exe",
+        "Full analysis": "https://app.any.run/tasks/8e1a02c1-e5e0-453d-9a1c-2d372662a1e3",
+        "Verdict": "Malicious activity",
+        "Analysis date": "September 14, 2024, 15:54:14",
+        "OS": "Windows 10 Professional (build: 19045, 64 bit)",
+        "Tags": "xor-url generic",
+        "Indicators": "",
+        "MIME": "application/x-dosexec",
+        "File info": "PE32 executable (console) Intel 80386, for MS Windows",
+        "MD5": "D1A27B871A86C5371215F71885862CFF",
+        "SHA1": "FA1002B02FC5551E075EC44BB4FF9CC13D563DCF",
+        "SHA256": "72E6D1728A546C2F3EE32C063ED09FA6BA8C46AC33B0DD2E354087C1AD26EF48",
+        "SSDEEP": "384:2N8wZM3bOjP2p7INtIBPEyEr/urrrDp7VbbFaDrrrfOqvspSDwGmU/IQGFETP:2N8wZMG2p7INwDo9wGd/S6TP"
+    },
+    "task_duration_reported": "300 seconds",
+    "additional_time_reported": "240 seconds",
+    "activity_sections": {
+        "registry": "",
+        "network": "Add for printing\nHTTP(S) requests\n8\nTCP/UDP connections\n40\nDNS requests\n23\nThreats\n1\nHTTP requests\nPID\nProcess\nMethod\nHTTP Code\nIP\nURL\nCN\nType\nSize\nReputation\n6192\nsvchost.exe\nGET\n200\n23.35.229.160:80\nhttp://www.microsoft.com/pkiops/crl/MicSecSerCA2011_2011-10-18.crl\nDE\nbinary\n973 b\nwhitelisted\n320\nSysInternals[1].exe\nGET\n200\n192.229.221.95:80\nhttp://ocsp.digicert.com/MFEwTzBNMEswSTAJBgUrDgMCGgUABBTrjrydRyt%2BApF3GSPypfHBxR5XtQQUs9tIpPmhxdiuNkHMEWNpYim8S8YCEA7y5dg2gVICVeksYI%2B8L%2FQ%3D\nUS\nbinary\n314 b\nwhitelisted\n320\nSysInternals[1].exe\nGET\n200\n142.250.185.132:80\nhttp://www.google.com/\nUS\nhtml\n20.5 Kb\nwhitelisted\n7128\nSIHClient.exe\nGET\n200\n23.35.229.160:80\nhttp://www.microsoft.com/pkiops/crl/Microsoft%20ECC%20Product%20Root%20Certificate%20Authority%202018.crl\nDE\nbinary\n419 b\nwhitelisted\n320\nSysInternals[1].exe\nGET\n200\n204.79.197.203:80\nhttp://oneocsp.microsoft.com/ocsp/MFQwUjBQME4wTDAJBgUrDgMCGgUABBSQXI0BX8IeiVGTBY3Wzmndxh3q4gQUrVQdA1Rxxi9e1lsYWM5uJMXWogoCEzMAAARgUJNB7iYCa%2BgAAAAABGA%3D\nUS\nbinary\n1.01 Kb\nwhitelisted\n320\nSysInternals[1].exe\nGET\n200\n192.229.221.95:80\nhttp://ocsp.digicert.com/MFEwTzBNMEswSTAJBgUrDgMCGgUABBSAUQYBMq2awn1Rh6Doh%2FsBYgFV7gQUA95QNVbRTLtm8KPiGxvDl7I90VUCEAJ0LqoXyo4hxxe7H%2Fz9DKA%3D\nUS\nbinary\n471 b\nwhitelisted\n7128\nSIHClient.exe\nGET\n200\n23.35.229.160:80\nhttp://www.microsoft.com/pkiops/crl/Microsoft%20ECC%20Update%20Secure%20Server%20CA%202.1.crl\nDE\nbinary\n407 b\nwhitelisted\n6108\nsvchost.exe\nGET\n200\n192.229.221.95:80\nhttp://ocsp.digicert.com/MFEwTzBNMEswSTAJBgUrDgMCGgUABBSAUQYBMq2awn1Rh6Doh%2FsBYgFV7gQUA95QNVbRTLtm8KPiGxvDl7I90VUCEAJ0LqoXyo4hxxe7H%2Fz9DKA%3D\nUS\nbinary\n471 b\nwhitelisted\nDownload PCAP, analyze network streams, HTTP content and a lot more at the\nfull report\nConnections\nPID\nProcess\nIP\nDomain\nASN\nCN\nReputation\n6192\nsvchost.exe\n51.104.136.2:443\nsettings-win.data.microsoft.com\nMICROSOFT-CORP-MSN-AS-BLOCK\nIE\nwhitelisted\n4\nSystem\n192.168.100.255:138\n—\n—\n—\nwhitelisted\n448\nRUXIMICS.exe\n51.104.136.2:443\nsettings-win.data.microsoft.com\nMICROSOFT-CORP-MSN-AS-BLOCK\nIE\nwhitelisted\n2120\nMoUsoCoreWorker.exe\n51.104.136.2:443\nsettings-win.data.microsoft.com\nMICROSOFT-CORP-MSN-AS-BLOCK\nIE\nwhitelisted\n320\nSysInternals[1].exe\n142.250.185.132:80\nwww.google.com\nGOOGLE\nUS\nwhitelisted\n320\nSysInternals[1].exe\n23.56.206.34:443\ndocs.microsoft.com\nAKAMAI-AS\nGB\nwhitelisted\n320\nSysInternals[1].exe\n192.229.221.95:80\nocsp.digicert.com\nEDGECAST\nUS\nwhitelisted\n320\nSysInternals[1].exe\n204.79.197.203:80\noneocsp.microsoft.com\nMICROSOFT-CORP-MSN-AS-BLOCK\nUS\nwhitelisted\n320\nSysInternals[1].exe\n23.35.230.168:443\nlearn.microsoft.com\nAKAMAI-AS\nDE\nwhitelisted\n6192\nsvchost.exe\n51.124.78.146:443\nsettings-win.data.microsoft.com\nMICROSOFT-CORP-MSN-AS-BLOCK\nNL\nwhitelisted\nPrevious\n1\n2\n3\nNext\n10\n10\n20\n30\n40\n60\nDNS requests\nDomain\nIP\nReputation\nsettings-win.data.microsoft.com\n51.104.136.2\n51.124.78.146\n40.127.240.158\nwhitelisted\ngoogle.com\n142.250.181.238\nwhitelisted\nwww.google.com\n142.250.185.132\nwhitelisted\ndocs.microsoft.com\n23.56.206.34\nwhitelisted\nocsp.digicert.com\n192.229.221.95\nwhitelisted\noneocsp.microsoft.com\n204.79.197.203\nwhitelisted\nlearn.microsoft.com\n23.35.230.168\nwhitelisted\nwww.malware430.com\n—\nunknown\nwww.microsoft.com\n23.35.229.160\nwhitelisted\ndownload.sysinternals.com\n152.199.19.160\nwhitelisted\nPrevious\n1\n2\nNext\n10\n10\n20\n30\n40\n60\nThreats\nPID\nProcess\nClass\nMessage\n320\nSysInternals[1].exe\nA Network Trojan was detected\nET HUNTING Suspicious UA (^IE[ds])"
+    }
+}

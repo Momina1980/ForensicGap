@@ -31,3 +31,12 @@ malware_samples/
 
 # Temporary files
 *.tmp
+# Local experimental evidence
+experiments/
+FG_ArtifactVault*/
+ground_truth*.jsonl
+
+/module_1_sandbox/sandbox_reports/
+*.bak
+*_report_extracted_text.txt
+

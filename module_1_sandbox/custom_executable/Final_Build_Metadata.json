@@ -1,0 +1,19 @@
+﻿{
+    "case_id":  "FG_CUSTOM_001",
+    "application":  "ForensicGap Behavior Emulator",
+    "executable_version":  "1.7.0",
+    "experiment_suite_version":  "1.8.0",
+    "schema_version":  "2.0",
+    "executable_name":  "ForensicGap_Test.exe",
+    "sha256":  "D7B75E23EAE7A78C0141AD179B79FF2ECA28B0CA750F1ABF5CB1ED06314D7F8A",
+    "size_bytes":  3552225,
+    "signature_status":  "NotSigned",
+    "sample_type":  "Benign behavior emulator",
+    "default_profile":  "comprehensive",
+    "internal_features":  19,
+    "supplementary_features":  3,
+    "local_validation_passed":  true,
+    "clean_vm_tested":  false,
+    "sandbox_tested":  false,
+    "timestamp_utc":  "2026-12-03T17:04:29.8451337Z"
+}

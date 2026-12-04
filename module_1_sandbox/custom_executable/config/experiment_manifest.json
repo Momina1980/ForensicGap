@@ -1,0 +1,74 @@
+﻿{
+    "project":  "ForensicGap",
+    "executable_version":  "1.7.0",
+    "experiment_suite_version":  "1.8.0",
+    "schema_version":  "2.0",
+    "total_planned_features":  25,
+    "internal_features":  [
+                              "F01",
+                              "F02",
+                              "F03",
+                              "F04",
+                              "F05",
+                              "F06",
+                              "F07",
+                              "F08",
+                              "F09",
+                              "F10",
+                              "F11",
+                              "F12",
+                              "F14",
+                              "F15",
+                              "F18",
+                              "F19",
+                              "F21",
+                              "F23",
+                              "F25"
+                          ],
+    "supplementary_experiments":  [
+                                      {
+                                          "features":  [
+                                                           "F13",
+                                                           "F24"
+                                                       ],
+                                          "module":  "tests/network_experiment.py",
+                                          "transport":  "HTTP/TCP",
+                                          "scope":  "loopback_only",
+                                          "status":  "locally_tested",
+                                          "internal_executable_activity":  false
+                                      },
+                                      {
+                                          "features":  [
+                                                           "F17"
+                                                       ],
+                                          "module":  "Interactive PowerShell diagnostic",
+                                          "operation":  "Get-Date",
+                                          "status":  "locally_tested",
+                                          "internal_executable_activity":  false
+                                      }
+                                  ],
+    "forensic_investigations":  [
+                                    {
+                                        "feature":  "F16",
+                                        "name":  "MOTW and file-origin analysis",
+                                        "status":  "pending"
+                                    },
+                                    {
+                                        "feature":  "F20",
+                                        "name":  "Executable identity verification",
+                                        "status":  "completed"
+                                    },
+                                    {
+                                        "feature":  "F22",
+                                        "name":  "Evidence survival analysis",
+                                        "status":  "pending"
+                                    }
+                                ],
+    "research_constraints":  {
+                                 "synthetic_data_only":  true,
+                                 "external_ai_api":  false,
+                                 "external_command_service":  false,
+                                 "security_policy_modification":  false,
+                                 "independent_forensic_verification_required":  true
+                             }
+}

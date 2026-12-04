@@ -1,0 +1,128 @@
+{
+    "case_id": "FG_SYSINTERNALS_001",
+    "merged_records": [
+        {
+            "retained_event": "SYS_HTML_PROC_001",
+            "merged_event": "SYS_PROC_001",
+            "reason": "Matching process or behavioral observation within the same report"
+        },
+        {
+            "retained_event": "SYS_HTML_BEH_001",
+            "merged_event": "SYS_BEH_001",
+            "reason": "Matching process or behavioral observation within the same report"
+        },
+        {
+            "retained_event": "SYS_HTML_BEH_004",
+            "merged_event": "SYS_BEH_002",
+            "reason": "Matching process or behavioral observation within the same report"
+        },
+        {
+            "retained_event": "SYS_HTML_BEH_002",
+            "merged_event": "SYS_BEH_003",
+            "reason": "Matching process or behavioral observation within the same report"
+        },
+        {
+            "retained_event": "SYS_HTML_BEH_003",
+            "merged_event": "SYS_BEH_004",
+            "reason": "Matching process or behavioral observation within the same report"
+        },
+        {
+            "retained_event": "SYS_HTML_BEH_015",
+            "merged_event": "SYS_BEH_005",
+            "reason": "Matching process or behavioral observation within the same report"
+        },
+        {
+            "retained_event": "SYS_HTML_BEH_006",
+            "merged_event": "SYS_BEH_006",
+            "reason": "Matching process or behavioral observation within the same report"
+        },
+        {
+            "retained_event": "SYS_HTML_BEH_005",
+            "merged_event": "SYS_BEH_007",
+            "reason": "Matching process or behavioral observation within the same report"
+        },
+        {
+            "retained_event": "SYS_HTML_BEH_008",
+            "merged_event": "SYS_BEH_008",
+            "reason": "Matching process or behavioral observation within the same report"
+        },
+        {
+            "retained_event": "SYS_HTML_BEH_014",
+            "merged_event": "SYS_BEH_009",
+            "reason": "Matching process or behavioral observation within the same report"
+        },
+        {
+            "retained_event": "SYS_HTML_BEH_010",
+            "merged_event": "SYS_BEH_010",
+            "reason": "Matching process or behavioral observation within the same report"
+        },
+        {
+            "retained_event": "SYS_HTML_BEH_012",
+            "merged_event": "SYS_BEH_011",
+            "reason": "Matching process or behavioral observation within the same report"
+        },
+        {
+            "retained_event": "SYS_HTML_BEH_013",
+            "merged_event": "SYS_BEH_012",
+            "reason": "Matching process or behavioral observation within the same report"
+        }
+    ],
+    "filesystem_relationships": [
+        {
+            "event_a": "SYS_FS_001",
+            "event_b": "SYS_HTML_DROP_003",
+            "relationship": "same_reported_artifact",
+            "basis": "Matching path and MD5",
+            "independent_activity_confirmed": false
+        },
+        {
+            "event_a": "SYS_FS_002",
+            "event_b": "SYS_HTML_DROP_001",
+            "relationship": "same_reported_artifact",
+            "basis": "Matching path and MD5",
+            "independent_activity_confirmed": false
+        },
+        {
+            "event_a": "SYS_FS_003",
+            "event_b": "SYS_HTML_DROP_005",
+            "relationship": "same_reported_artifact",
+            "basis": "Matching path and MD5",
+            "independent_activity_confirmed": false
+        },
+        {
+            "event_a": "SYS_FS_004",
+            "event_b": "SYS_HTML_DROP_004",
+            "relationship": "same_reported_artifact",
+            "basis": "Matching path and MD5",
+            "independent_activity_confirmed": false
+        },
+        {
+            "event_a": "SYS_FS_005",
+            "event_b": "SYS_HTML_DROP_006",
+            "relationship": "same_reported_artifact",
+            "basis": "Matching path and MD5",
+            "independent_activity_confirmed": false
+        },
+        {
+            "event_a": "SYS_FS_006",
+            "event_b": "SYS_HTML_DROP_002",
+            "relationship": "same_reported_artifact",
+            "basis": "Matching path and MD5",
+            "independent_activity_confirmed": false
+        },
+        {
+            "event_a": "SYS_FS_007",
+            "event_b": "SYS_HTML_DROP_007",
+            "relationship": "same_reported_artifact",
+            "basis": "Matching path and MD5",
+            "independent_activity_confirmed": false
+        },
+        {
+            "event_a": "SYS_FS_008",
+            "event_b": "SYS_HTML_DROP_008",
+            "relationship": "same_reported_artifact",
+            "basis": "Matching path and MD5",
+            "independent_activity_confirmed": false
+        }
+    ]
+}

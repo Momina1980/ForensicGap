@@ -1,0 +1,80 @@
+[
+    {
+        "event_id": "TR-MEM-001",
+        "analysis_id": "TRIAGE_WIN10_001",
+        "evidence_source": "triage",
+        "category": "memory",
+        "action": "memory_marker_examination",
+        "timestamp_utc": null,
+        "relative_time_ms": null,
+        "process_name": "ForensicGap_Test.exe",
+        "process_id": 4224,
+        "parent_process_id": null,
+        "target": "4224-44-0x00007FF6B5440000-0x00007FF6B55B4000-memory.dmp",
+        "observation_type": "derived_observation",
+        "source_file": "triage_windows10/memory/4224-44-0x00007FF6B5440000-0x00007FF6B55B4000-memory.dmp",
+        "source_locator": "Byte search within captured memory region",
+        "details": {
+            "size_bytes": 1523712,
+            "sha256": "74f065f02f64f3735d5ebce957115999891f0f767367142fbba028a0b1ec85a5",
+            "run_id": "FG_Run_1796318735582540200_4224",
+            "marker_prefix": "FG_NEBULA_MEMORY_MARKER_2026_",
+            "expected_runtime_marker": "FG_NEBULA_MEMORY_MARKER_2026_FG_Run_1796318735582540200_4224",
+            "prefix_found": true,
+            "runtime_marker_found": false,
+            "prefix_matches": [
+                {
+                    "encoding": "ascii",
+                    "file_offset": 1237644,
+                    "file_offset_hex": "0x12e28c"
+                }
+            ],
+            "runtime_matches": [],
+            "examination_status": "static_prefix_only",
+            "acquisition_scope": "partial_memory_region",
+            "limitation": "Static prefix recovery does not establish runtime marker recovery. Missing marker bytes do not establish absence from the entire process memory."
+        },
+        "feature_ids": [
+            "F19"
+        ]
+    },
+    {
+        "event_id": "TR-MEM-002",
+        "analysis_id": "TRIAGE_WIN10_001",
+        "evidence_source": "triage",
+        "category": "memory",
+        "action": "memory_marker_examination",
+        "timestamp_utc": null,
+        "relative_time_ms": null,
+        "process_name": "ForensicGap_Test.exe",
+        "process_id": 4224,
+        "parent_process_id": null,
+        "target": "4224-63-0x00007FF6B5440000-0x00007FF6B55B4000-memory.dmp",
+        "observation_type": "derived_observation",
+        "source_file": "triage_windows10/memory/4224-63-0x00007FF6B5440000-0x00007FF6B55B4000-memory.dmp",
+        "source_locator": "Byte search within captured memory region",
+        "details": {
+            "size_bytes": 1523712,
+            "sha256": "ce21ea7d1733cc5e9e214ced624302bd643397f3ff8fdc5583cabd4b040b62c8",
+            "run_id": "FG_Run_1796318735582540200_4224",
+            "marker_prefix": "FG_NEBULA_MEMORY_MARKER_2026_",
+            "expected_runtime_marker": "FG_NEBULA_MEMORY_MARKER_2026_FG_Run_1796318735582540200_4224",
+            "prefix_found": true,
+            "runtime_marker_found": false,
+            "prefix_matches": [
+                {
+                    "encoding": "ascii",
+                    "file_offset": 1237644,
+                    "file_offset_hex": "0x12e28c"
+                }
+            ],
+            "runtime_matches": [],
+            "examination_status": "static_prefix_only",
+            "acquisition_scope": "partial_memory_region",
+            "limitation": "Static prefix recovery does not establish runtime marker recovery. Missing marker bytes do not establish absence from the entire process memory."
+        },
+        "feature_ids": [
+            "F19"
+        ]
+    }
+]

@@ -1,0 +1,84 @@
+{
+    "anyrun_windows10": [
+        {
+            "file": "artifacts\\ground_truth.jsonl",
+            "expected_sha256": "e9e7564ca3d96361a0780da92dd68456f74c34116918877522e12635655cf95b",
+            "actual_sha256": "e9e7564ca3d96361a0780da92dd68456f74c34116918877522e12635655cf95b",
+            "status": "VERIFIED"
+        },
+        {
+            "file": "artifacts\\ground_truth.jsonl.7z",
+            "expected_sha256": "cedb96c80f64ae67bdf3ed36b424eec67e18d8d35ccb726669365d928f38f4cd",
+            "actual_sha256": "cedb96c80f64ae67bdf3ed36b424eec67e18d8d35ccb726669365d928f38f4cd",
+            "status": "VERIFIED"
+        },
+        {
+            "file": "artifacts\\ground_truth.jsonl.zip",
+            "expected_sha256": "a6233d4d6944d71c8ba41b6a4a108db7ff4411a2483b8a29eb17d6539210b76f",
+            "actual_sha256": "a6233d4d6944d71c8ba41b6a4a108db7ff4411a2483b8a29eb17d6539210b76f",
+            "status": "VERIFIED"
+        },
+        {
+            "file": "logs\\ANYRUN_Modified_Files.txt",
+            "expected_sha256": "b58c853cb86e968d4e801b3a6920056c294289e149942776fc91f4d6602e3de1",
+            "actual_sha256": "b58c853cb86e968d4e801b3a6920056c294289e149942776fc91f4d6602e3de1",
+            "status": "VERIFIED"
+        },
+        {
+            "file": "logs\\ANYRUN_Registry_Events.txt",
+            "expected_sha256": "f5a403abcdbcf741ab09fd2c3a8bb05adfa7edf294b412ee754a4b48a0d62c94",
+            "actual_sha256": "f5a403abcdbcf741ab09fd2c3a8bb05adfa7edf294b412ee754a4b48a0d62c94",
+            "status": "VERIFIED"
+        },
+        {
+            "file": "reports\\c368a0e9-abe7-4a45-a043-a0220e713075.report.html",
+            "expected_sha256": "6d644d40cac052bcd1ca058941a3605450d9bba65a764fb64d9aad360fd01282",
+            "actual_sha256": "6d644d40cac052bcd1ca058941a3605450d9bba65a764fb64d9aad360fd01282",
+            "status": "VERIFIED"
+        },
+        {
+            "file": "reports\\graph.svg",
+            "expected_sha256": "3afabc64aabee25866ddff27d9cab67e4232e8aaf454ffeaaa7281220e7824a9",
+            "actual_sha256": "3afabc64aabee25866ddff27d9cab67e4232e8aaf454ffeaaa7281220e7824a9",
+            "status": "VERIFIED"
+        },
+        {
+            "file": "reports\\iocs.json",
+            "expected_sha256": "bc5a326390cc69bf2f892c1d96a640339e9f6f5f6d76c8d3e9e60e73854178ef",
+            "actual_sha256": "bc5a326390cc69bf2f892c1d96a640339e9f6f5f6d76c8d3e9e60e73854178ef",
+            "status": "VERIFIED"
+        },
+        {
+            "file": "reports\\Malware analysis ForensicGap_Test.exe No threats detected _ ANY.RUN - Malware Sandbox Online.pdf",
+            "expected_sha256": "6149e1cbffdef47beb942b6fcb8478d58f1ac347294ae1a3374a088d0a8e9fe8",
+            "actual_sha256": "6149e1cbffdef47beb942b6fcb8478d58f1ac347294ae1a3374a088d0a8e9fe8",
+            "status": "VERIFIED"
+        }
+    ],
+    "triage_windows10": [
+        {
+            "file": "logs\\Triage_Windows10_Process_Events.txt",
+            "expected_sha256": "a0d6b7252d9cf1c7e820ee3c96dabeec2d488f7d7a148870d593ebcf1a931687",
+            "actual_sha256": "a0d6b7252d9cf1c7e820ee3c96dabeec2d488f7d7a148870d593ebcf1a931687",
+            "status": "VERIFIED"
+        },
+        {
+            "file": "memory\\4224-44-0x00007FF6B5440000-0x00007FF6B55B4000-memory.dmp",
+            "expected_sha256": "74f065f02f64f3735d5ebce957115999891f0f767367142fbba028a0b1ec85a5",
+            "actual_sha256": "74f065f02f64f3735d5ebce957115999891f0f767367142fbba028a0b1ec85a5",
+            "status": "VERIFIED"
+        },
+        {
+            "file": "memory\\4224-63-0x00007FF6B5440000-0x00007FF6B55B4000-memory.dmp",
+            "expected_sha256": "ce21ea7d1733cc5e9e214ced624302bd643397f3ff8fdc5583cabd4b040b62c8",
+            "actual_sha256": "ce21ea7d1733cc5e9e214ced624302bd643397f3ff8fdc5583cabd4b040b62c8",
+            "status": "VERIFIED"
+        },
+        {
+            "file": "reports\\d7b75e23eae7a78c0141ad179b79ff2eca28b0ca750f1abf5cb1ed06314d7f8a _ Triage™.pdf",
+            "expected_sha256": "7f5fb89d15ff118f7286614fed6ab7910c730a96a6d4a62277d0f44088b507d9",
+            "actual_sha256": "7f5fb89d15ff118f7286614fed6ab7910c730a96a6d4a62277d0f44088b507d9",
+            "status": "VERIFIED"
+        }
+    ]
+}

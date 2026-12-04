@@ -1,0 +1,423 @@
+[
+    {
+        "event_id": "AR-FS-001",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "evidence_source": "anyrun",
+        "category": "filesystem",
+        "action": "modified_file_observed",
+        "timestamp_utc": null,
+        "relative_time_ms": 158,
+        "process_name": "ForensicGap_Test.exe",
+        "process_id": 2932,
+        "parent_process_id": null,
+        "target": "C:\\Users\\admin\\AppData\\Local\\Temp\\experiments\\FG_Run_1796352141914096500_2932\\Experiment_Profile.json",
+        "observation_type": "artifact_metadata",
+        "source_file": "anyrun_windows10/logs/ANYRUN_Modified_Files.txt",
+        "source_locator": "Modified files record 1",
+        "details": {
+            "file_name": "Experiment_Profile.json",
+            "file_type": "text/data",
+            "size_bytes": 170,
+            "reported_size": "170 b",
+            "hash": "ae7313583ccf92d978f324630f7ad81a",
+            "hash_algorithm": "MD5",
+            "run_id": "FG_Run_1796352141914096500_2932"
+        },
+        "feature_ids": [
+            "F15"
+        ]
+    },
+    {
+        "event_id": "AR-FS-002",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "evidence_source": "anyrun",
+        "category": "filesystem",
+        "action": "modified_file_observed",
+        "timestamp_utc": null,
+        "relative_time_ms": 162,
+        "process_name": "ForensicGap_Test.exe",
+        "process_id": 2932,
+        "parent_process_id": null,
+        "target": "C:\\Users\\admin\\AppData\\Local\\Temp\\experiments\\FG_Run_1796352141914096500_2932\\FG_ArtifactVault\\Operation_BlueTrace.txt",
+        "observation_type": "artifact_metadata",
+        "source_file": "anyrun_windows10/logs/ANYRUN_Modified_Files.txt",
+        "source_locator": "Modified files record 2",
+        "details": {
+            "file_name": "Operation_BlueTrace.txt",
+            "file_type": "text/data",
+            "size_bytes": 63,
+            "reported_size": "63 b",
+            "hash": "5cdb24f617fd946be00312a9583ebf7c",
+            "hash_algorithm": "MD5",
+            "run_id": "FG_Run_1796352141914096500_2932"
+        },
+        "feature_ids": [
+            "F04",
+            "F06"
+        ]
+    },
+    {
+        "event_id": "AR-FS-003",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "evidence_source": "anyrun",
+        "category": "filesystem",
+        "action": "modified_file_observed",
+        "timestamp_utc": null,
+        "relative_time_ms": 167,
+        "process_name": "ForensicGap_Test.exe",
+        "process_id": 2932,
+        "parent_process_id": null,
+        "target": "C:\\Users\\admin\\AppData\\Local\\Temp\\experiments\\FG_Run_1796352141914096500_2932\\FG_ArtifactVault\\BlueTrace_Replica.txt",
+        "observation_type": "artifact_metadata",
+        "source_file": "anyrun_windows10/logs/ANYRUN_Modified_Files.txt",
+        "source_locator": "Modified files record 3",
+        "details": {
+            "file_name": "BlueTrace_Replica.txt",
+            "file_type": "text/data",
+            "size_bytes": 99,
+            "reported_size": "99 b",
+            "hash": "6e665f1a5a90c2d88f116d10effa488c",
+            "hash_algorithm": "MD5",
+            "run_id": "FG_Run_1796352141914096500_2932"
+        },
+        "feature_ids": [
+            "F07"
+        ]
+    },
+    {
+        "event_id": "AR-FS-004",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "evidence_source": "anyrun",
+        "category": "filesystem",
+        "action": "modified_file_observed",
+        "timestamp_utc": null,
+        "relative_time_ms": 170,
+        "process_name": "ForensicGap_Test.exe",
+        "process_id": 2932,
+        "parent_process_id": null,
+        "target": "C:\\Users\\admin\\AppData\\Local\\Temp\\experiments\\FG_Run_1796352141914096500_2932\\FG_ArtifactVault\\BlueTrace_Archived.txt",
+        "observation_type": "artifact_metadata",
+        "source_file": "anyrun_windows10/logs/ANYRUN_Modified_Files.txt",
+        "source_locator": "Modified files record 4",
+        "details": {
+            "file_name": "BlueTrace_Archived.txt",
+            "file_type": "text/data",
+            "size_bytes": 99,
+            "reported_size": "99 b",
+            "hash": "6e665f1a5a90c2d88f116d10effa488c",
+            "hash_algorithm": "MD5",
+            "run_id": "FG_Run_1796352141914096500_2932"
+        },
+        "feature_ids": [
+            "F08"
+        ]
+    },
+    {
+        "event_id": "AR-FS-005",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "evidence_source": "anyrun",
+        "category": "filesystem",
+        "action": "modified_file_observed",
+        "timestamp_utc": null,
+        "relative_time_ms": 172,
+        "process_name": "ForensicGap_Test.exe",
+        "process_id": 2932,
+        "parent_process_id": null,
+        "target": "C:\\Users\\admin\\AppData\\Local\\Temp\\experiments\\FG_Run_1796352141914096500_2932\\FG_ArtifactVault\\FG_TemporaryTrace.txt",
+        "observation_type": "artifact_metadata",
+        "source_file": "anyrun_windows10/logs/ANYRUN_Modified_Files.txt",
+        "source_locator": "Modified files record 5",
+        "details": {
+            "file_name": "FG_TemporaryTrace.txt",
+            "file_type": "text/data",
+            "size_bytes": 31,
+            "reported_size": "31 b",
+            "hash": "18b1cc24226f70d6ccb0154ff222e8c7",
+            "hash_algorithm": "MD5",
+            "run_id": "FG_Run_1796352141914096500_2932"
+        },
+        "feature_ids": [
+            "F09"
+        ]
+    },
+    {
+        "event_id": "AR-FS-006",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "evidence_source": "anyrun",
+        "category": "filesystem",
+        "action": "modified_file_observed",
+        "timestamp_utc": null,
+        "relative_time_ms": 184,
+        "process_name": "ForensicGap_Test.exe",
+        "process_id": 2932,
+        "parent_process_id": null,
+        "target": "C:\\Users\\admin\\AppData\\Local\\Temp\\experiments\\FG_Run_1796352141914096500_2932\\FG_ArtifactVault\\Advanced_Evidence\\AI_Prompt_Trace.json",
+        "observation_type": "artifact_metadata",
+        "source_file": "anyrun_windows10/logs/ANYRUN_Modified_Files.txt",
+        "source_locator": "Modified files record 6",
+        "details": {
+            "file_name": "AI_Prompt_Trace.json",
+            "file_type": "text/data",
+            "size_bytes": 531,
+            "reported_size": "531 b",
+            "hash": "d8f1eed55c01a59a6fa91731a9e398bb",
+            "hash_algorithm": "MD5",
+            "run_id": "FG_Run_1796352141914096500_2932"
+        },
+        "feature_ids": [
+            "F24"
+        ]
+    },
+    {
+        "event_id": "AR-FS-007",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "evidence_source": "anyrun",
+        "category": "filesystem",
+        "action": "modified_file_observed",
+        "timestamp_utc": null,
+        "relative_time_ms": 184,
+        "process_name": "ForensicGap_Test.exe",
+        "process_id": 2932,
+        "parent_process_id": null,
+        "target": "C:\\Users\\admin\\AppData\\Local\\Temp\\experiments\\FG_Run_1796352141914096500_2932\\FG_ArtifactVault\\Advanced_Evidence\\Project_Nebula_Report.txt",
+        "observation_type": "artifact_metadata",
+        "source_file": "anyrun_windows10/logs/ANYRUN_Modified_Files.txt",
+        "source_locator": "Modified files record 7",
+        "details": {
+            "file_name": "Project_Nebula_Report.txt",
+            "file_type": "text/data",
+            "size_bytes": 127,
+            "reported_size": "127 b",
+            "hash": "efc3e45c4876760a1895a58e8b016267",
+            "hash_algorithm": "MD5",
+            "run_id": "FG_Run_1796352141914096500_2932"
+        },
+        "feature_ids": [
+            "F18"
+        ]
+    },
+    {
+        "event_id": "AR-FS-008",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "evidence_source": "anyrun",
+        "category": "filesystem",
+        "action": "modified_file_observed",
+        "timestamp_utc": null,
+        "relative_time_ms": 184,
+        "process_name": "ForensicGap_Test.exe",
+        "process_id": 2932,
+        "parent_process_id": null,
+        "target": "C:\\Users\\admin\\AppData\\Local\\Temp\\experiments\\FG_Run_1796352141914096500_2932\\FG_ArtifactVault\\Advanced_Evidence\\Integrity_After.txt",
+        "observation_type": "artifact_metadata",
+        "source_file": "anyrun_windows10/logs/ANYRUN_Modified_Files.txt",
+        "source_locator": "Modified files record 8",
+        "details": {
+            "file_name": "Integrity_After.txt",
+            "file_type": "text/data",
+            "size_bytes": 57,
+            "reported_size": "57 b",
+            "hash": "86cbb9a3ea2d644e6d8557f7f931bdf6",
+            "hash_algorithm": "MD5",
+            "run_id": "FG_Run_1796352141914096500_2932"
+        },
+        "feature_ids": [
+            "F21"
+        ]
+    },
+    {
+        "event_id": "AR-FS-009",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "evidence_source": "anyrun",
+        "category": "filesystem",
+        "action": "modified_file_observed",
+        "timestamp_utc": null,
+        "relative_time_ms": 184,
+        "process_name": "ForensicGap_Test.exe",
+        "process_id": 2932,
+        "parent_process_id": null,
+        "target": "C:\\Users\\admin\\AppData\\Local\\Temp\\experiments\\FG_Run_1796352141914096500_2932\\FG_ArtifactVault\\Advanced_Evidence\\Integrity_Before.txt",
+        "observation_type": "artifact_metadata",
+        "source_file": "anyrun_windows10/logs/ANYRUN_Modified_Files.txt",
+        "source_locator": "Modified files record 9",
+        "details": {
+            "file_name": "Integrity_Before.txt",
+            "file_type": "text/data",
+            "size_bytes": 31,
+            "reported_size": "31 b",
+            "hash": "706f2b945312a964553fa4663506af1c",
+            "hash_algorithm": "MD5",
+            "run_id": "FG_Run_1796352141914096500_2932"
+        },
+        "feature_ids": [
+            "F21"
+        ]
+    },
+    {
+        "event_id": "AR-FS-010",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "evidence_source": "anyrun",
+        "category": "filesystem",
+        "action": "modified_file_observed",
+        "timestamp_utc": null,
+        "relative_time_ms": 184,
+        "process_name": "ForensicGap_Test.exe",
+        "process_id": 2932,
+        "parent_process_id": null,
+        "target": "C:\\Users\\admin\\AppData\\Local\\Temp\\experiments\\FG_Run_1796352141914096500_2932\\FG_ArtifactVault\\Advanced_Evidence\\AI_Generated_Analysis.txt",
+        "observation_type": "artifact_metadata",
+        "source_file": "anyrun_windows10/logs/ANYRUN_Modified_Files.txt",
+        "source_locator": "Modified files record 10",
+        "details": {
+            "file_name": "AI_Generated_Analysis.txt",
+            "file_type": "text/data",
+            "size_bytes": 447,
+            "reported_size": "447 b",
+            "hash": "044dc9863026c64380c0893cd9f903e0",
+            "hash_algorithm": "MD5",
+            "run_id": "FG_Run_1796352141914096500_2932"
+        },
+        "feature_ids": [
+            "F25"
+        ]
+    },
+    {
+        "event_id": "AR-FS-011",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "evidence_source": "anyrun",
+        "category": "filesystem",
+        "action": "modified_file_observed",
+        "timestamp_utc": null,
+        "relative_time_ms": 184,
+        "process_name": "ForensicGap_Test.exe",
+        "process_id": 2932,
+        "parent_process_id": null,
+        "target": "C:\\Users\\admin\\AppData\\Local\\Temp\\experiments\\FG_Run_1796352141914096500_2932\\FG_ArtifactVault\\Advanced_Evidence\\AI_Decision_Provenance.txt",
+        "observation_type": "artifact_metadata",
+        "source_file": "anyrun_windows10/logs/ANYRUN_Modified_Files.txt",
+        "source_locator": "Modified files record 11",
+        "details": {
+            "file_name": "AI_Decision_Provenance.txt",
+            "file_type": "text/data",
+            "size_bytes": 269,
+            "reported_size": "269 b",
+            "hash": "0f8ec973b67f2b8c307cdd498862d4c9",
+            "hash_algorithm": "MD5",
+            "run_id": "FG_Run_1796352141914096500_2932"
+        },
+        "feature_ids": [
+            "F25"
+        ]
+    },
+    {
+        "event_id": "AR-FS-012",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "evidence_source": "anyrun",
+        "category": "filesystem",
+        "action": "modified_file_observed",
+        "timestamp_utc": null,
+        "relative_time_ms": 30204,
+        "process_name": "ForensicGap_Test.exe",
+        "process_id": 2932,
+        "parent_process_id": null,
+        "target": "C:\\Users\\admin\\AppData\\Local\\Temp\\experiments\\FG_Run_1796352141914096500_2932\\FG_ArtifactVault\\Advanced_Evidence\\Nebula_Evidence_Archive.txt.gz",
+        "observation_type": "artifact_metadata",
+        "source_file": "anyrun_windows10/logs/ANYRUN_Modified_Files.txt",
+        "source_locator": "Modified files record 12",
+        "details": {
+            "file_name": "Nebula_Evidence_Archive.txt.gz",
+            "file_type": "archive",
+            "size_bytes": 132,
+            "reported_size": "132 b",
+            "hash": "bd04745775f324d384e42e5afafd9508",
+            "hash_algorithm": "MD5",
+            "run_id": "FG_Run_1796352141914096500_2932"
+        },
+        "feature_ids": [
+            "F18"
+        ]
+    },
+    {
+        "event_id": "AR-FS-013",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "evidence_source": "anyrun",
+        "category": "filesystem",
+        "action": "modified_file_observed",
+        "timestamp_utc": null,
+        "relative_time_ms": 30204,
+        "process_name": "ForensicGap_Test.exe",
+        "process_id": 2932,
+        "parent_process_id": null,
+        "target": "C:\\Users\\admin\\AppData\\Local\\Temp\\experiments\\FG_Run_1796352141914096500_2932\\FG_ArtifactVault\\Advanced_Evidence\\Integrity_Manifest.txt",
+        "observation_type": "artifact_metadata",
+        "source_file": "anyrun_windows10/logs/ANYRUN_Modified_Files.txt",
+        "source_locator": "Modified files record 13",
+        "details": {
+            "file_name": "Integrity_Manifest.txt",
+            "file_type": "text/data",
+            "size_bytes": 372,
+            "reported_size": "372 b",
+            "hash": "a65fad26e7d6c546efa683703228306a",
+            "hash_algorithm": "MD5",
+            "run_id": "FG_Run_1796352141914096500_2932"
+        },
+        "feature_ids": [
+            "F21"
+        ]
+    },
+    {
+        "event_id": "AR-FS-014",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "evidence_source": "anyrun",
+        "category": "filesystem",
+        "action": "modified_file_observed",
+        "timestamp_utc": null,
+        "relative_time_ms": 30221,
+        "process_name": "ForensicGap_Test.exe",
+        "process_id": 2932,
+        "parent_process_id": null,
+        "target": "C:\\Users\\admin\\AppData\\Local\\Temp\\experiments\\FG_Run_1796352141914096500_2932\\Experiment_Summary.json",
+        "observation_type": "artifact_metadata",
+        "source_file": "anyrun_windows10/logs/ANYRUN_Modified_Files.txt",
+        "source_locator": "Modified files record 14",
+        "details": {
+            "file_name": "Experiment_Summary.json",
+            "file_type": "text/data",
+            "size_bytes": 331,
+            "reported_size": "331 b",
+            "hash": "b21da42c26c4461606af69781b14c70b",
+            "hash_algorithm": "MD5",
+            "run_id": "FG_Run_1796352141914096500_2932"
+        },
+        "feature_ids": [
+            "F15"
+        ]
+    },
+    {
+        "event_id": "AR-FS-015",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "evidence_source": "anyrun",
+        "category": "filesystem",
+        "action": "modified_file_observed",
+        "timestamp_utc": null,
+        "relative_time_ms": 30229,
+        "process_name": "ForensicGap_Test.exe",
+        "process_id": 2932,
+        "parent_process_id": null,
+        "target": "C:\\Users\\admin\\AppData\\Local\\Temp\\experiments\\FG_Run_1796352141914096500_2932\\ground_truth.jsonl",
+        "observation_type": "artifact_metadata",
+        "source_file": "anyrun_windows10/logs/ANYRUN_Modified_Files.txt",
+        "source_locator": "Modified files record 15",
+        "details": {
+            "file_name": "ground_truth.jsonl",
+            "file_type": "text/data",
+            "size_bytes": null,
+            "reported_size": "30 Kb",
+            "hash": "02ad77d24cf34857e55c99bc10d3f4b9",
+            "hash_algorithm": "MD5",
+            "run_id": "FG_Run_1796352141914096500_2932"
+        },
+        "feature_ids": [
+            "F15"
+        ]
+    }
+]
