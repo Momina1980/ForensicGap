@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 \# ForensicGap
 
 
@@ -232,3 +233,7 @@ Module 1 implementation and regression testing are complete. Endpoint acquisitio
 
 Sandbox observations do not independently establish that the same behavior occurred on the endpoint. Final verification will be performed during subsequent project modules.
 
+=======
+# ForensicGap
+Evidence-aware cross-artifact verification of malware behavior using sandbox reports and Windows endpoint forensic evidence.
+>>>>>>> ebf71c5e39a6fb1aa8e88cd7b33f0600b3dfe022
