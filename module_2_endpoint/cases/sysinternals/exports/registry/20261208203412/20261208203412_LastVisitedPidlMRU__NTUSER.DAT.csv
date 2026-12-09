@@ -1,0 +1,113 @@
+﻿ValueName,BatchKeyPath,MruPosition,BatchValueName,Executable,AbsolutePath,OpenedOn,Details
+1,ROOT\Software\Microsoft\Windows\CurrentVersion\Explorer\ComDlg32\LastVisitedPidlMRU,0,1,PickerHost.exe,This PC\C:\Users\Public\Downloads,2022-11-15 21:18:51.3712659,"Value: This PC
+Shell Type: Root folder: GUID
+
+
+
+Value: C:
+Shell Type: Drive letter
+
+
+
+Short name: Users
+Modified: 19/03/2019 1:01:30.000 pm  +00:00
+
+Value: Users
+Shell Type: Directory
+
+
+Extension blocks found: 1
+---------------------- Block 0 ----------------------
+Signature: 0xbeef0004
+Size: 100
+Version: 9
+Version Offset: 0x14
+
+Identifier: 2E (Windows 8.1/Windows 10)
+
+Created On: 15/09/2018 6:09:28.000 am  +00:00
+Last Access: 15/11/2022 9:16:10.000 pm  +00:00
+
+Long Name: Users
+Localised Name: @shell32.dll,-21813
+
+MFT Entry Number: 1746
+MFT Sequence Number: 1
+
+File system hint: NTFS
+
+--------------------------------------------------
+
+
+Short name: Public
+Modified: 19/03/2019 1:00:14.000 pm  +00:00
+
+Value: Public
+Shell Type: Directory
+
+
+Extension blocks found: 1
+---------------------- Block 0 ----------------------
+Signature: 0xbeef0004
+Size: 102
+Version: 9
+Version Offset: 0x16
+
+Identifier: 2E (Windows 8.1/Windows 10)
+
+Created On: 15/09/2018 7:33:52.000 am  +00:00
+Last Access: 15/11/2022 9:16:10.000 pm  +00:00
+
+Long Name: Public
+Localised Name: @shell32.dll,-21816
+
+MFT Entry Number: 1795
+MFT Sequence Number: 1
+
+File system hint: NTFS
+
+--------------------------------------------------
+
+
+Short name: Downloads
+Modified: 15/09/2018 7:33:56.000 am  +00:00
+
+Value: Downloads
+Shell Type: Directory
+
+
+Extension blocks found: 1
+---------------------- Block 0 ----------------------
+Signature: 0xbeef0004
+Size: 108
+Version: 9
+Version Offset: 0x18
+
+Identifier: 2E (Windows 8.1/Windows 10)
+
+Created On: 15/09/2018 7:33:52.000 am  +00:00
+Last Access: 19/03/2019 1:01:36.000 pm  +00:00
+
+Long Name: Downloads
+Localised Name: @shell32.dll,-21808
+
+MFT Entry Number: 1798
+MFT Sequence Number: 1
+
+File system hint: NTFS
+
+--------------------------------------------------
+
+
+"
+0,ROOT\Software\Microsoft\Windows\CurrentVersion\Explorer\ComDlg32\LastVisitedPidlMRU,1,0,notepad.exe,This PC\Documents,,"Value: This PC
+Shell Type: Root folder: GUID
+
+
+
+Value: Documents
+Shell Type: Root folder: GUID
+
+
+
+"

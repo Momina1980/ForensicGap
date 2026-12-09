@@ -40,3 +40,13 @@ ground_truth*.jsonl
 *.bak
 *_report_extracted_text.txt
 
+# Module 2 reference documents and raw endpoint evidence
+_reference_docs/
+*.PML
+*.pml
+*.etl
+*.pcap
+*.pcapng
+/module_2_endpoint/cases/custom/raw/
+/module_2_endpoint/cases/sysinternals/raw/
+

@@ -1,0 +1,15 @@
+[01:33:17.803 INF] AmcacheParser version 2026.11.0
+
+Author: Eric Zimmerman (saericzimmerman@gmail.com)
+https://github.com/EricZimmerman/AmcacheParser
+[01:33:17.818 INF] Command line: -f D:\ForensicGap_Work\ForensicGap\module_2_endpoint\cases\sysinternals\raw\filesystem\Amcache.hve --csv D:\ForensicGap_Work\ForensicGap\module_2_endpoint\cases\sysinternals\exports\amcache
+[01:33:17.819 INF] Console log: D:\ForensicGap_Work\ForensicGap\module_2_endpoint\cases\sysinternals\exports\amcache\20261208203317_AmcacheParser_2026.11.0_ConsoleLog.txt
+[01:33:17.822 WRN] Warning: Administrator privileges not found!
+[01:33:17.824 INF] Amcache data found: registry hive (Amcache.hve)
+[01:33:17.944 INF] D:\ForensicGap_Work\ForensicGap\module_2_endpoint\cases\sysinternals\raw\filesystem\Amcache.hve is in new format (registry hive, Root\Inventory* keys)
+[01:33:17.945 INF] Total file entries found: 36
+[01:33:17.947 INF] Total device containers found: 4
+[01:33:17.947 INF] Total device PnPs found: 83
+[01:33:17.947 INF] Found 36 unassociated file entry
+[01:33:17.948 INF] Results saved to: D:\ForensicGap_Work\ForensicGap\module_2_endpoint\cases\sysinternals\exports\amcache
+[01:33:17.948 INF] Total parsing time: 0.125 seconds

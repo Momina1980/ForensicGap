@@ -1,0 +1,550 @@
+{
+    "module": "module_2_endpoint",
+    "schema_version": "1.0.0",
+    "generated_utc": "2026-12-09T19:42:08.958752Z",
+    "cases": {
+        "custom": {
+            "case_id": "FG_CUSTOM_001",
+            "evidence_file": "output/custom_endpoint_evidence.json",
+            "status": "EVIDENCE_PRESENT",
+            "sample": {
+                "name": "ForensicGap_Test.exe",
+                "sha256": "d7b75e23eae7a78c0141ad179b79ff2eca28b0ca750f1abf5cb1ed06314d7f8a",
+                "sample_type": "benign_emulator",
+                "size_bytes": 3552225
+            },
+            "analysis_count": 1,
+            "event_count": 15,
+            "category_counts": {
+                "ai_simulation": 3,
+                "integrity": 5,
+                "other": 2,
+                "registry": 5
+            },
+            "observation_type_counts": {
+                "artifact_metadata": 15
+            },
+            "source_files": [
+                "Evidence_SHA256_Inventory.csv",
+                "raw/filesystem/experiments/FG_Run_1796841894113513700_5940/Experiment_Profile.json",
+                "raw/filesystem/experiments/FG_Run_1796841894113513700_5940/Experiment_Summary.json",
+                "raw/filesystem/experiments/FG_Run_1796841894113513700_5940/FG_ArtifactVault/Advanced_Evidence/AI_Decision_Provenance.txt",
+                "raw/filesystem/experiments/FG_Run_1796841894113513700_5940/FG_ArtifactVault/Advanced_Evidence/AI_Generated_Analysis.txt",
+                "raw/filesystem/experiments/FG_Run_1796841894113513700_5940/FG_ArtifactVault/Advanced_Evidence/AI_Prompt_Trace.json",
+                "raw/filesystem/experiments/FG_Run_1796841894113513700_5940/FG_ArtifactVault/Advanced_Evidence/Integrity_After.txt",
+                "raw/filesystem/experiments/FG_Run_1796841894113513700_5940/FG_ArtifactVault/Advanced_Evidence/Integrity_Before.txt",
+                "raw/filesystem/experiments/FG_Run_1796841894113513700_5940/FG_ArtifactVault/Advanced_Evidence/Integrity_Manifest.txt",
+                "raw/registry/HKCU_Run.reg",
+                "raw/registry/HKLM_Run.reg"
+            ],
+            "collection": {
+                "raw/procmon": {
+                    "path": "raw/procmon",
+                    "status": "EMPTY",
+                    "file_count": 0,
+                    "files": []
+                },
+                "raw/evtx": {
+                    "path": "raw/evtx",
+                    "status": "PRESENT",
+                    "file_count": 3,
+                    "files": [
+                        "raw/evtx/Application.evtx",
+                        "raw/evtx/Security.evtx",
+                        "raw/evtx/System.evtx"
+                    ]
+                },
+                "raw/registry": {
+                    "path": "raw/registry",
+                    "status": "PRESENT",
+                    "file_count": 5,
+                    "files": [
+                        "raw/registry/HKCU.hiv",
+                        "raw/registry/HKCU_Run.reg",
+                        "raw/registry/HKLM_Run.reg",
+                        "raw/registry/HKLM_SOFTWARE.hiv",
+                        "raw/registry/HKLM_SYSTEM.hiv"
+                    ]
+                },
+                "raw/filesystem": {
+                    "path": "raw/filesystem",
+                    "status": "PRESENT",
+                    "file_count": 13,
+                    "files": [
+                        "raw/filesystem/experiments/FG_Run_1796841894113513700_5940/Experiment_Profile.json",
+                        "raw/filesystem/experiments/FG_Run_1796841894113513700_5940/Experiment_Summary.json",
+                        "raw/filesystem/experiments/FG_Run_1796841894113513700_5940/FG_ArtifactVault/Advanced_Evidence/AI_Decision_Provenance.txt",
+                        "raw/filesystem/experiments/FG_Run_1796841894113513700_5940/FG_ArtifactVault/Advanced_Evidence/AI_Generated_Analysis.txt",
+                        "raw/filesystem/experiments/FG_Run_1796841894113513700_5940/FG_ArtifactVault/Advanced_Evidence/AI_Prompt_Trace.json",
+                        "raw/filesystem/experiments/FG_Run_1796841894113513700_5940/FG_ArtifactVault/Advanced_Evidence/Integrity_After.txt",
+                        "raw/filesystem/experiments/FG_Run_1796841894113513700_5940/FG_ArtifactVault/Advanced_Evidence/Integrity_Before.txt",
+                        "raw/filesystem/experiments/FG_Run_1796841894113513700_5940/FG_ArtifactVault/Advanced_Evidence/Integrity_Manifest.txt",
+                        "raw/filesystem/experiments/FG_Run_1796841894113513700_5940/FG_ArtifactVault/Advanced_Evidence/Nebula_Evidence_Archive.txt.gz",
+                        "raw/filesystem/experiments/FG_Run_1796841894113513700_5940/FG_ArtifactVault/Advanced_Evidence/Project_Nebula_Report.txt",
+                        "raw/filesystem/experiments/FG_Run_1796841894113513700_5940/FG_ArtifactVault/BlueTrace_Archived.txt",
+                        "raw/filesystem/experiments/FG_Run_1796841894113513700_5940/FG_ArtifactVault/Operation_BlueTrace.txt",
+                        "raw/filesystem/experiments/FG_Run_1796841894113513700_5940/ground_truth.jsonl"
+                    ]
+                },
+                "raw/memory": {
+                    "path": "raw/memory",
+                    "status": "EMPTY",
+                    "file_count": 0,
+                    "files": []
+                },
+                "exports": {
+                    "path": "exports",
+                    "status": "EMPTY",
+                    "file_count": 0,
+                    "files": []
+                },
+                "screenshots": {
+                    "path": "screenshots",
+                    "status": "EMPTY",
+                    "file_count": 0,
+                    "files": []
+                },
+                "reference": {
+                    "path": "reference",
+                    "status": "EMPTY",
+                    "file_count": 0,
+                    "files": []
+                }
+            },
+            "collection_notes_present": true,
+            "integrity": {
+                "inventory": "cases/custom/Evidence_SHA256_Inventory.csv",
+                "status": "VERIFIED",
+                "total_files": 21,
+                "verified": 21,
+                "mismatch": 0,
+                "missing": 0,
+                "invalid_path": 0,
+                "files": [
+                    {
+                        "file": "raw/evtx/Application.evtx",
+                        "expected_sha256": "e4c109a46c15bd88c127053efbd254376a3e6707ff416a3efdee94db7733b274",
+                        "actual_sha256": "e4c109a46c15bd88c127053efbd254376a3e6707ff416a3efdee94db7733b274",
+                        "status": "VERIFIED"
+                    },
+                    {
+                        "file": "raw/evtx/Security.evtx",
+                        "expected_sha256": "6178b6c0e5f7aef1e79ff06b09fa52ba723b08bca60f22ac13f8a8d9d2ec2cb8",
+                        "actual_sha256": "6178b6c0e5f7aef1e79ff06b09fa52ba723b08bca60f22ac13f8a8d9d2ec2cb8",
+                        "status": "VERIFIED"
+                    },
+                    {
+                        "file": "raw/evtx/System.evtx",
+                        "expected_sha256": "8d36ad521eec858d288e8828b3ff0ea0af984bd57bedc177ef3341c95ddaf92e",
+                        "actual_sha256": "8d36ad521eec858d288e8828b3ff0ea0af984bd57bedc177ef3341c95ddaf92e",
+                        "status": "VERIFIED"
+                    },
+                    {
+                        "file": "raw/filesystem/experiments/FG_Run_1796841894113513700_5940/Experiment_Profile.json",
+                        "expected_sha256": "ecaa2817d5aca9064f953cfa03b9af6108778e0f1f3f63e974201e942549ff15",
+                        "actual_sha256": "ecaa2817d5aca9064f953cfa03b9af6108778e0f1f3f63e974201e942549ff15",
+                        "status": "VERIFIED"
+                    },
+                    {
+                        "file": "raw/filesystem/experiments/FG_Run_1796841894113513700_5940/Experiment_Summary.json",
+                        "expected_sha256": "43b19f1979883d1ee0c42da3928cccab7720c03bfef5c835ce7ed9749099be6e",
+                        "actual_sha256": "43b19f1979883d1ee0c42da3928cccab7720c03bfef5c835ce7ed9749099be6e",
+                        "status": "VERIFIED"
+                    },
+                    {
+                        "file": "raw/filesystem/experiments/FG_Run_1796841894113513700_5940/FG_ArtifactVault/Advanced_Evidence/AI_Decision_Provenance.txt",
+                        "expected_sha256": "29d21cb2af124fbe3ad114b81338688bd81750bd934677855b1a0ba7a9693ea7",
+                        "actual_sha256": "29d21cb2af124fbe3ad114b81338688bd81750bd934677855b1a0ba7a9693ea7",
+                        "status": "VERIFIED"
+                    },
+                    {
+                        "file": "raw/filesystem/experiments/FG_Run_1796841894113513700_5940/FG_ArtifactVault/Advanced_Evidence/AI_Generated_Analysis.txt",
+                        "expected_sha256": "5dff37108759448cb99e79145dc31cb31dcc33cf74f1ca69c26bc40348c7cfe7",
+                        "actual_sha256": "5dff37108759448cb99e79145dc31cb31dcc33cf74f1ca69c26bc40348c7cfe7",
+                        "status": "VERIFIED"
+                    },
+                    {
+                        "file": "raw/filesystem/experiments/FG_Run_1796841894113513700_5940/FG_ArtifactVault/Advanced_Evidence/AI_Prompt_Trace.json",
+                        "expected_sha256": "913f8f38141b10c86ba76c4a48dd6c47fb50fe3b5bac94c72211546e30a4e10a",
+                        "actual_sha256": "913f8f38141b10c86ba76c4a48dd6c47fb50fe3b5bac94c72211546e30a4e10a",
+                        "status": "VERIFIED"
+                    },
+                    {
+                        "file": "raw/filesystem/experiments/FG_Run_1796841894113513700_5940/FG_ArtifactVault/Advanced_Evidence/Integrity_After.txt",
+                        "expected_sha256": "b7e206c40110b3fb5fc35a6d4c35ba99f8299fbd1012cea31b8278ed1d76365e",
+                        "actual_sha256": "b7e206c40110b3fb5fc35a6d4c35ba99f8299fbd1012cea31b8278ed1d76365e",
+                        "status": "VERIFIED"
+                    },
+                    {
+                        "file": "raw/filesystem/experiments/FG_Run_1796841894113513700_5940/FG_ArtifactVault/Advanced_Evidence/Integrity_Before.txt",
+                        "expected_sha256": "80151fb56e133496399f8fef696d17fee1c9248d001514c8d745a630cd970f20",
+                        "actual_sha256": "80151fb56e133496399f8fef696d17fee1c9248d001514c8d745a630cd970f20",
+                        "status": "VERIFIED"
+                    },
+                    {
+                        "file": "raw/filesystem/experiments/FG_Run_1796841894113513700_5940/FG_ArtifactVault/Advanced_Evidence/Integrity_Manifest.txt",
+                        "expected_sha256": "4abe6025bbff10b105b0b871ff5a0ece72ea5b0e2967246a19b25797b6d14907",
+                        "actual_sha256": "4abe6025bbff10b105b0b871ff5a0ece72ea5b0e2967246a19b25797b6d14907",
+                        "status": "VERIFIED"
+                    },
+                    {
+                        "file": "raw/filesystem/experiments/FG_Run_1796841894113513700_5940/FG_ArtifactVault/Advanced_Evidence/Nebula_Evidence_Archive.txt.gz",
+                        "expected_sha256": "45a0ad7e2155ac5bf41d01737de13f9e3bbf95f98fe0a64ce302fa3046e1ce07",
+                        "actual_sha256": "45a0ad7e2155ac5bf41d01737de13f9e3bbf95f98fe0a64ce302fa3046e1ce07",
+                        "status": "VERIFIED"
+                    },
+                    {
+                        "file": "raw/filesystem/experiments/FG_Run_1796841894113513700_5940/FG_ArtifactVault/Advanced_Evidence/Project_Nebula_Report.txt",
+                        "expected_sha256": "7b7205f6b5925b2b12824aa1eeb74d051bb59d3f0baccf14bc9e9d00c57b74e8",
+                        "actual_sha256": "7b7205f6b5925b2b12824aa1eeb74d051bb59d3f0baccf14bc9e9d00c57b74e8",
+                        "status": "VERIFIED"
+                    },
+                    {
+                        "file": "raw/filesystem/experiments/FG_Run_1796841894113513700_5940/FG_ArtifactVault/BlueTrace_Archived.txt",
+                        "expected_sha256": "05d5bf94bf174b80796e5339cc50a66f87fcf5fde875d9d2a5ba9c9b375c8221",
+                        "actual_sha256": "05d5bf94bf174b80796e5339cc50a66f87fcf5fde875d9d2a5ba9c9b375c8221",
+                        "status": "VERIFIED"
+                    },
+                    {
+                        "file": "raw/filesystem/experiments/FG_Run_1796841894113513700_5940/FG_ArtifactVault/Operation_BlueTrace.txt",
+                        "expected_sha256": "05d5bf94bf174b80796e5339cc50a66f87fcf5fde875d9d2a5ba9c9b375c8221",
+                        "actual_sha256": "05d5bf94bf174b80796e5339cc50a66f87fcf5fde875d9d2a5ba9c9b375c8221",
+                        "status": "VERIFIED"
+                    },
+                    {
+                        "file": "raw/filesystem/experiments/FG_Run_1796841894113513700_5940/ground_truth.jsonl",
+                        "expected_sha256": "d93790398e47928b0f01ed2e3938dc1a566fdf3d9dc2d3c937cee939ac4cdfbd",
+                        "actual_sha256": "d93790398e47928b0f01ed2e3938dc1a566fdf3d9dc2d3c937cee939ac4cdfbd",
+                        "status": "VERIFIED"
+                    },
+                    {
+                        "file": "raw/registry/HKCU.hiv",
+                        "expected_sha256": "e3a22ceea0b665c775b44bb604567cc649ae2b3af7b77782b8a907a2dd59910a",
+                        "actual_sha256": "e3a22ceea0b665c775b44bb604567cc649ae2b3af7b77782b8a907a2dd59910a",
+                        "status": "VERIFIED"
+                    },
+                    {
+                        "file": "raw/registry/HKCU_Run.reg",
+                        "expected_sha256": "20303a706e31957499df1cdb1415a058a84422856ed93e2217a981452dcb0481",
+                        "actual_sha256": "20303a706e31957499df1cdb1415a058a84422856ed93e2217a981452dcb0481",
+                        "status": "VERIFIED"
+                    },
+                    {
+                        "file": "raw/registry/HKLM_Run.reg",
+                        "expected_sha256": "37fda7ba5395177ffbb8796724e2206c4abb8e31eb06850b434174bb238527f3",
+                        "actual_sha256": "37fda7ba5395177ffbb8796724e2206c4abb8e31eb06850b434174bb238527f3",
+                        "status": "VERIFIED"
+                    },
+                    {
+                        "file": "raw/registry/HKLM_SOFTWARE.hiv",
+                        "expected_sha256": "61f4c9af322cdeb3020d46be590db5a07b45925fabf0b6c1c69076944a8dad62",
+                        "actual_sha256": "61f4c9af322cdeb3020d46be590db5a07b45925fabf0b6c1c69076944a8dad62",
+                        "status": "VERIFIED"
+                    },
+                    {
+                        "file": "raw/registry/HKLM_SYSTEM.hiv",
+                        "expected_sha256": "62f270474f0641021d5fc2aabc747ec1cc2a11fb3a2251c95e6d4f231a3ffe47",
+                        "actual_sha256": "62f270474f0641021d5fc2aabc747ec1cc2a11fb3a2251c95e6d4f231a3ffe47",
+                        "status": "VERIFIED"
+                    }
+                ]
+            },
+            "identity_verification": {
+                "status": "approved_reference_hash",
+                "source": null,
+                "sha256": "d7b75e23eae7a78c0141ad179b79ff2eca28b0ca750f1abf5cb1ed06314d7f8a",
+                "reference_sha256": "d7b75e23eae7a78c0141ad179b79ff2eca28b0ca750f1abf5cb1ed06314d7f8a"
+            },
+            "tools": {
+                "ForensicGap_Test.exe": [
+                    "1.7.0"
+                ],
+                "Registry Explorer / RECmd": []
+            },
+            "limitations": [
+                "Endpoint observations derive from exported forensic artifacts; live telemetry was not assumed available.",
+                "Missing artifacts are reported as collection gaps, not as evidence of absence.",
+                "Feature IDs are candidate associations, not verified behavior.",
+                "No parsed Procmon observations were available.",
+                "No parsed Sysmon/Security EVTX observations were available.",
+                "No parsed MFT/USN observations were available.",
+                "No parsed Prefetch/Amcache observations were available.",
+                "No parsed Browser history observations were available.",
+                "No parsed Memory marker observations were available.",
+                "No parsed Scheduled task/service observations were available.",
+                "ground_truth.jsonl is retained separately and is not merged into endpoint events.",
+                "Approved sample SHA-256 is a reference value; in-VM executable hash verification was not present."
+            ]
+        },
+        "sysinternals": {
+            "case_id": "FG_SYSINTERNALS_001",
+            "evidence_file": "output/sysinternals_endpoint_evidence.json",
+            "status": "EVIDENCE_PRESENT",
+            "sample": {
+                "name": "SysInternals[1].exe",
+                "sha256": "72e6d1728a546c2f3ee32c063ed09fa6ba8c46ac33b0dd2e354087c1ad26ef48",
+                "sample_type": "malware",
+                "size_bytes": null
+            },
+            "analysis_count": 1,
+            "event_count": 6148,
+            "category_counts": {
+                "filesystem": 91,
+                "network": 12,
+                "process": 197,
+                "registry": 195,
+                "system": 5653
+            },
+            "observation_type_counts": {
+                "artifact_metadata": 222,
+                "direct_event": 5926
+            },
+            "source_files": [
+                "exports/amcache/20261208202543_Amcache_UnassociatedFileEntries.csv",
+                "exports/amcache/20261208203317_Amcache_UnassociatedFileEntries.csv",
+                "exports/evtx/evtx_export.csv",
+                "exports/prefetch/prefetch_export.csv",
+                "exports/registry/20261208202546_RECmd_Batch_AllRegExecutablesFoundOrRun_Output.csv",
+                "exports/registry/20261208203412_RECmd_Batch_AllRegExecutablesFoundOrRun_Output.csv"
+            ],
+            "collection": {
+                "raw/evtx": {
+                    "path": "raw/evtx",
+                    "status": "PRESENT",
+                    "file_count": 3,
+                    "files": [
+                        "raw/evtx/Application.evtx",
+                        "raw/evtx/Security.evtx",
+                        "raw/evtx/System.evtx"
+                    ]
+                },
+                "raw/registry": {
+                    "path": "raw/registry",
+                    "status": "PRESENT",
+                    "file_count": 5,
+                    "files": [
+                        "raw/registry/NTUSER.DAT",
+                        "raw/registry/SAM",
+                        "raw/registry/SECURITY",
+                        "raw/registry/SOFTWARE",
+                        "raw/registry/SYSTEM"
+                    ]
+                },
+                "raw/filesystem": {
+                    "path": "raw/filesystem",
+                    "status": "PRESENT",
+                    "file_count": 6,
+                    "files": [
+                        "raw/filesystem/7Z.EXE-7FE1DBBC.pf",
+                        "raw/filesystem/AM_DELTA.EXE-F581BB16.pf",
+                        "raw/filesystem/Amcache.hve",
+                        "raw/filesystem/BGINFO.EXE-7A859B68.pf",
+                        "raw/filesystem/DLLHOST.EXE-893DDF55.pf",
+                        "raw/filesystem/INSTALL.EXE-F089F671.pf"
+                    ]
+                },
+                "raw/browser": {
+                    "path": "raw/browser",
+                    "status": "EMPTY",
+                    "file_count": 0,
+                    "files": []
+                },
+                "exports": {
+                    "path": "exports",
+                    "status": "PRESENT",
+                    "file_count": 33,
+                    "files": [
+                        "exports/amcache/20261208202543_Amcache_DeviceContainers.csv",
+                        "exports/amcache/20261208202543_Amcache_DevicePnps.csv",
+                        "exports/amcache/20261208202543_Amcache_DriverBinaries.csv",
+                        "exports/amcache/20261208202543_Amcache_DriverPackages.csv",
+                        "exports/amcache/20261208202543_Amcache_ShortCuts.csv",
+                        "exports/amcache/20261208202543_Amcache_UnassociatedFileEntries.csv",
+                        "exports/amcache/20261208202543_AmcacheParser_2026.11.0_ConsoleLog.txt",
+                        "exports/amcache/20261208203317_Amcache_DeviceContainers.csv",
+                        "exports/amcache/20261208203317_Amcache_DevicePnps.csv",
+                        "exports/amcache/20261208203317_Amcache_DriverBinaries.csv",
+                        "exports/amcache/20261208203317_Amcache_DriverPackages.csv",
+                        "exports/amcache/20261208203317_Amcache_ShortCuts.csv",
+                        "exports/amcache/20261208203317_Amcache_UnassociatedFileEntries.csv",
+                        "exports/amcache/20261208203317_AmcacheParser_2026.11.0_ConsoleLog.txt",
+                        "exports/evtx/20261208202544_EvtxECmd_2026.11.0_ConsoleLog.txt",
+                        "exports/evtx/20261208203347_EvtxECmd_2026.11.0_ConsoleLog.txt",
+                        "exports/evtx/evtx_export.csv",
+                        "exports/prefetch/20261208202542_PECmd_2026.11.0_ConsoleLog.txt",
+                        "exports/prefetch/20261208203209_PECmd_2026.11.0_ConsoleLog.txt",
+                        "exports/prefetch/prefetch_export.csv",
+                        "exports/prefetch/prefetch_export_Timeline.csv",
+                        "exports/registry/20261208202546/20261208202546_BamDam__SYSTEM.csv",
+                        "exports/registry/20261208202546/20261208202546_LastVisitedPidlMRU__NTUSER.DAT.csv",
+                        "exports/registry/20261208202546/20261208202546_RunMRU__NTUSER.DAT.csv",
+                        "exports/registry/20261208202546/20261208202546_UserAssist__NTUSER.DAT.csv",
+                        "exports/registry/20261208202546_RECmd_2026.11.0_ConsoleLog.txt",
+                        "exports/registry/20261208202546_RECmd_Batch_AllRegExecutablesFoundOrRun_Output.csv",
+                        "exports/registry/20261208203412/20261208203412_BamDam__SYSTEM.csv",
+                        "exports/registry/20261208203412/20261208203412_LastVisitedPidlMRU__NTUSER.DAT.csv",
+                        "exports/registry/20261208203412/20261208203412_RunMRU__NTUSER.DAT.csv",
+                        "exports/registry/20261208203412/20261208203412_UserAssist__NTUSER.DAT.csv",
+                        "exports/registry/20261208203412_RECmd_2026.11.0_ConsoleLog.txt",
+                        "exports/registry/20261208203412_RECmd_Batch_AllRegExecutablesFoundOrRun_Output.csv"
+                    ]
+                },
+                "screenshots": {
+                    "path": "screenshots",
+                    "status": "EMPTY",
+                    "file_count": 0,
+                    "files": []
+                }
+            },
+            "collection_notes_present": true,
+            "integrity": {
+                "inventory": "cases/sysinternals/Evidence_SHA256_Inventory.csv",
+                "status": "VERIFIED",
+                "total_files": 14,
+                "verified": 14,
+                "mismatch": 0,
+                "missing": 0,
+                "invalid_path": 0,
+                "files": [
+                    {
+                        "file": "raw/evtx/Application.evtx",
+                        "expected_sha256": "2bcc8538184a48a253dbd7051154d94c963f77092379c0a88d810dd5e3a96481",
+                        "actual_sha256": "2bcc8538184a48a253dbd7051154d94c963f77092379c0a88d810dd5e3a96481",
+                        "status": "VERIFIED"
+                    },
+                    {
+                        "file": "raw/evtx/Security.evtx",
+                        "expected_sha256": "dd2aef563c0f600ab7a3a49d15c2f3d18b02850afd9a19255dd282d94674765c",
+                        "actual_sha256": "dd2aef563c0f600ab7a3a49d15c2f3d18b02850afd9a19255dd282d94674765c",
+                        "status": "VERIFIED"
+                    },
+                    {
+                        "file": "raw/evtx/System.evtx",
+                        "expected_sha256": "7177a5dc47e9bc17e4f2f10ff809a94f9d6c6f1f8dc96358b3aadf2a97c31b63",
+                        "actual_sha256": "7177a5dc47e9bc17e4f2f10ff809a94f9d6c6f1f8dc96358b3aadf2a97c31b63",
+                        "status": "VERIFIED"
+                    },
+                    {
+                        "file": "raw/filesystem/7Z.EXE-7FE1DBBC.pf",
+                        "expected_sha256": "297a9cb299c2d2b3006aa1f0bcb729fca905800478312d831ace4d1d80194fca",
+                        "actual_sha256": "297a9cb299c2d2b3006aa1f0bcb729fca905800478312d831ace4d1d80194fca",
+                        "status": "VERIFIED"
+                    },
+                    {
+                        "file": "raw/filesystem/AM_DELTA.EXE-F581BB16.pf",
+                        "expected_sha256": "19c8d9649e737796cd3006bd24551cf4fef1a73a565b13b2c5dde011b9b952c0",
+                        "actual_sha256": "19c8d9649e737796cd3006bd24551cf4fef1a73a565b13b2c5dde011b9b952c0",
+                        "status": "VERIFIED"
+                    },
+                    {
+                        "file": "raw/filesystem/Amcache.hve",
+                        "expected_sha256": "236fdab5ae637b86a1b91e255fb55b40fae573475eeb42a4ef12fff4e6200474",
+                        "actual_sha256": "236fdab5ae637b86a1b91e255fb55b40fae573475eeb42a4ef12fff4e6200474",
+                        "status": "VERIFIED"
+                    },
+                    {
+                        "file": "raw/filesystem/BGINFO.EXE-7A859B68.pf",
+                        "expected_sha256": "c8f75b5becdd3934f6b9fb939bda852eb30fa93e3f7f5a9631a24ac466c88211",
+                        "actual_sha256": "c8f75b5becdd3934f6b9fb939bda852eb30fa93e3f7f5a9631a24ac466c88211",
+                        "status": "VERIFIED"
+                    },
+                    {
+                        "file": "raw/filesystem/DLLHOST.EXE-893DDF55.pf",
+                        "expected_sha256": "fbec13905ec6b2a7c44bb62f6c784a5a972bce52435700ffa0635b077d60bc60",
+                        "actual_sha256": "fbec13905ec6b2a7c44bb62f6c784a5a972bce52435700ffa0635b077d60bc60",
+                        "status": "VERIFIED"
+                    },
+                    {
+                        "file": "raw/filesystem/INSTALL.EXE-F089F671.pf",
+                        "expected_sha256": "ab90f883f17a011d1c4569b81b56c15ecf2ca69fa11d99f6f087817a20bc95ce",
+                        "actual_sha256": "ab90f883f17a011d1c4569b81b56c15ecf2ca69fa11d99f6f087817a20bc95ce",
+                        "status": "VERIFIED"
+                    },
+                    {
+                        "file": "raw/registry/NTUSER.DAT",
+                        "expected_sha256": "37feda40dd1392c5be2ce385d0e1e0cd76ba4c22ea197e0445d3637226764ade",
+                        "actual_sha256": "37feda40dd1392c5be2ce385d0e1e0cd76ba4c22ea197e0445d3637226764ade",
+                        "status": "VERIFIED"
+                    },
+                    {
+                        "file": "raw/registry/SAM",
+                        "expected_sha256": "41c92c52544860339492fc96ebf2040890460a25ecd6556a1effe1ca67017dc6",
+                        "actual_sha256": "41c92c52544860339492fc96ebf2040890460a25ecd6556a1effe1ca67017dc6",
+                        "status": "VERIFIED"
+                    },
+                    {
+                        "file": "raw/registry/SECURITY",
+                        "expected_sha256": "04b70a7623d6b078690a8342b3ac02bec3f3e800c68aae50e5ffc60c3c907ef3",
+                        "actual_sha256": "04b70a7623d6b078690a8342b3ac02bec3f3e800c68aae50e5ffc60c3c907ef3",
+                        "status": "VERIFIED"
+                    },
+                    {
+                        "file": "raw/registry/SOFTWARE",
+                        "expected_sha256": "87d1ef70c780526589ebcfa3a7835b7429a36711726b6fb302ff9f4d55936cf6",
+                        "actual_sha256": "87d1ef70c780526589ebcfa3a7835b7429a36711726b6fb302ff9f4d55936cf6",
+                        "status": "VERIFIED"
+                    },
+                    {
+                        "file": "raw/registry/SYSTEM",
+                        "expected_sha256": "077b8e5c30fb9e2e5759bde9d27cad26ffb2f39991d179b25faeca320457c888",
+                        "actual_sha256": "077b8e5c30fb9e2e5759bde9d27cad26ffb2f39991d179b25faeca320457c888",
+                        "status": "VERIFIED"
+                    }
+                ]
+            },
+            "identity_verification": {
+                "status": "unverified_reference_hash",
+                "source": null,
+                "sha256": "72e6d1728a546c2f3ee32c063ed09fa6ba8c46ac33b0dd2e354087c1ad26ef48",
+                "reference_sha256": "72e6d1728a546c2f3ee32c063ed09fa6ba8c46ac33b0dd2e354087c1ad26ef48"
+            },
+            "tools": {
+                "EvtxECmd": [],
+                "MFTECmd": [],
+                "PECmd": [],
+                "Registry Explorer / RECmd": []
+            },
+            "limitations": [
+                "Challenge 7 image was analyzed read-only and was never booted.",
+                "No memory dump or live telemetry was assumed available.",
+                "AmCache proves presence, not execution.",
+                "Published findings are hypotheses until independently recovered from the image.",
+                "Missing artifacts are reported as collection gaps, not as evidence of absence.",
+                "Feature IDs are intentionally empty for Case 2.",
+                "No controlled ground truth is available for Case 2.",
+                "sample_identity_verification: unverified_reference_hash",
+                "No parsed Autopsy/FTK export observations were available.",
+                "No parsed Scheduled task/service export observations were available.",
+                "Reference SHA-256 retained; in-image hash verification is pending."
+            ]
+        }
+    },
+    "overall": {
+        "status": "READY_FOR_HANDOVER",
+        "cases_built": [
+            "custom",
+            "sysinternals"
+        ],
+        "cases_missing": [],
+        "total_event_count": 6163,
+        "total_analysis_count": 2,
+        "integrity_statuses": {
+            "custom": "VERIFIED",
+            "sysinternals": "VERIFIED"
+        },
+        "identity_verification_statuses": {
+            "custom": "approved_reference_hash",
+            "sysinternals": "unverified_reference_hash"
+        },
+        "tools": {
+            "EvtxECmd": [],
+            "ForensicGap_Test.exe": [
+                "1.7.0"
+            ],
+            "MFTECmd": [],
+            "PECmd": [],
+            "Registry Explorer / RECmd": []
+        },
+        "limitation_count": 23
+    }
+}

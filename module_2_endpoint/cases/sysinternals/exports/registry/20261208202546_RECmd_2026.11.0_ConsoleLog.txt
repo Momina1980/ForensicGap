@@ -1,0 +1,24 @@
+[01:25:46.215 INF] RECmd version 2026.11.0
+
+Author: Eric Zimmerman (saericzimmerman@gmail.com)
+https://github.com/EricZimmerman/RECmd
+
+Note: Enclose all strings containing spaces (and all RegEx) with double quotes
+[01:25:46.233 INF] Command line: --bn D:\ForensicGap_Work\EZTools\net\RECmd\BatchExamples\AllRegExecutablesFoundOrRun.reb -d D:\ForensicGap_Work\ForensicGap\module_2_endpoint\cases\sysinternals\raw\registry --csv D:\ForensicGap_Work\ForensicGap\module_2_endpoint\cases\sysinternals\exports\registry
+[01:25:46.234 INF] Console log: D:\ForensicGap_Work\ForensicGap\module_2_endpoint\cases\sysinternals\exports\registry\20261208202546_RECmd_2026.11.0_ConsoleLog.txt
+[01:25:46.418 INF] Total hives found: 5
+[01:25:46.478 INF] Processing hive D:\ForensicGap_Work\ForensicGap\module_2_endpoint\cases\sysinternals\raw\registry\NTUSER.DAT
+[01:25:46.915 INF] Found key Software\Sysinternals\BGInfo and value EulaAccepted!
+[01:25:46.917 INF] Found key Software\Sysinternals\SDelete and value EulaAccepted!
+[01:25:46.918 INF] Processing hive D:\ForensicGap_Work\ForensicGap\module_2_endpoint\cases\sysinternals\raw\registry\SAM
+[01:25:46.925 INF] Processing hive D:\ForensicGap_Work\ForensicGap\module_2_endpoint\cases\sysinternals\raw\registry\SECURITY
+[01:25:46.927 INF] Processing hive D:\ForensicGap_Work\ForensicGap\module_2_endpoint\cases\sysinternals\raw\registry\SOFTWARE
+[01:25:49.584 INF] Processing hive D:\ForensicGap_Work\ForensicGap\module_2_endpoint\cases\sysinternals\raw\registry\SYSTEM
+[01:25:49.878 INF] Found key ControlSet001\Services\bam\State\UserSettings\S-1-5-18!
+[01:25:49.883 INF] Found key ControlSet001\Services\bam\State\UserSettings\S-1-5-21-321011808-3761883066-353627080-1000!
+[01:25:49.898 INF] Found key ControlSet001\Services\bam\State\UserSettings\S-1-5-21-321011808-3761883066-353627080-1001!
+[01:25:49.900 INF] Found key ControlSet001\Services\bam\State\UserSettings\S-1-5-90-0-1!
+[01:25:49.902 INF] Found key ControlSet001\Services\bam\State\UserSettings\S-1-5-90-0-2!
+[01:25:49.931 INF] Found 75 key/value pairs across 5 files
+[01:25:49.932 INF] Total search time: 3.449 seconds
+[01:25:49.933 INF] Saving batch mode CSV file to D:\ForensicGap_Work\ForensicGap\module_2_endpoint\cases\sysinternals\exports\registry\20261208202546_RECmd_Batch_AllRegExecutablesFoundOrRun_Output.csv

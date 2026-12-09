@@ -1,0 +1,312 @@
+[01:33:47.463 INF] EvtxECmd version 2026.11.0
+
+Author: Eric Zimmerman (saericzimmerman@gmail.com)
+https://github.com/EricZimmerman/evtx
+[01:33:47.476 INF] Command line: -d D:\ForensicGap_Work\ForensicGap\module_2_endpoint\cases\sysinternals\raw\evtx --csv D:\ForensicGap_Work\ForensicGap\module_2_endpoint\cases\sysinternals\exports\evtx --csvf evtx_export.csv
+[01:33:47.476 INF] Console log: D:\ForensicGap_Work\ForensicGap\module_2_endpoint\cases\sysinternals\exports\evtx\20261208203347_EvtxECmd_2026.11.0_ConsoleLog.txt
+[01:33:47.479 WRN] Warning: Administrator privileges not found!
+[01:33:47.479 INF] CSV output will be saved to D:\ForensicGap_Work\ForensicGap\module_2_endpoint\cases\sysinternals\exports\evtx\evtx_export.csv
+[01:33:47.743 INF] Maps loaded: 474
+[01:33:47.744 INF] Looking for event log files in D:\ForensicGap_Work\ForensicGap\module_2_endpoint\cases\sysinternals\raw\evtx
+[01:33:47.748 INF] Processing D:\ForensicGap_Work\ForensicGap\module_2_endpoint\cases\sysinternals\raw\evtx\Application.evtx...
+[01:33:47.763 INF] Chunk count: 10, Iterating records...
+[01:33:47.800 WRN] Record #: 14 (timestamp: 2019-03-19 12:59:30.1351093): Warning! Time just went backwards! Last seen time before change: 2019-03-19 20:59:28.4554551
+[01:33:47.806 INF] Event log details
+[01:33:47.806 INF] Flags: None
+Chunk count: 10
+Stored/Calculated CRC: D0D70BB1/D0D70BB1
+Earliest timestamp: 2019-03-19 12:59:29.4872244
+Latest timestamp:   2022-11-15 21:21:09.9419953
+Total event log records found: 609
+
+[01:33:47.808 INF] Records included: 609 Errors: 0 Events dropped: 0
+[01:33:47.808 INF] Metrics (including dropped events)
+[01:33:47.809 INF] Event ID	Count
+[01:33:47.811 INF] 0		1
+[01:33:47.811 INF] 1		16
+[01:33:47.811 INF] 3		4
+[01:33:47.811 INF] 5		2
+[01:33:47.811 INF] 15		14
+[01:33:47.811 INF] 16		2
+[01:33:47.811 INF] 33		2
+[01:33:47.811 INF] 100		5
+[01:33:47.811 INF] 102		13
+[01:33:47.811 INF] 105		18
+[01:33:47.812 INF] 108		5
+[01:33:47.812 INF] 258		3
+[01:33:47.812 INF] 260		5
+[01:33:47.812 INF] 270		2
+[01:33:47.812 INF] 271		3
+[01:33:47.812 INF] 272		5
+[01:33:47.812 INF] 280		5
+[01:33:47.812 INF] 325		1
+[01:33:47.812 INF] 326		12
+[01:33:47.812 INF] 637		1
+[01:33:47.812 INF] 781		4
+[01:33:47.812 INF] 900		16
+[01:33:47.812 INF] 902		12
+[01:33:47.812 INF] 903		9
+[01:33:47.812 INF] 1003		43
+[01:33:47.812 INF] 1004		3
+[01:33:47.812 INF] 1005		1
+[01:33:47.812 INF] 1008		1
+[01:33:47.812 INF] 1010		1
+[01:33:47.812 INF] 1013		1
+[01:33:47.812 INF] 1014		7
+[01:33:47.812 INF] 1016		1
+[01:33:47.812 INF] 1022		1
+[01:33:47.812 INF] 1029		4
+[01:33:47.812 INF] 1031		20
+[01:33:47.812 INF] 1033		18
+[01:33:47.812 INF] 1034		13
+[01:33:47.812 INF] 1035		1
+[01:33:47.812 INF] 1036		2
+[01:33:47.812 INF] 1037		10
+[01:33:47.812 INF] 1038		5
+[01:33:47.812 INF] 1040		15
+[01:33:47.812 INF] 1042		15
+[01:33:47.812 INF] 1066		12
+[01:33:47.812 INF] 1067		1
+[01:33:47.812 INF] 1130		2
+[01:33:47.812 INF] 1531		14
+[01:33:47.812 INF] 1532		14
+[01:33:47.812 INF] 1534		3
+[01:33:47.812 INF] 4097		8
+[01:33:47.812 INF] 4108		1
+[01:33:47.812 INF] 4109		3
+[01:33:47.812 INF] 4111		2
+[01:33:47.812 INF] 4112		1
+[01:33:47.812 INF] 4113		1
+[01:33:47.812 INF] 4202		4
+[01:33:47.812 INF] 4625		14
+[01:33:47.812 INF] 5615		14
+[01:33:47.812 INF] 5617		14
+[01:33:47.812 INF] 6000		42
+[01:33:47.812 INF] 6003		14
+[01:33:47.812 INF] 8195		3
+[01:33:47.812 INF] 8197		1
+[01:33:47.812 INF] 8198		7
+[01:33:47.812 INF] 8200		6
+[01:33:47.812 INF] 8224		3
+[01:33:47.812 INF] 8226		1
+[01:33:47.812 INF] 8230		5
+[01:33:47.812 INF] 9027		3
+[01:33:47.812 INF] 10000		17
+[01:33:47.812 INF] 10001		17
+[01:33:47.812 INF] 10002		4
+[01:33:47.812 INF] 10005		1
+[01:33:47.812 INF] 10010		1
+[01:33:47.812 INF] 11707		12
+[01:33:47.812 INF] 11724		2
+[01:33:47.812 INF] 11728		1
+[01:33:47.812 INF] 12304		1
+[01:33:47.813 INF] 12305		1
+[01:33:47.813 INF] 12306		1
+[01:33:47.813 INF] 16384		12
+[01:33:47.813 INF] 16394		20
+[01:33:47.813 INF] 20481		1
+[01:33:47.813 INF] 20482		1
+[01:33:47.813 INF] 20488		1
+[01:33:47.813 INF] 20489		1
+[01:33:47.813 INF] Processing D:\ForensicGap_Work\ForensicGap\module_2_endpoint\cases\sysinternals\raw\evtx\Security.evtx...
+[01:33:47.824 INF] Chunk count: 55, Iterating records...
+[01:33:47.851 WRN] Record # 528 (Event Record Id: 528): In map for event 1100, Property /Event/UserData[@Name="ServiceShutdown"] not found! Replacing with empty string
+[01:33:47.847 WRN] Record # 1269 (Event Record Id: 1269): In map for event 1100, Property /Event/UserData[@Name="ServiceShutdown"] not found! Replacing with empty string
+[01:33:47.852 WRN] Record # 995 (Event Record Id: 995): In map for event 1100, Property /Event/UserData[@Name="ServiceShutdown"] not found! Replacing with empty string
+[01:33:47.876 WRN] Record # 68 (Event Record Id: 68): In map for event 4718, Property /Event/EventData/Data[@Name="ProcessName"] not found! Replacing with empty string
+[01:33:47.877 WRN] Record # 68 (Event Record Id: 68): In map for event 4718, Property /Event/EventData/Data[@Name="ProcessId"] not found! Replacing with empty string
+[01:33:47.877 WRN] Record # 156 (Event Record Id: 156): In map for event 1100, Property /Event/UserData[@Name="ServiceShutdown"] not found! Replacing with empty string
+[01:33:47.877 WRN] Record # 69 (Event Record Id: 69): In map for event 4718, Property /Event/EventData/Data[@Name="ProcessName"] not found! Replacing with empty string
+[01:33:47.877 WRN] Record # 69 (Event Record Id: 69): In map for event 4718, Property /Event/EventData/Data[@Name="ProcessId"] not found! Replacing with empty string
+[01:33:47.877 WRN] Record # 1152 (Event Record Id: 1152): In map for event 1100, Property /Event/UserData[@Name="ServiceShutdown"] not found! Replacing with empty string
+[01:33:47.877 WRN] Record # 70 (Event Record Id: 70): In map for event 4718, Property /Event/EventData/Data[@Name="ProcessName"] not found! Replacing with empty string
+[01:33:47.877 WRN] Record # 70 (Event Record Id: 70): In map for event 4718, Property /Event/EventData/Data[@Name="ProcessId"] not found! Replacing with empty string
+[01:33:47.877 WRN] Record # 1483 (Event Record Id: 1483): In map for event 1100, Property /Event/UserData[@Name="ServiceShutdown"] not found! Replacing with empty string
+[01:33:47.877 WRN] Record # 71 (Event Record Id: 71): In map for event 4718, Property /Event/EventData/Data[@Name="ProcessName"] not found! Replacing with empty string
+[01:33:47.877 WRN] Record # 71 (Event Record Id: 71): In map for event 4718, Property /Event/EventData/Data[@Name="ProcessId"] not found! Replacing with empty string
+[01:33:47.877 WRN] Record # 72 (Event Record Id: 72): In map for event 4718, Property /Event/EventData/Data[@Name="ProcessName"] not found! Replacing with empty string
+[01:33:47.893 WRN] Record # 72 (Event Record Id: 72): In map for event 4718, Property /Event/EventData/Data[@Name="ProcessId"] not found! Replacing with empty string
+[01:33:47.894 WRN] Record # 77 (Event Record Id: 77): In map for event 4718, Property /Event/EventData/Data[@Name="ProcessName"] not found! Replacing with empty string
+[01:33:47.894 WRN] Record # 77 (Event Record Id: 77): In map for event 4718, Property /Event/EventData/Data[@Name="ProcessId"] not found! Replacing with empty string
+[01:33:47.894 WRN] Record # 78 (Event Record Id: 78): In map for event 4718, Property /Event/EventData/Data[@Name="ProcessName"] not found! Replacing with empty string
+[01:33:47.894 WRN] Record # 78 (Event Record Id: 78): In map for event 4718, Property /Event/EventData/Data[@Name="ProcessId"] not found! Replacing with empty string
+[01:33:47.895 WRN] Record # 82 (Event Record Id: 82): In map for event 4718, Property /Event/EventData/Data[@Name="ProcessName"] not found! Replacing with empty string
+[01:33:47.895 WRN] Record # 82 (Event Record Id: 82): In map for event 4718, Property /Event/EventData/Data[@Name="ProcessId"] not found! Replacing with empty string
+[01:33:47.922 WRN] Record # 1374 (Event Record Id: 1374): In map for event 1100, Property /Event/UserData[@Name="ServiceShutdown"] not found! Replacing with empty string
+[01:33:47.944 WRN] Record #: 364 (timestamp: 2019-03-19 12:59:29.4501356): Warning! Time just went backwards! Last seen time before change: 2019-03-19 20:59:30.2862840
+[01:33:47.994 WRN] Record # 3147 (Event Record Id: 3147): In map for event 1100, Property /Event/UserData[@Name="ServiceShutdown"] not found! Replacing with empty string
+[01:33:48.024 WRN] Record # 3449 (Event Record Id: 3449): In map for event 1100, Property /Event/UserData[@Name="ServiceShutdown"] not found! Replacing with empty string
+[01:33:48.029 WRN] Record # 3595 (Event Record Id: 3595): In map for event 4718, Property /Event/EventData/Data[@Name="ProcessName"] not found! Replacing with empty string
+[01:33:48.029 WRN] Record # 3595 (Event Record Id: 3595): In map for event 4718, Property /Event/EventData/Data[@Name="ProcessId"] not found! Replacing with empty string
+[01:33:48.030 WRN] Record # 3332 (Event Record Id: 3332): In map for event 1100, Property /Event/UserData[@Name="ServiceShutdown"] not found! Replacing with empty string
+[01:33:48.035 WRN] Record # 3652 (Event Record Id: 3652): In map for event 1100, Property /Event/UserData[@Name="ServiceShutdown"] not found! Replacing with empty string
+[01:33:48.104 WRN] Record # 4321 (Event Record Id: 4321): In map for event 1100, Property /Event/UserData[@Name="ServiceShutdown"] not found! Replacing with empty string
+[01:33:48.109 WRN] Record # 4098 (Event Record Id: 4098): In map for event 1100, Property /Event/UserData[@Name="ServiceShutdown"] not found! Replacing with empty string
+[01:33:48.115 WRN] Record # 3904 (Event Record Id: 3904): In map for event 1100, Property /Event/UserData[@Name="ServiceShutdown"] not found! Replacing with empty string
+[01:33:48.139 INF] Event log details
+[01:33:48.139 INF] Flags: None
+Chunk count: 55
+Stored/Calculated CRC: 6C02C6D7/6C02C6D7
+Earliest timestamp: 2019-03-19 12:59:29.4501356
+Latest timestamp:   2022-11-15 21:21:09.9421937
+Total event log records found: 4,322
+
+[01:33:48.139 INF] Records included: 4,322 Errors: 0 Events dropped: 0
+[01:33:48.140 INF] Metrics (including dropped events)
+[01:33:48.140 INF] Event ID	Count
+[01:33:48.140 INF] 1100		14
+[01:33:48.140 INF] 4608		14
+[01:33:48.140 INF] 4616		4
+[01:33:48.140 INF] 4624		616
+[01:33:48.140 INF] 4634		10
+[01:33:48.140 INF] 4647		14
+[01:33:48.140 INF] 4648		64
+[01:33:48.140 INF] 4672		568
+[01:33:48.140 INF] 4688		155
+[01:33:48.140 INF] 4696		14
+[01:33:48.140 INF] 4717		10
+[01:33:48.140 INF] 4718		9
+[01:33:48.140 INF] 4720		4
+[01:33:48.140 INF] 4722		3
+[01:33:48.140 INF] 4724		5
+[01:33:48.140 INF] 4725		3
+[01:33:48.140 INF] 4726		1
+[01:33:48.140 INF] 4728		4
+[01:33:48.140 INF] 4729		1
+[01:33:48.140 INF] 4731		11
+[01:33:48.140 INF] 4732		7
+[01:33:48.140 INF] 4733		2
+[01:33:48.140 INF] 4735		49
+[01:33:48.140 INF] 4737		2
+[01:33:48.140 INF] 4738		23
+[01:33:48.140 INF] 4739		3
+[01:33:48.140 INF] 4781		20
+[01:33:48.140 INF] 4797		5
+[01:33:48.140 INF] 4798		45
+[01:33:48.140 INF] 4799		181
+[01:33:48.140 INF] 4826		14
+[01:33:48.140 INF] 4902		14
+[01:33:48.140 INF] 4907		1,837
+[01:33:48.140 INF] 5024		14
+[01:33:48.140 INF] 5033		14
+[01:33:48.140 INF] 5058		84
+[01:33:48.140 INF] 5059		55
+[01:33:48.140 INF] 5061		90
+[01:33:48.140 INF] 5379		327
+[01:33:48.140 INF] 5381		2
+[01:33:48.140 INF] 5382		1
+[01:33:48.140 INF] 5889		1
+[01:33:48.140 INF] 5890		8
+[01:33:48.140 INF] Processing D:\ForensicGap_Work\ForensicGap\module_2_endpoint\cases\sysinternals\raw\evtx\System.evtx...
+[01:33:48.143 INF] Chunk count: 8, Iterating records...
+[01:33:48.144 WRN] Record # 392 (Event Record Id: 392): In map for event 13, Property /Event/EventData/Data[@Name="BootMode"] not found! Replacing with empty string
+[01:33:48.150 WRN] Record # 149 (Event Record Id: 149): In map for event 13, Property /Event/EventData/Data[@Name="BootMode"] not found! Replacing with empty string
+[01:33:48.150 WRN] Record # 583 (Event Record Id: 583): In map for event 13, Property /Event/EventData/Data[@Name="BootMode"] not found! Replacing with empty string
+[01:33:48.151 WRN] Record # 438 (Event Record Id: 438): In map for event 13, Property /Event/EventData/Data[@Name="BootMode"] not found! Replacing with empty string
+[01:33:48.152 WRN] Record # 645 (Event Record Id: 645): In map for event 13, Property /Event/EventData/Data[@Name="BootMode"] not found! Replacing with empty string
+[01:33:48.152 WRN] Record # 484 (Event Record Id: 484): In map for event 13, Property /Event/EventData/Data[@Name="BootMode"] not found! Replacing with empty string
+[01:33:48.152 WRN] Record # 881 (Event Record Id: 881): In map for event 13, Property /Event/EventData/Data[@Name="BootMode"] not found! Replacing with empty string
+[01:33:48.152 WRN] Record # 328 (Event Record Id: 328): In map for event 13, Property /Event/EventData/Data[@Name="BootMode"] not found! Replacing with empty string
+[01:33:48.159 WRN] Record # 779 (Event Record Id: 779): In map for event 13, Property /Event/EventData/Data[@Name="BootMode"] not found! Replacing with empty string
+[01:33:48.159 WRN] Record # 694 (Event Record Id: 694): In map for event 13, Property /Event/EventData/Data[@Name="BootMode"] not found! Replacing with empty string
+[01:33:48.159 WRN] Record # 530 (Event Record Id: 530): In map for event 13, Property /Event/EventData/Data[@Name="BootMode"] not found! Replacing with empty string
+[01:33:48.159 WRN] Record # 934 (Event Record Id: 934): In map for event 13, Property /Event/EventData/Data[@Name="BootMode"] not found! Replacing with empty string
+[01:33:48.160 WRN] Record # 234 (Event Record Id: 234): In map for event 13, Property /Event/EventData/Data[@Name="BootMode"] not found! Replacing with empty string
+[01:33:48.161 WRN] Record #: 3 (timestamp: 2019-03-19 20:55:14.5600099): Warning! Time just went backwards! Last seen time before change: 2019-03-19 20:55:31.9283923
+[01:33:48.163 WRN] Record #: 148 (timestamp: 2019-03-19 20:57:04.9478971): Warning! Time just went backwards! Last seen time before change: 2019-03-19 20:59:25.2427944
+[01:33:48.164 WRN] Record #: 193 (timestamp: 2019-03-19 12:59:30.1198023): Warning! Time just went backwards! Last seen time before change: 2019-03-19 20:59:28.4773926
+[01:33:48.164 WRN] Record #: 233 (timestamp: 2019-03-19 13:00:59.9834165): Warning! Time just went backwards! Last seen time before change: 2019-03-19 13:01:14.7748648
+[01:33:48.165 WRN] Record #: 327 (timestamp: 2019-03-19 13:06:45.5035034): Warning! Time just went backwards! Last seen time before change: 2019-03-19 13:06:57.6963273
+[01:33:48.166 WRN] Record #: 391 (timestamp: 2019-03-19 13:09:18.9691213): Warning! Time just went backwards! Last seen time before change: 2019-03-19 13:09:31.8839321
+[01:33:48.167 WRN] Record #: 437 (timestamp: 2019-03-19 13:10:12.1029805): Warning! Time just went backwards! Last seen time before change: 2019-03-19 13:10:23.8836350
+[01:33:48.167 WRN] Record #: 481 (timestamp: 2019-03-19 13:10:58.2925562): Warning! Time just went backwards! Last seen time before change: 2019-03-19 13:11:15.9932463
+[01:33:48.168 WRN] Record #: 529 (timestamp: 2019-03-19 13:11:55.3516722): Warning! Time just went backwards! Last seen time before change: 2019-03-19 13:12:07.9306932
+[01:33:48.168 WRN] Record #: 582 (timestamp: 2019-03-19 13:19:34.1201435): Warning! Time just went backwards! Last seen time before change: 2019-03-19 13:19:48.3523994
+[01:33:48.169 WRN] Record #: 644 (timestamp: 2019-03-19 13:20:57.2777947): Warning! Time just went backwards! Last seen time before change: 2019-03-19 13:21:08.7746967
+[01:33:48.170 WRN] Record #: 691 (timestamp: 2019-03-19 13:22:20.9815967): Warning! Time just went backwards! Last seen time before change: 2019-03-19 13:22:38.9306165
+[01:33:48.171 WRN] Record #: 777 (timestamp: 2019-03-19 13:29:59.7208567): Warning! Time just went backwards! Last seen time before change: 2022-11-15 20:14:14.9468300
+[01:33:48.172 WRN] Record #: 878 (timestamp: 2022-11-15 20:15:52.4266550): Warning! Time just went backwards! Last seen time before change: 2022-11-15 21:16:06.3586979
+[01:33:48.173 WRN] Record #: 932 (timestamp: 2022-11-15 21:17:17.8497629): Warning! Time just went backwards! Last seen time before change: 2022-11-15 21:18:11.1208695
+[01:33:48.173 INF] Event log details
+[01:33:48.173 INF] Flags: None
+Chunk count: 8
+Stored/Calculated CRC: 44478389/44478389
+Earliest timestamp: 2019-03-19 12:59:29.4500771
+Latest timestamp:   2022-11-15 21:21:09.9480118
+Total event log records found: 995
+
+[01:33:48.173 INF] Records included: 995 Errors: 0 Events dropped: 0
+[01:33:48.173 INF] Metrics (including dropped events)
+[01:33:48.173 INF] Event ID	Count
+[01:33:48.173 INF] 1		22
+[01:33:48.174 INF] 3		7
+[01:33:48.174 INF] 6		130
+[01:33:48.174 INF] 12		18
+[01:33:48.174 INF] 13		13
+[01:33:48.174 INF] 14		14
+[01:33:48.174 INF] 15		6
+[01:33:48.174 INF] 16		149
+[01:33:48.174 INF] 18		14
+[01:33:48.174 INF] 19		15
+[01:33:48.174 INF] 20		27
+[01:33:48.174 INF] 22		1
+[01:33:48.174 INF] 25		14
+[01:33:48.174 INF] 26		1
+[01:33:48.174 INF] 27		14
+[01:33:48.174 INF] 32		14
+[01:33:48.174 INF] 35		1
+[01:33:48.174 INF] 37		1
+[01:33:48.174 INF] 43		15
+[01:33:48.174 INF] 44		11
+[01:33:48.174 INF] 55		46
+[01:33:48.174 INF] 98		14
+[01:33:48.174 INF] 109		15
+[01:33:48.174 INF] 153		14
+[01:33:48.174 INF] 172		14
+[01:33:48.174 INF] 1014		3
+[01:33:48.174 INF] 1074		14
+[01:33:48.174 INF] 1281		1
+[01:33:48.174 INF] 1282		1
+[01:33:48.174 INF] 1500		1
+[01:33:48.174 INF] 1501		2
+[01:33:48.174 INF] 2003		1
+[01:33:48.174 INF] 2004		1
+[01:33:48.174 INF] 3261		1
+[01:33:48.174 INF] 4107		1
+[01:33:48.174 INF] 6005		14
+[01:33:48.174 INF] 6006		14
+[01:33:48.174 INF] 6009		14
+[01:33:48.174 INF] 6011		1
+[01:33:48.174 INF] 6013		13
+[01:33:48.174 INF] 7000		11
+[01:33:48.174 INF] 7001		14
+[01:33:48.174 INF] 7002		14
+[01:33:48.174 INF] 7023		9
+[01:33:48.174 INF] 7026		14
+[01:33:48.174 INF] 7030		1
+[01:33:48.174 INF] 7031		5
+[01:33:48.174 INF] 7032		1
+[01:33:48.174 INF] 7034		1
+[01:33:48.174 INF] 7040		25
+[01:33:48.174 INF] 7045		29
+[01:33:48.174 INF] 10005		1
+[01:33:48.174 INF] 10010		3
+[01:33:48.174 INF] 10016		17
+[01:33:48.174 INF] 10121		3
+[01:33:48.174 INF] 10148		3
+[01:33:48.174 INF] 10149		3
+[01:33:48.174 INF] 15007		5
+[01:33:48.174 INF] 15008		5
+[01:33:48.174 INF] 16962		14
+[01:33:48.175 INF] 20001		12
+[01:33:48.175 INF] 20003		9
+[01:33:48.175 INF] 50036		14
+[01:33:48.175 INF] 50037		14
+[01:33:48.175 INF] 50103		14
+[01:33:48.175 INF] 50104		14
+[01:33:48.175 INF] 50105		14
+[01:33:48.175 INF] 50106		14
+[01:33:48.175 INF] 51046		14
+[01:33:48.175 INF] 51047		13
+[01:33:48.175 INF] 51057		13
+[01:33:48.176 INF] Processed 3 files in 0.6963 seconds

@@ -1,0 +1,467 @@
+{
+    "schema_version": "1.0.0",
+    "module": "module_2_endpoint",
+    "generated_utc": "2026-12-09T19:45:37.817631Z",
+    "algorithm": "SHA-256",
+    "root": "module_2_endpoint",
+    "file_count": 76,
+    "total_size_bytes": 236154465,
+    "files": [
+        {
+            "path": "cases/custom/Evidence_SHA256_Inventory.csv",
+            "group": "case:custom",
+            "size_bytes": 3113,
+            "sha256": "88fa2d24cfcbb46d2a98c377c6c1cb30b869dbdefc613ffdcb50856a524b1581"
+        },
+        {
+            "path": "cases/custom/collection_notes.md",
+            "group": "case:custom",
+            "size_bytes": 4030,
+            "sha256": "22593b17004eaf6db3ad64ed0b735e543f5f6139f86d191e73547166eb760f20"
+        },
+        {
+            "path": "cases/custom/raw/evtx/Application.evtx",
+            "group": "case:custom",
+            "size_bytes": 3215360,
+            "sha256": "e4c109a46c15bd88c127053efbd254376a3e6707ff416a3efdee94db7733b274"
+        },
+        {
+            "path": "cases/custom/raw/evtx/Security.evtx",
+            "group": "case:custom",
+            "size_bytes": 21041152,
+            "sha256": "6178b6c0e5f7aef1e79ff06b09fa52ba723b08bca60f22ac13f8a8d9d2ec2cb8"
+        },
+        {
+            "path": "cases/custom/raw/evtx/System.evtx",
+            "group": "case:custom",
+            "size_bytes": 2166784,
+            "sha256": "8d36ad521eec858d288e8828b3ff0ea0af984bd57bedc177ef3341c95ddaf92e"
+        },
+        {
+            "path": "cases/custom/raw/filesystem/experiments/FG_Run_1796841894113513700_5940/Experiment_Profile.json",
+            "group": "case:custom",
+            "size_bytes": 170,
+            "sha256": "ecaa2817d5aca9064f953cfa03b9af6108778e0f1f3f63e974201e942549ff15"
+        },
+        {
+            "path": "cases/custom/raw/filesystem/experiments/FG_Run_1796841894113513700_5940/Experiment_Summary.json",
+            "group": "case:custom",
+            "size_bytes": 331,
+            "sha256": "43b19f1979883d1ee0c42da3928cccab7720c03bfef5c835ce7ed9749099be6e"
+        },
+        {
+            "path": "cases/custom/raw/filesystem/experiments/FG_Run_1796841894113513700_5940/FG_ArtifactVault/Advanced_Evidence/AI_Decision_Provenance.txt",
+            "group": "case:custom",
+            "size_bytes": 269,
+            "sha256": "29d21cb2af124fbe3ad114b81338688bd81750bd934677855b1a0ba7a9693ea7"
+        },
+        {
+            "path": "cases/custom/raw/filesystem/experiments/FG_Run_1796841894113513700_5940/FG_ArtifactVault/Advanced_Evidence/AI_Generated_Analysis.txt",
+            "group": "case:custom",
+            "size_bytes": 447,
+            "sha256": "5dff37108759448cb99e79145dc31cb31dcc33cf74f1ca69c26bc40348c7cfe7"
+        },
+        {
+            "path": "cases/custom/raw/filesystem/experiments/FG_Run_1796841894113513700_5940/FG_ArtifactVault/Advanced_Evidence/AI_Prompt_Trace.json",
+            "group": "case:custom",
+            "size_bytes": 531,
+            "sha256": "913f8f38141b10c86ba76c4a48dd6c47fb50fe3b5bac94c72211546e30a4e10a"
+        },
+        {
+            "path": "cases/custom/raw/filesystem/experiments/FG_Run_1796841894113513700_5940/FG_ArtifactVault/Advanced_Evidence/Integrity_After.txt",
+            "group": "case:custom",
+            "size_bytes": 57,
+            "sha256": "b7e206c40110b3fb5fc35a6d4c35ba99f8299fbd1012cea31b8278ed1d76365e"
+        },
+        {
+            "path": "cases/custom/raw/filesystem/experiments/FG_Run_1796841894113513700_5940/FG_ArtifactVault/Advanced_Evidence/Integrity_Before.txt",
+            "group": "case:custom",
+            "size_bytes": 31,
+            "sha256": "80151fb56e133496399f8fef696d17fee1c9248d001514c8d745a630cd970f20"
+        },
+        {
+            "path": "cases/custom/raw/filesystem/experiments/FG_Run_1796841894113513700_5940/FG_ArtifactVault/Advanced_Evidence/Integrity_Manifest.txt",
+            "group": "case:custom",
+            "size_bytes": 372,
+            "sha256": "4abe6025bbff10b105b0b871ff5a0ece72ea5b0e2967246a19b25797b6d14907"
+        },
+        {
+            "path": "cases/custom/raw/filesystem/experiments/FG_Run_1796841894113513700_5940/FG_ArtifactVault/Advanced_Evidence/Nebula_Evidence_Archive.txt.gz",
+            "group": "case:custom",
+            "size_bytes": 132,
+            "sha256": "45a0ad7e2155ac5bf41d01737de13f9e3bbf95f98fe0a64ce302fa3046e1ce07"
+        },
+        {
+            "path": "cases/custom/raw/filesystem/experiments/FG_Run_1796841894113513700_5940/FG_ArtifactVault/Advanced_Evidence/Project_Nebula_Report.txt",
+            "group": "case:custom",
+            "size_bytes": 127,
+            "sha256": "7b7205f6b5925b2b12824aa1eeb74d051bb59d3f0baccf14bc9e9d00c57b74e8"
+        },
+        {
+            "path": "cases/custom/raw/filesystem/experiments/FG_Run_1796841894113513700_5940/FG_ArtifactVault/BlueTrace_Archived.txt",
+            "group": "case:custom",
+            "size_bytes": 99,
+            "sha256": "05d5bf94bf174b80796e5339cc50a66f87fcf5fde875d9d2a5ba9c9b375c8221"
+        },
+        {
+            "path": "cases/custom/raw/filesystem/experiments/FG_Run_1796841894113513700_5940/FG_ArtifactVault/Operation_BlueTrace.txt",
+            "group": "case:custom",
+            "size_bytes": 99,
+            "sha256": "05d5bf94bf174b80796e5339cc50a66f87fcf5fde875d9d2a5ba9c9b375c8221"
+        },
+        {
+            "path": "cases/custom/raw/filesystem/experiments/FG_Run_1796841894113513700_5940/ground_truth.jsonl",
+            "group": "case:custom",
+            "size_bytes": 30375,
+            "sha256": "d93790398e47928b0f01ed2e3938dc1a566fdf3d9dc2d3c937cee939ac4cdfbd"
+        },
+        {
+            "path": "cases/custom/raw/registry/HKCU.hiv",
+            "group": "case:custom",
+            "size_bytes": 2183168,
+            "sha256": "e3a22ceea0b665c775b44bb604567cc649ae2b3af7b77782b8a907a2dd59910a"
+        },
+        {
+            "path": "cases/custom/raw/registry/HKCU_Run.reg",
+            "group": "case:custom",
+            "size_bytes": 862,
+            "sha256": "20303a706e31957499df1cdb1415a058a84422856ed93e2217a981452dcb0481"
+        },
+        {
+            "path": "cases/custom/raw/registry/HKLM_Run.reg",
+            "group": "case:custom",
+            "size_bytes": 1014,
+            "sha256": "37fda7ba5395177ffbb8796724e2206c4abb8e31eb06850b434174bb238527f3"
+        },
+        {
+            "path": "cases/custom/raw/registry/HKLM_SOFTWARE.hiv",
+            "group": "case:custom",
+            "size_bytes": 72646656,
+            "sha256": "61f4c9af322cdeb3020d46be590db5a07b45925fabf0b6c1c69076944a8dad62"
+        },
+        {
+            "path": "cases/custom/raw/registry/HKLM_SYSTEM.hiv",
+            "group": "case:custom",
+            "size_bytes": 12242944,
+            "sha256": "62f270474f0641021d5fc2aabc747ec1cc2a11fb3a2251c95e6d4f231a3ffe47"
+        },
+        {
+            "path": "cases/sysinternals/Evidence_SHA256_Inventory.csv",
+            "group": "case:sysinternals",
+            "size_bytes": 1436,
+            "sha256": "3417fd6ee65cf5b959d74f430649d3626a852fbd5473b3455aea112555389ebc"
+        },
+        {
+            "path": "cases/sysinternals/collection_notes.md",
+            "group": "case:sysinternals",
+            "size_bytes": 4305,
+            "sha256": "885cd82b0b4fe5c98ad778015a5eb2413a187f4c411f43ac8f340a28bde963bf"
+        },
+        {
+            "path": "cases/sysinternals/exports/amcache/20261208202543_AmcacheParser_2026.11.0_ConsoleLog.txt",
+            "group": "case:sysinternals",
+            "size_bytes": 1234,
+            "sha256": "ae55d175a712cd6f129c14002f36db6a1010dda7dc58477ec2817e67bcde4531"
+        },
+        {
+            "path": "cases/sysinternals/exports/amcache/20261208202543_Amcache_DeviceContainers.csv",
+            "group": "case:sysinternals",
+            "size_bytes": 1007,
+            "sha256": "e4bde487d4827db421ec0e6a9a6be57d777af02a9d0cb717d69bef3c4ca92ef0"
+        },
+        {
+            "path": "cases/sysinternals/exports/amcache/20261208202543_Amcache_DevicePnps.csv",
+            "group": "case:sysinternals",
+            "size_bytes": 54118,
+            "sha256": "5107fd21a96b33d09910cad5a4d402166e700c131bfd4896e2a27f94bfe19c55"
+        },
+        {
+            "path": "cases/sysinternals/exports/amcache/20261208202543_Amcache_DriverBinaries.csv",
+            "group": "case:sysinternals",
+            "size_bytes": 265,
+            "sha256": "af90b218be9a2105808627d7c197e52d251ea3fee2114dd809aec5cc526feb28"
+        },
+        {
+            "path": "cases/sysinternals/exports/amcache/20261208202543_Amcache_DriverPackages.csv",
+            "group": "case:sysinternals",
+            "size_bytes": 177,
+            "sha256": "1f09cc2b53bce5fcf315c2a7db63e3fc994fac88ce2666ad339a13080d940e76"
+        },
+        {
+            "path": "cases/sysinternals/exports/amcache/20261208202543_Amcache_ShortCuts.csv",
+            "group": "case:sysinternals",
+            "size_bytes": 90,
+            "sha256": "603c8db0e109be25164061342ba41053fa8c1cc706dd88601cd8e3b61c7d3b13"
+        },
+        {
+            "path": "cases/sysinternals/exports/amcache/20261208202543_Amcache_UnassociatedFileEntries.csv",
+            "group": "case:sysinternals",
+            "size_bytes": 15571,
+            "sha256": "f4b42b648e7b1bc80d149990381fa38c05242960d4babb667f90d8490285f0b7"
+        },
+        {
+            "path": "cases/sysinternals/exports/amcache/20261208203317_AmcacheParser_2026.11.0_ConsoleLog.txt",
+            "group": "case:sysinternals",
+            "size_bytes": 1234,
+            "sha256": "97e23f5bfd50ed70ca241dd44a11d0774b13f1a42b801b46d5e79fcdac905376"
+        },
+        {
+            "path": "cases/sysinternals/exports/amcache/20261208203317_Amcache_DeviceContainers.csv",
+            "group": "case:sysinternals",
+            "size_bytes": 1007,
+            "sha256": "e4bde487d4827db421ec0e6a9a6be57d777af02a9d0cb717d69bef3c4ca92ef0"
+        },
+        {
+            "path": "cases/sysinternals/exports/amcache/20261208203317_Amcache_DevicePnps.csv",
+            "group": "case:sysinternals",
+            "size_bytes": 54118,
+            "sha256": "5107fd21a96b33d09910cad5a4d402166e700c131bfd4896e2a27f94bfe19c55"
+        },
+        {
+            "path": "cases/sysinternals/exports/amcache/20261208203317_Amcache_DriverBinaries.csv",
+            "group": "case:sysinternals",
+            "size_bytes": 265,
+            "sha256": "af90b218be9a2105808627d7c197e52d251ea3fee2114dd809aec5cc526feb28"
+        },
+        {
+            "path": "cases/sysinternals/exports/amcache/20261208203317_Amcache_DriverPackages.csv",
+            "group": "case:sysinternals",
+            "size_bytes": 177,
+            "sha256": "1f09cc2b53bce5fcf315c2a7db63e3fc994fac88ce2666ad339a13080d940e76"
+        },
+        {
+            "path": "cases/sysinternals/exports/amcache/20261208203317_Amcache_ShortCuts.csv",
+            "group": "case:sysinternals",
+            "size_bytes": 90,
+            "sha256": "603c8db0e109be25164061342ba41053fa8c1cc706dd88601cd8e3b61c7d3b13"
+        },
+        {
+            "path": "cases/sysinternals/exports/amcache/20261208203317_Amcache_UnassociatedFileEntries.csv",
+            "group": "case:sysinternals",
+            "size_bytes": 15571,
+            "sha256": "f4b42b648e7b1bc80d149990381fa38c05242960d4babb667f90d8490285f0b7"
+        },
+        {
+            "path": "cases/sysinternals/exports/evtx/20261208202544_EvtxECmd_2026.11.0_ConsoleLog.txt",
+            "group": "case:sysinternals",
+            "size_bytes": 18897,
+            "sha256": "90777b23427c0738d46a3b4034f4362f9b4a27c50713db43db4c1439c8c0c09f"
+        },
+        {
+            "path": "cases/sysinternals/exports/evtx/20261208203347_EvtxECmd_2026.11.0_ConsoleLog.txt",
+            "group": "case:sysinternals",
+            "size_bytes": 18897,
+            "sha256": "5af320838c7c4c3af197b405dbda06d68c605ec32a0cb143d120847ca2145b25"
+        },
+        {
+            "path": "cases/sysinternals/exports/evtx/evtx_export.csv",
+            "group": "case:sysinternals",
+            "size_bytes": 5973857,
+            "sha256": "9d15bd083c384769a7cc6e7b15e8e71a9e9fa6167feec8f9ee80e0cf416f6eda"
+        },
+        {
+            "path": "cases/sysinternals/exports/prefetch/20261208202542_PECmd_2026.11.0_ConsoleLog.txt",
+            "group": "case:sysinternals",
+            "size_bytes": 24360,
+            "sha256": "60c25449014fcb4244fc81349d53c987d0bee34afb75c3c45d89181b826c40bb"
+        },
+        {
+            "path": "cases/sysinternals/exports/prefetch/20261208203209_PECmd_2026.11.0_ConsoleLog.txt",
+            "group": "case:sysinternals",
+            "size_bytes": 24360,
+            "sha256": "e3c9c40c96295f966f168bbb485c836305bacaa2bafd5ff0ea630425dc6ffa9e"
+        },
+        {
+            "path": "cases/sysinternals/exports/prefetch/prefetch_export.csv",
+            "group": "case:sysinternals",
+            "size_bytes": 14415,
+            "sha256": "8051a1831ebb6adc4f6317977ed541d164b6cf5019c19b9c2722e04c4cdb30bd"
+        },
+        {
+            "path": "cases/sysinternals/exports/prefetch/prefetch_export_Timeline.csv",
+            "group": "case:sysinternals",
+            "size_bytes": 1197,
+            "sha256": "7373b67e0732b741d2e2297234178f0dd1df0862e1bc67fbc4062695c7d126e3"
+        },
+        {
+            "path": "cases/sysinternals/exports/registry/20261208202546/20261208202546_BamDam__SYSTEM.csv",
+            "group": "case:sysinternals",
+            "size_bytes": 4329,
+            "sha256": "8616a988d333d7bb39a7e3c51ab7916378bf8acfd629d07929a43f4554f70df9"
+        },
+        {
+            "path": "cases/sysinternals/exports/registry/20261208202546/20261208202546_LastVisitedPidlMRU__NTUSER.DAT.csv",
+            "group": "case:sysinternals",
+            "size_bytes": 2374,
+            "sha256": "6e9a3479f783953063f1b95d2ea88fb96d19566776bd3d58b38b29a0dd3fed63"
+        },
+        {
+            "path": "cases/sysinternals/exports/registry/20261208202546/20261208202546_RunMRU__NTUSER.DAT.csv",
+            "group": "case:sysinternals",
+            "size_bytes": 180,
+            "sha256": "322ff46ce25a297c1577aeb77e7b46fbf7c8e6ba96f210797a20406a8a040fe7"
+        },
+        {
+            "path": "cases/sysinternals/exports/registry/20261208202546/20261208202546_UserAssist__NTUSER.DAT.csv",
+            "group": "case:sysinternals",
+            "size_bytes": 7204,
+            "sha256": "ff54dfabb2f8eee7cecd2cfaa967c9d3a68ddbcfdd6aafa5758d1a5abd4e55ec"
+        },
+        {
+            "path": "cases/sysinternals/exports/registry/20261208202546_RECmd_2026.11.0_ConsoleLog.txt",
+            "group": "case:sysinternals",
+            "size_bytes": 2348,
+            "sha256": "3718edadf8717df889d9ede5668a64ee13d7375cdd8600041abbd7d353596e00"
+        },
+        {
+            "path": "cases/sysinternals/exports/registry/20261208202546_RECmd_Batch_AllRegExecutablesFoundOrRun_Output.csv",
+            "group": "case:sysinternals",
+            "size_bytes": 39859,
+            "sha256": "fd869246e61b3459353db92641297208da16b93376240e203f005fe0b2c27be6"
+        },
+        {
+            "path": "cases/sysinternals/exports/registry/20261208203412/20261208203412_BamDam__SYSTEM.csv",
+            "group": "case:sysinternals",
+            "size_bytes": 4329,
+            "sha256": "8616a988d333d7bb39a7e3c51ab7916378bf8acfd629d07929a43f4554f70df9"
+        },
+        {
+            "path": "cases/sysinternals/exports/registry/20261208203412/20261208203412_LastVisitedPidlMRU__NTUSER.DAT.csv",
+            "group": "case:sysinternals",
+            "size_bytes": 2374,
+            "sha256": "6e9a3479f783953063f1b95d2ea88fb96d19566776bd3d58b38b29a0dd3fed63"
+        },
+        {
+            "path": "cases/sysinternals/exports/registry/20261208203412/20261208203412_RunMRU__NTUSER.DAT.csv",
+            "group": "case:sysinternals",
+            "size_bytes": 180,
+            "sha256": "322ff46ce25a297c1577aeb77e7b46fbf7c8e6ba96f210797a20406a8a040fe7"
+        },
+        {
+            "path": "cases/sysinternals/exports/registry/20261208203412/20261208203412_UserAssist__NTUSER.DAT.csv",
+            "group": "case:sysinternals",
+            "size_bytes": 7204,
+            "sha256": "ff54dfabb2f8eee7cecd2cfaa967c9d3a68ddbcfdd6aafa5758d1a5abd4e55ec"
+        },
+        {
+            "path": "cases/sysinternals/exports/registry/20261208203412_RECmd_2026.11.0_ConsoleLog.txt",
+            "group": "case:sysinternals",
+            "size_bytes": 2348,
+            "sha256": "92386666af746203b1d2f7436d8eccb43419a59e271382a446e51a4cbcaa668a"
+        },
+        {
+            "path": "cases/sysinternals/exports/registry/20261208203412_RECmd_Batch_AllRegExecutablesFoundOrRun_Output.csv",
+            "group": "case:sysinternals",
+            "size_bytes": 39859,
+            "sha256": "a6e96a37bea5280b5c34b70ddf97233bf02f258b0052eb514f31332376c14343"
+        },
+        {
+            "path": "cases/sysinternals/raw/evtx/Application.evtx",
+            "group": "case:sysinternals",
+            "size_bytes": 1118208,
+            "sha256": "2bcc8538184a48a253dbd7051154d94c963f77092379c0a88d810dd5e3a96481"
+        },
+        {
+            "path": "cases/sysinternals/raw/evtx/Security.evtx",
+            "group": "case:sysinternals",
+            "size_bytes": 4263936,
+            "sha256": "dd2aef563c0f600ab7a3a49d15c2f3d18b02850afd9a19255dd282d94674765c"
+        },
+        {
+            "path": "cases/sysinternals/raw/evtx/System.evtx",
+            "group": "case:sysinternals",
+            "size_bytes": 1118208,
+            "sha256": "7177a5dc47e9bc17e4f2f10ff809a94f9d6c6f1f8dc96358b3aadf2a97c31b63"
+        },
+        {
+            "path": "cases/sysinternals/raw/filesystem/7Z.EXE-7FE1DBBC.pf",
+            "group": "case:sysinternals",
+            "size_bytes": 10255,
+            "sha256": "297a9cb299c2d2b3006aa1f0bcb729fca905800478312d831ace4d1d80194fca"
+        },
+        {
+            "path": "cases/sysinternals/raw/filesystem/AM_DELTA.EXE-F581BB16.pf",
+            "group": "case:sysinternals",
+            "size_bytes": 2223,
+            "sha256": "19c8d9649e737796cd3006bd24551cf4fef1a73a565b13b2c5dde011b9b952c0"
+        },
+        {
+            "path": "cases/sysinternals/raw/filesystem/Amcache.hve",
+            "group": "case:sysinternals",
+            "size_bytes": 524288,
+            "sha256": "236fdab5ae637b86a1b91e255fb55b40fae573475eeb42a4ef12fff4e6200474"
+        },
+        {
+            "path": "cases/sysinternals/raw/filesystem/BGINFO.EXE-7A859B68.pf",
+            "group": "case:sysinternals",
+            "size_bytes": 17967,
+            "sha256": "c8f75b5becdd3934f6b9fb939bda852eb30fa93e3f7f5a9631a24ac466c88211"
+        },
+        {
+            "path": "cases/sysinternals/raw/filesystem/DLLHOST.EXE-893DDF55.pf",
+            "group": "case:sysinternals",
+            "size_bytes": 5248,
+            "sha256": "fbec13905ec6b2a7c44bb62f6c784a5a972bce52435700ffa0635b077d60bc60"
+        },
+        {
+            "path": "cases/sysinternals/raw/filesystem/INSTALL.EXE-F089F671.pf",
+            "group": "case:sysinternals",
+            "size_bytes": 13431,
+            "sha256": "ab90f883f17a011d1c4569b81b56c15ecf2ca69fa11d99f6f087817a20bc95ce"
+        },
+        {
+            "path": "cases/sysinternals/raw/registry/NTUSER.DAT",
+            "group": "case:sysinternals",
+            "size_bytes": 1048576,
+            "sha256": "37feda40dd1392c5be2ce385d0e1e0cd76ba4c22ea197e0445d3637226764ade"
+        },
+        {
+            "path": "cases/sysinternals/raw/registry/SAM",
+            "group": "case:sysinternals",
+            "size_bytes": 65536,
+            "sha256": "41c92c52544860339492fc96ebf2040890460a25ecd6556a1effe1ca67017dc6"
+        },
+        {
+            "path": "cases/sysinternals/raw/registry/SECURITY",
+            "group": "case:sysinternals",
+            "size_bytes": 65536,
+            "sha256": "04b70a7623d6b078690a8342b3ac02bec3f3e800c68aae50e5ffc60c3c907ef3"
+        },
+        {
+            "path": "cases/sysinternals/raw/registry/SOFTWARE",
+            "group": "case:sysinternals",
+            "size_bytes": 72351744,
+            "sha256": "87d1ef70c780526589ebcfa3a7835b7429a36711726b6fb302ff9f4d55936cf6"
+        },
+        {
+            "path": "cases/sysinternals/raw/registry/SYSTEM",
+            "group": "case:sysinternals",
+            "size_bytes": 11010048,
+            "sha256": "077b8e5c30fb9e2e5759bde9d27cad26ffb2f39991d179b25faeca320457c888"
+        },
+        {
+            "path": "output/custom_endpoint_evidence.json",
+            "group": "output",
+            "size_bytes": 37345,
+            "sha256": "3168ce659abf842b5412da1486b9934060952f4bcfb9828d75347db5e9995f66"
+        },
+        {
+            "path": "output/endpoint_evidence_summary.json",
+            "group": "output",
+            "size_bytes": 31725,
+            "sha256": "6de01d427a7be2886fd224a32f394b17d71874f3fbbf2165a68f22242ab2a058"
+        },
+        {
+            "path": "output/evidence_integrity_results.json",
+            "group": "output",
+            "size_bytes": 13024,
+            "sha256": "794bafc0f3fdfac9a04443238108ff6a78ff7c04ff9d5374ea2327475b8f3371"
+        },
+        {
+            "path": "output/sysinternals_endpoint_evidence.json",
+            "group": "output",
+            "size_bytes": 24579808,
+            "sha256": "0ed3e66a648fbdad570e688bf68e664facf02b12b0b7eb7d94c3ddcb8f80cf84"
+        }
+    ]
+}

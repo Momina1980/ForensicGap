@@ -1,0 +1,12 @@
+{
+  "schema_version": "2.0",
+  "run_id": "FG_Run_1796841894113513700_5940",
+  "version": "1.7.0",
+  "profile": "comprehensive",
+  "process_id": 5940,
+  "total_events": 38,
+  "successful_events": 38,
+  "failed_events": 0,
+  "all_recorded_events_successful": true,
+  "summary_timestamp_utc": "2026-12-09T18:46:01.921Z"
+}
