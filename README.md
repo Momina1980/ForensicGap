@@ -1,239 +1,88 @@
-<<<<<<< HEAD
-\# ForensicGap
+# ForensicGap
 
+Evidence-aware cross-artifact verification of malware behavior using sandbox reports and Windows endpoint forensic evidence.
 
+## Project Overview
 
-\## Project Overview
+ForensicGap compares sandbox-reported execution behavior against Windows endpoint forensic artifacts to identify verified activities, evidence gaps, and differences across forensic sources.
 
+## Experimental Cases
 
+### Case 1 — Controlled Behavior Emulator
 
-ForensicGap is a digital forensics research project that compares sandbox-reported behavior with Windows endpoint forensic evidence to identify verified activities, evidence gaps and differences in artifact visibility.
+- Custom C++ executable (`v1.7.0`) with 25 defined experimental features (`Case1_FG_CUSTOM_001_Export`).
+- Sandbox analysis across ANY.RUN and Triage with 107 normalized sandbox observations and 38 ground truth records.
+- Endpoint evidence collection and normalization supporting cross-artifact verification.
 
+### Case 2 — SysInternals Malware Investigation
 
+- Historical SysInternals forensic investigation (`FG_SYSINTERNALS_001` / `SYS_ENDPOINT_001`) using public sandbox data and endpoint forensic artifacts.
+- 113 normalized sandbox observations and 38 extracted IOC records.
+- Endpoint triage and parsing covering Prefetch, Amcache, Event Logs (`EVTX`), and Registry artifacts.
 
-\## Experimental Cases
-
-
-
-\### Case 1 — Controlled Behavior Emulator
-
-
-
-\- Custom C++ executable with 25 defined experimental features.
-
-\- Final executable version: 1.7.0.
-
-\- Sandbox platforms: ANY.RUN and Triage.
-
-\- 107 normalized sandbox observations.
-
-\- 38 self-reported ground truth records.
-
-\- Preliminary feature visibility assessment.
-
-
-
-\### Case 2 — SysInternals Malware Investigation
-
-
-
-\- Historical SysInternals forensic case.
-
-\- Public ANY.RUN sandbox report.
-
-\- SysInternalsCase.E01 endpoint forensic image.
-
-\- 113 normalized sandbox observations.
-
-\- 38 separately extracted IOC records.
-
-\- No live malware execution required.
-
-
-
-\## Project Modules
-
-
+## Project Modules & Team
 
 | Module | Responsibility | Assigned Member |
+| :--- | :--- | :--- |
+| Module 1 | Custom executable, sandbox analysis, and evidence normalization | Momina |
+| Module 2 | Endpoint forensic acquisition, parsing, and integrity verification | Adeen |
+| Module 3 | Correlation, verification, MITRE mapping, and timeline | Mahnoor & Abeeha |
+| Module 4 | Interactive dashboard and final integration | Mahnoor & Abeeha |
 
-|---|---|---|
+## Key Capabilities & Artifacts
 
-| Module 1 | Custom executable, sandbox analysis and evidence extraction | Momina |
+### Module 1 — Sandbox Analysis
 
-| Module 2 | Endpoint forensic acquisition and extraction | Adeen |
+- Controlled behavior emulation and multi-sandbox evidence extraction.
+- JSON normalization, schema validation, ground truth separation, and duplicate checks.
+- Key outputs in `module_1_sandbox/sandbox_parser/output/`:
+  - `custom_sandbox_evidence.json`
+  - `sysinternals_sandbox_evidence.json`
+  - `ground_truth_reference.json`
+  - `custom_visibility_summary.json`
+  - `sysinternals_iocs.json`
+  - `sysinternals_evidence_summary.json`
 
-| Module 3 | Correlation, verification, MITRE mapping and timeline | Mahnoor \& Abeeha |
+### Module 2 — Endpoint Forensics — Branch `Adeen`
 
-| Module 4 | Interactive dashboard and integration | Mahnoor \& Abeeha |
+- Endpoint artifact inventory and SHA-256 hash integrity verification using `Evidence_SHA256_Inventory.csv` and `evidence_integrity_results.json`.
+- Multi-source endpoint parsers for registry, Prefetch/Amcache, EVTX, memory, persistence, browser, MFT/USN, and process-monitoring artifacts.
+- Normalized endpoint outputs containing 6,148 observations in `module_2_endpoint/output/`:
+  - `artifact_inventory.json`
+  - `custom_endpoint_evidence.json`
+  - `sysinternals_endpoint_evidence.json`
+  - `endpoint_evidence_summary.json`
+  - `evidence_integrity_results.json`
 
+## Tools and Technologies
 
+- **Languages & Build:** C++17, Python, CMake
+- **Parsing & Validation:** BeautifulSoup, PyPDF, JSON Schema, `unittest`
+- **Sandbox & Forensics:** ANY.RUN, Triage, PECmd, AmcacheParser, EvtxECmd, RECmd
+- **Version Control:** Git and GitHub
 
-\## Module 1 Features
+## Running Tests
 
+### Module 1 Regression Suite
 
+    cd module_1_sandbox
+    python -m unittest discover -s sandbox_parser/tests -v
 
-\- Controlled behavior emulation
+### Module 2 Endpoint Parser & Verification Suite
 
-\- Multi-sandbox evidence extraction
+    cd module_2_endpoint
+    python -m unittest discover -s endpoint_parser/tests -v
 
-\- Filesystem, registry, process and network analysis
+> Full verification against restricted raw evidence files requires those datasets to be present in their expected local directories.
 
-\- Memory evidence analysis
+## Branch Strategy
 
-\- SHA-256 evidence integrity verification
+- `main` — Final integrated project branch.
+- `Momina` — Module 1 development and sandbox artifacts.
+- `Adeen` — Module 2 endpoint forensics development, artifacts, and verification.
+- `Mahnoor` — Correlation, verification, and integration work.
+- `Abeeha` — Correlation, verification, and dashboard work.
 
-\- JSON normalization and schema validation
+## Ethical and Safety Considerations
 
-\- Ground truth separation
-
-\- Duplicate evidence examination
-
-\- Preliminary sandbox visibility assessment
-
-\- Automated regression testing
-
-
-
-\## Main Output Files
-
-
-
-Located in `module\_1\_sandbox/sandbox\_parser/output/`:
-
-
-
-\- `custom\_sandbox\_evidence.json`
-
-\- `sysinternals\_sandbox\_evidence.json`
-
-\- `ground\_truth\_reference.json`
-
-\- `custom\_visibility\_summary.json`
-
-\- `sysinternals\_iocs.json`
-
-\- `sysinternals\_evidence\_summary.json`
-
-
-
-The common JSON schema is located in `module\_1\_sandbox/sandbox\_parser/schemas/`.
-
-
-
-\## Tools and Technologies
-
-
-
-\- C++17
-
-\- Python
-
-\- CMake
-
-\- BeautifulSoup
-
-\- PyPDF
-
-\- JSON Schema
-
-\- ANY.RUN
-
-\- Triage
-
-\- Git and GitHub
-
-
-
-\## Testing
-
-
-
-Module 1 regression testing results:
-
-
-
-\- Case 1: 19 tests passed.
-
-\- Case 2: 20 tests passed.
-
-\- Total: 39/39 tests passed.
-
-\- Total normalized sandbox observations: 220.
-
-\- Original evidence files verified through SHA-256 inventories: 24.
-
-
-
-To run the regression tests from the repository root:
-
-
-
-```powershell
-
-cd module\_1\_sandbox
-
-python -m unittest discover -s sandbox\_parser/tests -v
-
-```
-
-
-
-Install the Python dependencies before running:
-
-
-
-```powershell
-
-python -m pip install beautifulsoup4 pypdf jsonschema
-
-```
-
-
-
-Full regression testing requires the original evidence files in their expected directories. These files are retained separately in restricted storage and are not included in the Git repository.
-
-
-
-\## Branch Strategy
-
-
-
-\- `main` — Final integrated project.
-
-\- `Momina` — Module 1.
-
-\- `Adeen` — Module 2.
-
-\- `Mahnoor` — Correlation and verification.
-
-\- `Abeeha` — Correlation, verification and dashboard.
-
-
-
-\## Ethical and Safety Considerations
-
-
-
-The project is intended for academic digital forensic research. Controlled experiments use a benign custom executable in an isolated environment. Historical malware investigations rely on existing sandbox reports and forensic images.
-
-
-
-Malware binaries, memory dumps, executables, forensic disk images and sensitive original evidence are excluded from GitHub.
-
-
-
-\## Current Status
-
-
-
-Module 1 implementation and regression testing are complete. Endpoint acquisition, cross-artifact verification, dashboard development and final integration are pending.
-
-
-
-Sandbox observations do not independently establish that the same behavior occurred on the endpoint. Final verification will be performed during subsequent project modules.
-
-=======
-# ForensicGap
-Evidence-aware cross-artifact verification of malware behavior using sandbox reports and Windows endpoint forensic evidence.
->>>>>>> ebf71c5e39a6fb1aa8e88cd7b33f0600b3dfe022
+This repository is maintained strictly for academic digital-forensic research. Controlled experiments rely on a benign custom emulator in an isolated setup, while historical case analysis uses existing sandbox outputs and forensic exports. Sensitive or restricted raw artifacts are handled according to project safety and repository-size guidelines.
