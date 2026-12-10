@@ -1,0 +1,1938 @@
+{
+  "case_id": "FG_CUSTOM_001",
+  "counts": {
+    "Partially verified": 12,
+    "Unverified": 64,
+    "Not evaluated": 31
+  },
+  "distinct_supporting_endpoint_records": 7,
+  "results": [
+    {
+      "sandbox": {
+        "event_id": "AR-FS-001",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "action": "modified_file_observed",
+        "target": "C:\\Users\\admin\\AppData\\Local\\Temp\\experiments\\FG_Run_1796352141914096500_2932\\Experiment_Profile.json",
+        "source_file": "anyrun_windows10/logs/ANYRUN_Modified_Files.txt",
+        "source_locator": "Modified files record 1"
+      },
+      "experiment_relative_path": "experiment_profile.json",
+      "status": "Partially verified",
+      "reason": "A file was recovered at the same experiment-relative path in the endpoint run. The evidence supports file presence.",
+      "endpoint_evidence": [
+        {
+          "event_id": "EP_CUSTOM_0002",
+          "analysis_id": "CUSTOM_ENDPOINT_001",
+          "action": "experiment_profile_recovered",
+          "target": "raw/filesystem/experiments/FG_Run_1796841894113513700_5940/Experiment_Profile.json",
+          "source_file": "raw/filesystem/experiments/FG_Run_1796841894113513700_5940/Experiment_Profile.json",
+          "source_locator": "file"
+        }
+      ],
+      "category": "filesystem",
+      "confidence_score": 50,
+      "confidence_reason": "A file recovered in a separate endpoint run matched the experiment-relative path, supporting artifact presence."
+    },
+    {
+      "sandbox": {
+        "event_id": "AR-FS-002",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "action": "modified_file_observed",
+        "target": "C:\\Users\\admin\\AppData\\Local\\Temp\\experiments\\FG_Run_1796352141914096500_2932\\FG_ArtifactVault\\Operation_BlueTrace.txt",
+        "source_file": "anyrun_windows10/logs/ANYRUN_Modified_Files.txt",
+        "source_locator": "Modified files record 2"
+      },
+      "experiment_relative_path": "fg_artifactvault/operation_bluetrace.txt",
+      "status": "Unverified",
+      "reason": "No recovered endpoint file matched the experiment-relative path.",
+      "endpoint_evidence": [],
+      "category": "filesystem",
+      "confidence_score": 0,
+      "confidence_reason": "No recovered endpoint file matched the experiment-relative path."
+    },
+    {
+      "sandbox": {
+        "event_id": "AR-FS-003",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "action": "modified_file_observed",
+        "target": "C:\\Users\\admin\\AppData\\Local\\Temp\\experiments\\FG_Run_1796352141914096500_2932\\FG_ArtifactVault\\BlueTrace_Replica.txt",
+        "source_file": "anyrun_windows10/logs/ANYRUN_Modified_Files.txt",
+        "source_locator": "Modified files record 3"
+      },
+      "experiment_relative_path": "fg_artifactvault/bluetrace_replica.txt",
+      "status": "Unverified",
+      "reason": "No recovered endpoint file matched the experiment-relative path.",
+      "endpoint_evidence": [],
+      "category": "filesystem",
+      "confidence_score": 0,
+      "confidence_reason": "No recovered endpoint file matched the experiment-relative path."
+    },
+    {
+      "sandbox": {
+        "event_id": "AR-FS-004",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "action": "modified_file_observed",
+        "target": "C:\\Users\\admin\\AppData\\Local\\Temp\\experiments\\FG_Run_1796352141914096500_2932\\FG_ArtifactVault\\BlueTrace_Archived.txt",
+        "source_file": "anyrun_windows10/logs/ANYRUN_Modified_Files.txt",
+        "source_locator": "Modified files record 4"
+      },
+      "experiment_relative_path": "fg_artifactvault/bluetrace_archived.txt",
+      "status": "Unverified",
+      "reason": "No recovered endpoint file matched the experiment-relative path.",
+      "endpoint_evidence": [],
+      "category": "filesystem",
+      "confidence_score": 0,
+      "confidence_reason": "No recovered endpoint file matched the experiment-relative path."
+    },
+    {
+      "sandbox": {
+        "event_id": "AR-FS-005",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "action": "modified_file_observed",
+        "target": "C:\\Users\\admin\\AppData\\Local\\Temp\\experiments\\FG_Run_1796352141914096500_2932\\FG_ArtifactVault\\FG_TemporaryTrace.txt",
+        "source_file": "anyrun_windows10/logs/ANYRUN_Modified_Files.txt",
+        "source_locator": "Modified files record 5"
+      },
+      "experiment_relative_path": "fg_artifactvault/fg_temporarytrace.txt",
+      "status": "Unverified",
+      "reason": "No recovered endpoint file matched the experiment-relative path.",
+      "endpoint_evidence": [],
+      "category": "filesystem",
+      "confidence_score": 0,
+      "confidence_reason": "No recovered endpoint file matched the experiment-relative path."
+    },
+    {
+      "sandbox": {
+        "event_id": "AR-FS-006",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "action": "modified_file_observed",
+        "target": "C:\\Users\\admin\\AppData\\Local\\Temp\\experiments\\FG_Run_1796352141914096500_2932\\FG_ArtifactVault\\Advanced_Evidence\\AI_Prompt_Trace.json",
+        "source_file": "anyrun_windows10/logs/ANYRUN_Modified_Files.txt",
+        "source_locator": "Modified files record 6"
+      },
+      "experiment_relative_path": "fg_artifactvault/advanced_evidence/ai_prompt_trace.json",
+      "status": "Partially verified",
+      "reason": "A file was recovered at the same experiment-relative path in the endpoint run. The evidence supports file presence.",
+      "endpoint_evidence": [
+        {
+          "event_id": "EP_CUSTOM_0001",
+          "analysis_id": "CUSTOM_ENDPOINT_001",
+          "action": "mock_ai_artifact_recovered",
+          "target": "raw/filesystem/experiments/FG_Run_1796841894113513700_5940/FG_ArtifactVault/Advanced_Evidence/AI_Prompt_Trace.json",
+          "source_file": "raw/filesystem/experiments/FG_Run_1796841894113513700_5940/FG_ArtifactVault/Advanced_Evidence/AI_Prompt_Trace.json",
+          "source_locator": "file"
+        }
+      ],
+      "category": "filesystem",
+      "confidence_score": 50,
+      "confidence_reason": "A file recovered in a separate endpoint run matched the experiment-relative path, supporting artifact presence."
+    },
+    {
+      "sandbox": {
+        "event_id": "AR-FS-007",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "action": "modified_file_observed",
+        "target": "C:\\Users\\admin\\AppData\\Local\\Temp\\experiments\\FG_Run_1796352141914096500_2932\\FG_ArtifactVault\\Advanced_Evidence\\Project_Nebula_Report.txt",
+        "source_file": "anyrun_windows10/logs/ANYRUN_Modified_Files.txt",
+        "source_locator": "Modified files record 7"
+      },
+      "experiment_relative_path": "fg_artifactvault/advanced_evidence/project_nebula_report.txt",
+      "status": "Unverified",
+      "reason": "No recovered endpoint file matched the experiment-relative path.",
+      "endpoint_evidence": [],
+      "category": "filesystem",
+      "confidence_score": 0,
+      "confidence_reason": "No recovered endpoint file matched the experiment-relative path."
+    },
+    {
+      "sandbox": {
+        "event_id": "AR-FS-008",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "action": "modified_file_observed",
+        "target": "C:\\Users\\admin\\AppData\\Local\\Temp\\experiments\\FG_Run_1796352141914096500_2932\\FG_ArtifactVault\\Advanced_Evidence\\Integrity_After.txt",
+        "source_file": "anyrun_windows10/logs/ANYRUN_Modified_Files.txt",
+        "source_locator": "Modified files record 8"
+      },
+      "experiment_relative_path": "fg_artifactvault/advanced_evidence/integrity_after.txt",
+      "status": "Partially verified",
+      "reason": "A file was recovered at the same experiment-relative path in the endpoint run. The evidence supports file presence.",
+      "endpoint_evidence": [
+        {
+          "event_id": "EP_CUSTOM_0006",
+          "analysis_id": "CUSTOM_ENDPOINT_001",
+          "action": "integrity_artifact_recovered",
+          "target": "raw/filesystem/experiments/FG_Run_1796841894113513700_5940/FG_ArtifactVault/Advanced_Evidence/Integrity_After.txt",
+          "source_file": "raw/filesystem/experiments/FG_Run_1796841894113513700_5940/FG_ArtifactVault/Advanced_Evidence/Integrity_After.txt",
+          "source_locator": "file"
+        }
+      ],
+      "category": "filesystem",
+      "confidence_score": 50,
+      "confidence_reason": "A file recovered in a separate endpoint run matched the experiment-relative path, supporting artifact presence."
+    },
+    {
+      "sandbox": {
+        "event_id": "AR-FS-009",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "action": "modified_file_observed",
+        "target": "C:\\Users\\admin\\AppData\\Local\\Temp\\experiments\\FG_Run_1796352141914096500_2932\\FG_ArtifactVault\\Advanced_Evidence\\Integrity_Before.txt",
+        "source_file": "anyrun_windows10/logs/ANYRUN_Modified_Files.txt",
+        "source_locator": "Modified files record 9"
+      },
+      "experiment_relative_path": "fg_artifactvault/advanced_evidence/integrity_before.txt",
+      "status": "Partially verified",
+      "reason": "A file was recovered at the same experiment-relative path in the endpoint run. The evidence supports file presence.",
+      "endpoint_evidence": [
+        {
+          "event_id": "EP_CUSTOM_0007",
+          "analysis_id": "CUSTOM_ENDPOINT_001",
+          "action": "integrity_artifact_recovered",
+          "target": "raw/filesystem/experiments/FG_Run_1796841894113513700_5940/FG_ArtifactVault/Advanced_Evidence/Integrity_Before.txt",
+          "source_file": "raw/filesystem/experiments/FG_Run_1796841894113513700_5940/FG_ArtifactVault/Advanced_Evidence/Integrity_Before.txt",
+          "source_locator": "file"
+        }
+      ],
+      "category": "filesystem",
+      "confidence_score": 50,
+      "confidence_reason": "A file recovered in a separate endpoint run matched the experiment-relative path, supporting artifact presence."
+    },
+    {
+      "sandbox": {
+        "event_id": "AR-FS-010",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "action": "modified_file_observed",
+        "target": "C:\\Users\\admin\\AppData\\Local\\Temp\\experiments\\FG_Run_1796352141914096500_2932\\FG_ArtifactVault\\Advanced_Evidence\\AI_Generated_Analysis.txt",
+        "source_file": "anyrun_windows10/logs/ANYRUN_Modified_Files.txt",
+        "source_locator": "Modified files record 10"
+      },
+      "experiment_relative_path": "fg_artifactvault/advanced_evidence/ai_generated_analysis.txt",
+      "status": "Partially verified",
+      "reason": "A file was recovered at the same experiment-relative path in the endpoint run. The evidence supports file presence.",
+      "endpoint_evidence": [
+        {
+          "event_id": "EP_CUSTOM_0005",
+          "analysis_id": "CUSTOM_ENDPOINT_001",
+          "action": "mock_ai_artifact_recovered",
+          "target": "raw/filesystem/experiments/FG_Run_1796841894113513700_5940/FG_ArtifactVault/Advanced_Evidence/AI_Generated_Analysis.txt",
+          "source_file": "raw/filesystem/experiments/FG_Run_1796841894113513700_5940/FG_ArtifactVault/Advanced_Evidence/AI_Generated_Analysis.txt",
+          "source_locator": "file"
+        }
+      ],
+      "category": "filesystem",
+      "confidence_score": 50,
+      "confidence_reason": "A file recovered in a separate endpoint run matched the experiment-relative path, supporting artifact presence."
+    },
+    {
+      "sandbox": {
+        "event_id": "AR-FS-011",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "action": "modified_file_observed",
+        "target": "C:\\Users\\admin\\AppData\\Local\\Temp\\experiments\\FG_Run_1796352141914096500_2932\\FG_ArtifactVault\\Advanced_Evidence\\AI_Decision_Provenance.txt",
+        "source_file": "anyrun_windows10/logs/ANYRUN_Modified_Files.txt",
+        "source_locator": "Modified files record 11"
+      },
+      "experiment_relative_path": "fg_artifactvault/advanced_evidence/ai_decision_provenance.txt",
+      "status": "Partially verified",
+      "reason": "A file was recovered at the same experiment-relative path in the endpoint run. The evidence supports file presence.",
+      "endpoint_evidence": [
+        {
+          "event_id": "EP_CUSTOM_0004",
+          "analysis_id": "CUSTOM_ENDPOINT_001",
+          "action": "mock_ai_artifact_recovered",
+          "target": "raw/filesystem/experiments/FG_Run_1796841894113513700_5940/FG_ArtifactVault/Advanced_Evidence/AI_Decision_Provenance.txt",
+          "source_file": "raw/filesystem/experiments/FG_Run_1796841894113513700_5940/FG_ArtifactVault/Advanced_Evidence/AI_Decision_Provenance.txt",
+          "source_locator": "file"
+        }
+      ],
+      "category": "filesystem",
+      "confidence_score": 50,
+      "confidence_reason": "A file recovered in a separate endpoint run matched the experiment-relative path, supporting artifact presence."
+    },
+    {
+      "sandbox": {
+        "event_id": "AR-FS-012",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "action": "modified_file_observed",
+        "target": "C:\\Users\\admin\\AppData\\Local\\Temp\\experiments\\FG_Run_1796352141914096500_2932\\FG_ArtifactVault\\Advanced_Evidence\\Nebula_Evidence_Archive.txt.gz",
+        "source_file": "anyrun_windows10/logs/ANYRUN_Modified_Files.txt",
+        "source_locator": "Modified files record 12"
+      },
+      "experiment_relative_path": "fg_artifactvault/advanced_evidence/nebula_evidence_archive.txt.gz",
+      "status": "Unverified",
+      "reason": "No recovered endpoint file matched the experiment-relative path.",
+      "endpoint_evidence": [],
+      "category": "filesystem",
+      "confidence_score": 0,
+      "confidence_reason": "No recovered endpoint file matched the experiment-relative path."
+    },
+    {
+      "sandbox": {
+        "event_id": "AR-FS-013",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "action": "modified_file_observed",
+        "target": "C:\\Users\\admin\\AppData\\Local\\Temp\\experiments\\FG_Run_1796352141914096500_2932\\FG_ArtifactVault\\Advanced_Evidence\\Integrity_Manifest.txt",
+        "source_file": "anyrun_windows10/logs/ANYRUN_Modified_Files.txt",
+        "source_locator": "Modified files record 13"
+      },
+      "experiment_relative_path": "fg_artifactvault/advanced_evidence/integrity_manifest.txt",
+      "status": "Unverified",
+      "reason": "No recovered endpoint file matched the experiment-relative path.",
+      "endpoint_evidence": [],
+      "category": "filesystem",
+      "confidence_score": 0,
+      "confidence_reason": "No recovered endpoint file matched the experiment-relative path."
+    },
+    {
+      "sandbox": {
+        "event_id": "AR-FS-014",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "action": "modified_file_observed",
+        "target": "C:\\Users\\admin\\AppData\\Local\\Temp\\experiments\\FG_Run_1796352141914096500_2932\\Experiment_Summary.json",
+        "source_file": "anyrun_windows10/logs/ANYRUN_Modified_Files.txt",
+        "source_locator": "Modified files record 14"
+      },
+      "experiment_relative_path": "experiment_summary.json",
+      "status": "Partially verified",
+      "reason": "A file was recovered at the same experiment-relative path in the endpoint run. The evidence supports file presence.",
+      "endpoint_evidence": [
+        {
+          "event_id": "EP_CUSTOM_0003",
+          "analysis_id": "CUSTOM_ENDPOINT_001",
+          "action": "experiment_summary_recovered",
+          "target": "raw/filesystem/experiments/FG_Run_1796841894113513700_5940/Experiment_Summary.json",
+          "source_file": "raw/filesystem/experiments/FG_Run_1796841894113513700_5940/Experiment_Summary.json",
+          "source_locator": "file"
+        }
+      ],
+      "category": "filesystem",
+      "confidence_score": 50,
+      "confidence_reason": "A file recovered in a separate endpoint run matched the experiment-relative path, supporting artifact presence."
+    },
+    {
+      "sandbox": {
+        "event_id": "AR-FS-015",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "action": "modified_file_observed",
+        "target": "C:\\Users\\admin\\AppData\\Local\\Temp\\experiments\\FG_Run_1796352141914096500_2932\\ground_truth.jsonl",
+        "source_file": "anyrun_windows10/logs/ANYRUN_Modified_Files.txt",
+        "source_locator": "Modified files record 15"
+      },
+      "experiment_relative_path": "ground_truth.jsonl",
+      "status": "Unverified",
+      "reason": "No recovered endpoint file matched the experiment-relative path.",
+      "endpoint_evidence": [],
+      "category": "filesystem",
+      "confidence_score": 0,
+      "confidence_reason": "No recovered endpoint file matched the experiment-relative path."
+    },
+    {
+      "category": "registry",
+      "sandbox": {
+        "event_id": "AR-REG-001",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "action": "write",
+        "target": "HKEY_CURRENT_USER\\SOFTWARE\\ForensicGap\\BlueTrace\\FG_Run_1796352141914096500_2932\\ExperimentStatus",
+        "source_file": "anyrun_windows10/logs/ANYRUN_Registry_Events.txt",
+        "source_locator": "Registry record 1"
+      },
+      "status": "Unverified",
+      "reason": "No exact registry key and value candidate was found.",
+      "endpoint_evidence": [],
+      "endpoint_candidates": [],
+      "confidence_score": 0,
+      "confidence_reason": "No exact registry key and value candidate was found."
+    },
+    {
+      "category": "registry",
+      "sandbox": {
+        "event_id": "AR-REG-002",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "action": "write",
+        "target": "HKEY_CURRENT_USER\\SOFTWARE\\ForensicGap\\BlueTrace\\FG_Run_1796352141914096500_2932\\ExperimentStatus",
+        "source_file": "anyrun_windows10/logs/ANYRUN_Registry_Events.txt",
+        "source_locator": "Registry record 2"
+      },
+      "status": "Unverified",
+      "reason": "No exact registry key and value candidate was found.",
+      "endpoint_evidence": [],
+      "endpoint_candidates": [],
+      "confidence_score": 0,
+      "confidence_reason": "No exact registry key and value candidate was found."
+    },
+    {
+      "category": "registry",
+      "sandbox": {
+        "event_id": "AR-REG-003",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "action": "write",
+        "target": "HKEY_CURRENT_USER\\SOFTWARE\\ForensicGap\\BlueTrace\\FG_Run_1796352141914096500_2932\\TemporaryMarker",
+        "source_file": "anyrun_windows10/logs/ANYRUN_Registry_Events.txt",
+        "source_locator": "Registry record 3"
+      },
+      "status": "Unverified",
+      "reason": "No exact registry key and value candidate was found.",
+      "endpoint_evidence": [],
+      "endpoint_candidates": [],
+      "confidence_score": 0,
+      "confidence_reason": "No exact registry key and value candidate was found."
+    },
+    {
+      "category": "registry",
+      "sandbox": {
+        "event_id": "AR-REG-004",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "action": "delete_value",
+        "target": "HKEY_CURRENT_USER\\SOFTWARE\\ForensicGap\\BlueTrace\\FG_Run_1796352141914096500_2932\\TemporaryMarker",
+        "source_file": "anyrun_windows10/logs/ANYRUN_Registry_Events.txt",
+        "source_locator": "Registry record 4"
+      },
+      "status": "Unverified",
+      "reason": "No exact registry key and value candidate was found.",
+      "endpoint_evidence": [],
+      "endpoint_candidates": [],
+      "confidence_score": 0,
+      "confidence_reason": "No exact registry key and value candidate was found."
+    },
+    {
+      "category": "registry",
+      "sandbox": {
+        "event_id": "AR-REG-005",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "action": "read",
+        "target": "HKEY_CURRENT_USER\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Shell Folders\\Cache",
+        "source_file": "anyrun_windows10/logs/ANYRUN_Registry_Events.txt",
+        "source_locator": "Registry record 5"
+      },
+      "status": "Unverified",
+      "reason": "No exact registry key and value candidate was found.",
+      "endpoint_evidence": [],
+      "endpoint_candidates": [],
+      "confidence_score": 0,
+      "confidence_reason": "No exact registry key and value candidate was found."
+    },
+    {
+      "category": "registry",
+      "sandbox": {
+        "event_id": "AR-REG-006",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "action": "read",
+        "target": "HKEY_CURRENT_USER\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Shell Folders\\Cache",
+        "source_file": "anyrun_windows10/logs/ANYRUN_Registry_Events.txt",
+        "source_locator": "Registry record 6"
+      },
+      "status": "Unverified",
+      "reason": "No exact registry key and value candidate was found.",
+      "endpoint_evidence": [],
+      "endpoint_candidates": [],
+      "confidence_score": 0,
+      "confidence_reason": "No exact registry key and value candidate was found."
+    },
+    {
+      "category": "registry",
+      "sandbox": {
+        "event_id": "AR-REG-007",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "action": "read",
+        "target": "HKEY_CURRENT_USER\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Shell Folders\\Cache",
+        "source_file": "anyrun_windows10/logs/ANYRUN_Registry_Events.txt",
+        "source_locator": "Registry record 7"
+      },
+      "status": "Unverified",
+      "reason": "No exact registry key and value candidate was found.",
+      "endpoint_evidence": [],
+      "endpoint_candidates": [],
+      "confidence_score": 0,
+      "confidence_reason": "No exact registry key and value candidate was found."
+    },
+    {
+      "category": "registry",
+      "sandbox": {
+        "event_id": "AR-REG-008",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "action": "read",
+        "target": "HKEY_CURRENT_USER\\Control Panel\\Desktop\\PreferredUILanguages",
+        "source_file": "anyrun_windows10/logs/ANYRUN_Registry_Events.txt",
+        "source_locator": "Registry record 8"
+      },
+      "status": "Unverified",
+      "reason": "No exact registry key and value candidate was found.",
+      "endpoint_evidence": [],
+      "endpoint_candidates": [],
+      "confidence_score": 0,
+      "confidence_reason": "No exact registry key and value candidate was found."
+    },
+    {
+      "category": "registry",
+      "sandbox": {
+        "event_id": "AR-REG-009",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "action": "read",
+        "target": "HKEY_CURRENT_USER\\Control Panel\\Desktop\\MuiCached\\MachinePreferredUILanguages",
+        "source_file": "anyrun_windows10/logs/ANYRUN_Registry_Events.txt",
+        "source_locator": "Registry record 9"
+      },
+      "status": "Unverified",
+      "reason": "No exact registry key and value candidate was found.",
+      "endpoint_evidence": [],
+      "endpoint_candidates": [],
+      "confidence_score": 0,
+      "confidence_reason": "No exact registry key and value candidate was found."
+    },
+    {
+      "category": "registry",
+      "sandbox": {
+        "event_id": "AR-REG-010",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "action": "read",
+        "target": "HKEY_CURRENT_USER\\Control Panel\\Desktop\\MuiCached\\MachinePreferredUILanguages",
+        "source_file": "anyrun_windows10/logs/ANYRUN_Registry_Events.txt",
+        "source_locator": "Registry record 10"
+      },
+      "status": "Unverified",
+      "reason": "No exact registry key and value candidate was found.",
+      "endpoint_evidence": [],
+      "endpoint_candidates": [],
+      "confidence_score": 0,
+      "confidence_reason": "No exact registry key and value candidate was found."
+    },
+    {
+      "category": "registry",
+      "sandbox": {
+        "event_id": "AR-REG-011",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "action": "read",
+        "target": "HKEY_LOCAL_MACHINE\\SYSTEM\\ControlSet001\\Control\\Nls\\Sorting\\Versions\\000603xx",
+        "source_file": "anyrun_windows10/logs/ANYRUN_Registry_Events.txt",
+        "source_locator": "Registry record 11"
+      },
+      "status": "Unverified",
+      "reason": "No exact registry key and value candidate was found.",
+      "endpoint_evidence": [],
+      "endpoint_candidates": [],
+      "confidence_score": 0,
+      "confidence_reason": "No exact registry key and value candidate was found."
+    },
+    {
+      "category": "registry",
+      "sandbox": {
+        "event_id": "AR-REG-012",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "action": "read",
+        "target": "HKEY_LOCAL_MACHINE\\SYSTEM\\ControlSet001\\Control\\Lsa\\FipsAlgorithmPolicy\\STE",
+        "source_file": "anyrun_windows10/logs/ANYRUN_Registry_Events.txt",
+        "source_locator": "Registry record 12"
+      },
+      "status": "Unverified",
+      "reason": "No exact registry key and value candidate was found.",
+      "endpoint_evidence": [],
+      "endpoint_candidates": [],
+      "confidence_score": 0,
+      "confidence_reason": "No exact registry key and value candidate was found."
+    },
+    {
+      "category": "registry",
+      "sandbox": {
+        "event_id": "AR-REG-013",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "action": "read",
+        "target": "HKEY_LOCAL_MACHINE\\SYSTEM\\ControlSet001\\Control\\Lsa\\FipsAlgorithmPolicy\\Enabled",
+        "source_file": "anyrun_windows10/logs/ANYRUN_Registry_Events.txt",
+        "source_locator": "Registry record 13"
+      },
+      "status": "Unverified",
+      "reason": "No exact registry key and value candidate was found.",
+      "endpoint_evidence": [],
+      "endpoint_candidates": [],
+      "confidence_score": 0,
+      "confidence_reason": "No exact registry key and value candidate was found."
+    },
+    {
+      "category": "registry",
+      "sandbox": {
+        "event_id": "AR-REG-014",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "action": "read",
+        "target": "HKEY_LOCAL_MACHINE\\SYSTEM\\ControlSet001\\Control\\Lsa\\FipsAlgorithmPolicy",
+        "source_file": "anyrun_windows10/logs/ANYRUN_Registry_Events.txt",
+        "source_locator": "Registry record 14"
+      },
+      "status": "Unverified",
+      "reason": "No exact registry key and value candidate was found.",
+      "endpoint_evidence": [],
+      "endpoint_candidates": [],
+      "confidence_score": 0,
+      "confidence_reason": "No exact registry key and value candidate was found."
+    },
+    {
+      "category": "registry",
+      "sandbox": {
+        "event_id": "AR-REG-015",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "action": "read",
+        "target": "HKEY_LOCAL_MACHINE\\SYSTEM\\ControlSet001\\Control\\Lsa\\FipsAlgorithmPolicy\\MDMEnabled",
+        "source_file": "anyrun_windows10/logs/ANYRUN_Registry_Events.txt",
+        "source_locator": "Registry record 15"
+      },
+      "status": "Unverified",
+      "reason": "No exact registry key and value candidate was found.",
+      "endpoint_evidence": [],
+      "endpoint_candidates": [],
+      "confidence_score": 0,
+      "confidence_reason": "No exact registry key and value candidate was found."
+    },
+    {
+      "category": "registry",
+      "sandbox": {
+        "event_id": "AR-REG-016",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "action": "read",
+        "target": "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Time Zones\\Eastern Standard Time\\Dynamic DST\\FirstEntry",
+        "source_file": "anyrun_windows10/logs/ANYRUN_Registry_Events.txt",
+        "source_locator": "Registry record 16"
+      },
+      "status": "Unverified",
+      "reason": "No exact registry key and value candidate was found.",
+      "endpoint_evidence": [],
+      "endpoint_candidates": [],
+      "confidence_score": 0,
+      "confidence_reason": "No exact registry key and value candidate was found."
+    },
+    {
+      "category": "registry",
+      "sandbox": {
+        "event_id": "AR-REG-017",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "action": "read",
+        "target": "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Time Zones\\Eastern Standard Time\\Dynamic DST\\LastEntry",
+        "source_file": "anyrun_windows10/logs/ANYRUN_Registry_Events.txt",
+        "source_locator": "Registry record 17"
+      },
+      "status": "Unverified",
+      "reason": "No exact registry key and value candidate was found.",
+      "endpoint_evidence": [],
+      "endpoint_candidates": [],
+      "confidence_score": 0,
+      "confidence_reason": "No exact registry key and value candidate was found."
+    },
+    {
+      "category": "registry",
+      "sandbox": {
+        "event_id": "AR-REG-018",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "action": "read",
+        "target": "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Time Zones\\Eastern Standard Time\\Dynamic DST\\2026",
+        "source_file": "anyrun_windows10/logs/ANYRUN_Registry_Events.txt",
+        "source_locator": "Registry record 18"
+      },
+      "status": "Unverified",
+      "reason": "No exact registry key and value candidate was found.",
+      "endpoint_evidence": [],
+      "endpoint_candidates": [],
+      "confidence_score": 0,
+      "confidence_reason": "No exact registry key and value candidate was found."
+    },
+    {
+      "category": "registry",
+      "sandbox": {
+        "event_id": "AR-REG-019",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "action": "read",
+        "target": "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Time Zones\\Eastern Standard Time\\Dynamic DST\\2007",
+        "source_file": "anyrun_windows10/logs/ANYRUN_Registry_Events.txt",
+        "source_locator": "Registry record 19"
+      },
+      "status": "Unverified",
+      "reason": "No exact registry key and value candidate was found.",
+      "endpoint_evidence": [],
+      "endpoint_candidates": [],
+      "confidence_score": 0,
+      "confidence_reason": "No exact registry key and value candidate was found."
+    },
+    {
+      "category": "registry",
+      "sandbox": {
+        "event_id": "AR-REG-020",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "action": "read",
+        "target": "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Time Zones\\Eastern Standard Time\\Dynamic DST\\FirstEntry",
+        "source_file": "anyrun_windows10/logs/ANYRUN_Registry_Events.txt",
+        "source_locator": "Registry record 20"
+      },
+      "status": "Unverified",
+      "reason": "No exact registry key and value candidate was found.",
+      "endpoint_evidence": [],
+      "endpoint_candidates": [],
+      "confidence_score": 0,
+      "confidence_reason": "No exact registry key and value candidate was found."
+    },
+    {
+      "category": "registry",
+      "sandbox": {
+        "event_id": "AR-REG-021",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "action": "read",
+        "target": "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Time Zones\\Eastern Standard Time\\Dynamic DST\\LastEntry",
+        "source_file": "anyrun_windows10/logs/ANYRUN_Registry_Events.txt",
+        "source_locator": "Registry record 21"
+      },
+      "status": "Unverified",
+      "reason": "No exact registry key and value candidate was found.",
+      "endpoint_evidence": [],
+      "endpoint_candidates": [],
+      "confidence_score": 0,
+      "confidence_reason": "No exact registry key and value candidate was found."
+    },
+    {
+      "category": "registry",
+      "sandbox": {
+        "event_id": "AR-REG-022",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "action": "read",
+        "target": "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Time Zones\\Eastern Standard Time\\Dynamic DST\\2022",
+        "source_file": "anyrun_windows10/logs/ANYRUN_Registry_Events.txt",
+        "source_locator": "Registry record 22"
+      },
+      "status": "Unverified",
+      "reason": "No exact registry key and value candidate was found.",
+      "endpoint_evidence": [],
+      "endpoint_candidates": [],
+      "confidence_score": 0,
+      "confidence_reason": "No exact registry key and value candidate was found."
+    },
+    {
+      "category": "registry",
+      "sandbox": {
+        "event_id": "AR-REG-023",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "action": "read",
+        "target": "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Time Zones\\Eastern Standard Time\\Dynamic DST\\2007",
+        "source_file": "anyrun_windows10/logs/ANYRUN_Registry_Events.txt",
+        "source_locator": "Registry record 23"
+      },
+      "status": "Unverified",
+      "reason": "No exact registry key and value candidate was found.",
+      "endpoint_evidence": [],
+      "endpoint_candidates": [],
+      "confidence_score": 0,
+      "confidence_reason": "No exact registry key and value candidate was found."
+    },
+    {
+      "category": "registry",
+      "sandbox": {
+        "event_id": "AR-REG-024",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "action": "read",
+        "target": "HKEY_LOCAL_MACHINE\\SOFTWARE\\Policies\\Microsoft\\Windows\\safer\\codeidentifiers\\TransparentEnabled",
+        "source_file": "anyrun_windows10/logs/ANYRUN_Registry_Events.txt",
+        "source_locator": "Registry record 24"
+      },
+      "status": "Unverified",
+      "reason": "No exact registry key and value candidate was found.",
+      "endpoint_evidence": [],
+      "endpoint_candidates": [],
+      "confidence_score": 0,
+      "confidence_reason": "No exact registry key and value candidate was found."
+    },
+    {
+      "category": "registry",
+      "sandbox": {
+        "event_id": "AR-REG-025",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "action": "read",
+        "target": "HKEY_LOCAL_MACHINE\\SOFTWARE\\Policies\\Microsoft\\Windows\\safer\\codeidentifiers\\AuthenticodeEnabled",
+        "source_file": "anyrun_windows10/logs/ANYRUN_Registry_Events.txt",
+        "source_locator": "Registry record 25"
+      },
+      "status": "Unverified",
+      "reason": "No exact registry key and value candidate was found.",
+      "endpoint_evidence": [],
+      "endpoint_candidates": [],
+      "confidence_score": 0,
+      "confidence_reason": "No exact registry key and value candidate was found."
+    },
+    {
+      "category": "registry",
+      "sandbox": {
+        "event_id": "AR-REG-026",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "action": "read",
+        "target": "HKEY_CURRENT_USER\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Shell Folders\\Cache",
+        "source_file": "anyrun_windows10/logs/ANYRUN_Registry_Events.txt",
+        "source_locator": "Registry record 26"
+      },
+      "status": "Unverified",
+      "reason": "No exact registry key and value candidate was found.",
+      "endpoint_evidence": [],
+      "endpoint_candidates": [],
+      "confidence_score": 0,
+      "confidence_reason": "No exact registry key and value candidate was found."
+    },
+    {
+      "category": "registry",
+      "sandbox": {
+        "event_id": "AR-REG-027",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "action": "write",
+        "target": "HKEY_CURRENT_USER\\SOFTWARE\\ForensicGap\\BlueTrace\\FG_Run_1796352141914096500_2932\\ExperimentStatus",
+        "source_file": "anyrun_windows10/logs/ANYRUN_Registry_Events.txt",
+        "source_locator": "Registry record 27"
+      },
+      "status": "Unverified",
+      "reason": "No exact registry key and value candidate was found.",
+      "endpoint_evidence": [],
+      "endpoint_candidates": [],
+      "confidence_score": 0,
+      "confidence_reason": "No exact registry key and value candidate was found."
+    },
+    {
+      "category": "registry",
+      "sandbox": {
+        "event_id": "AR-REG-028",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "action": "write",
+        "target": "HKEY_CURRENT_USER\\SOFTWARE\\ForensicGap\\BlueTrace\\FG_Run_1796352141914096500_2932\\ExperimentStatus",
+        "source_file": "anyrun_windows10/logs/ANYRUN_Registry_Events.txt",
+        "source_locator": "Registry record 28"
+      },
+      "status": "Unverified",
+      "reason": "No exact registry key and value candidate was found.",
+      "endpoint_evidence": [],
+      "endpoint_candidates": [],
+      "confidence_score": 0,
+      "confidence_reason": "No exact registry key and value candidate was found."
+    },
+    {
+      "category": "registry",
+      "sandbox": {
+        "event_id": "AR-REG-029",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "action": "write",
+        "target": "HKEY_CURRENT_USER\\SOFTWARE\\ForensicGap\\BlueTrace\\FG_Run_1796352141914096500_2932\\TemporaryMarker",
+        "source_file": "anyrun_windows10/logs/ANYRUN_Registry_Events.txt",
+        "source_locator": "Registry record 29"
+      },
+      "status": "Unverified",
+      "reason": "No exact registry key and value candidate was found.",
+      "endpoint_evidence": [],
+      "endpoint_candidates": [],
+      "confidence_score": 0,
+      "confidence_reason": "No exact registry key and value candidate was found."
+    },
+    {
+      "category": "registry",
+      "sandbox": {
+        "event_id": "AR-REG-030",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "action": "delete_value",
+        "target": "HKEY_CURRENT_USER\\SOFTWARE\\ForensicGap\\BlueTrace\\FG_Run_1796352141914096500_2932\\TemporaryMarker",
+        "source_file": "anyrun_windows10/logs/ANYRUN_Registry_Events.txt",
+        "source_locator": "Registry record 30"
+      },
+      "status": "Unverified",
+      "reason": "No exact registry key and value candidate was found.",
+      "endpoint_evidence": [],
+      "endpoint_candidates": [],
+      "confidence_score": 0,
+      "confidence_reason": "No exact registry key and value candidate was found."
+    },
+    {
+      "category": "process",
+      "sandbox": {
+        "event_id": "AR-PROC-1648",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "action": "process_observed",
+        "target": "C:\\Windows\\System32\\UsoClient.exe",
+        "source_file": "anyrun_windows10/reports/c368a0e9-abe7-4a45-a043-a0220e713075.report.html",
+        "source_locator": "Process information row 2"
+      },
+      "status": "Not evaluated",
+      "reason": "No matching rule has been implemented for this category.",
+      "endpoint_evidence": [],
+      "endpoint_candidates": [],
+      "confidence_score": null,
+      "confidence_reason": "No confidence score has been assigned."
+    },
+    {
+      "category": "process",
+      "sandbox": {
+        "event_id": "AR-PROC-2932",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "action": "process_observed",
+        "target": "C:\\Users\\admin\\AppData\\Local\\Temp\\ForensicGap_Test.exe",
+        "source_file": "anyrun_windows10/reports/c368a0e9-abe7-4a45-a043-a0220e713075.report.html",
+        "source_locator": "Process information row 4"
+      },
+      "status": "Not evaluated",
+      "reason": "No matching rule has been implemented for this category.",
+      "endpoint_evidence": [],
+      "endpoint_candidates": [],
+      "confidence_score": null,
+      "confidence_reason": "No confidence score has been assigned."
+    },
+    {
+      "category": "process",
+      "sandbox": {
+        "event_id": "AR-PROC-3548",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "action": "process_observed",
+        "target": "C:\\Windows\\System32\\slui.exe",
+        "source_file": "anyrun_windows10/reports/c368a0e9-abe7-4a45-a043-a0220e713075.report.html",
+        "source_locator": "Process information row 6"
+      },
+      "status": "Not evaluated",
+      "reason": "No matching rule has been implemented for this category.",
+      "endpoint_evidence": [],
+      "endpoint_candidates": [],
+      "confidence_score": null,
+      "confidence_reason": "No confidence score has been assigned."
+    },
+    {
+      "category": "process",
+      "sandbox": {
+        "event_id": "AR-PROC-4648",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "action": "process_observed",
+        "target": "C:\\Windows\\System32\\OpenWith.exe",
+        "source_file": "anyrun_windows10/reports/c368a0e9-abe7-4a45-a043-a0220e713075.report.html",
+        "source_locator": "Process information row 8"
+      },
+      "status": "Not evaluated",
+      "reason": "No matching rule has been implemented for this category.",
+      "endpoint_evidence": [],
+      "endpoint_candidates": [],
+      "confidence_score": null,
+      "confidence_reason": "No confidence score has been assigned."
+    },
+    {
+      "category": "process",
+      "sandbox": {
+        "event_id": "AR-PROC-4860",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "action": "process_observed",
+        "target": "C:\\Windows\\System32\\conhost.exe",
+        "source_file": "anyrun_windows10/reports/c368a0e9-abe7-4a45-a043-a0220e713075.report.html",
+        "source_locator": "Process information row 10"
+      },
+      "status": "Not evaluated",
+      "reason": "No matching rule has been implemented for this category.",
+      "endpoint_evidence": [],
+      "endpoint_candidates": [],
+      "confidence_score": null,
+      "confidence_reason": "No confidence score has been assigned."
+    },
+    {
+      "category": "process",
+      "sandbox": {
+        "event_id": "AR-PROC-4896",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "action": "process_observed",
+        "target": "C:\\Windows\\System32\\conhost.exe",
+        "source_file": "anyrun_windows10/reports/c368a0e9-abe7-4a45-a043-a0220e713075.report.html",
+        "source_locator": "Process information row 12"
+      },
+      "status": "Not evaluated",
+      "reason": "No matching rule has been implemented for this category.",
+      "endpoint_evidence": [],
+      "endpoint_candidates": [],
+      "confidence_score": null,
+      "confidence_reason": "No confidence score has been assigned."
+    },
+    {
+      "category": "process",
+      "sandbox": {
+        "event_id": "AR-PROC-5944",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "action": "process_observed",
+        "target": "C:\\Windows\\System32\\calc.exe",
+        "source_file": "anyrun_windows10/reports/c368a0e9-abe7-4a45-a043-a0220e713075.report.html",
+        "source_locator": "Process information row 14"
+      },
+      "status": "Not evaluated",
+      "reason": "No matching rule has been implemented for this category.",
+      "endpoint_evidence": [],
+      "endpoint_candidates": [],
+      "confidence_score": null,
+      "confidence_reason": "No confidence score has been assigned."
+    },
+    {
+      "category": "process",
+      "sandbox": {
+        "event_id": "AR-PROC-6308",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "action": "process_observed",
+        "target": "C:\\Windows\\System32\\MoUsoCoreWorker.exe",
+        "source_file": "anyrun_windows10/reports/c368a0e9-abe7-4a45-a043-a0220e713075.report.html",
+        "source_locator": "Process information row 16"
+      },
+      "status": "Not evaluated",
+      "reason": "No matching rule has been implemented for this category.",
+      "endpoint_evidence": [],
+      "endpoint_candidates": [],
+      "confidence_score": null,
+      "confidence_reason": "No confidence score has been assigned."
+    },
+    {
+      "category": "process",
+      "sandbox": {
+        "event_id": "AR-PROC-6612",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "action": "process_observed",
+        "target": "C:\\Windows\\System32\\WaaSMedicAgent.exe",
+        "source_file": "anyrun_windows10/reports/c368a0e9-abe7-4a45-a043-a0220e713075.report.html",
+        "source_locator": "Process information row 18"
+      },
+      "status": "Not evaluated",
+      "reason": "No matching rule has been implemented for this category.",
+      "endpoint_evidence": [],
+      "endpoint_candidates": [],
+      "confidence_score": null,
+      "confidence_reason": "No confidence score has been assigned."
+    },
+    {
+      "category": "behavioral_indicator",
+      "sandbox": {
+        "event_id": "AR-BEH-001",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "action": "indicator_reported",
+        "target": "Create files in a temporary directory",
+        "source_file": "anyrun_windows10/reports/c368a0e9-abe7-4a45-a043-a0220e713075.report.html",
+        "source_locator": "Behavior activities: Create files in a temporary directory"
+      },
+      "status": "Not evaluated",
+      "reason": "No matching rule has been implemented for this category.",
+      "endpoint_evidence": [],
+      "endpoint_candidates": [],
+      "confidence_score": null,
+      "confidence_reason": "No confidence score has been assigned."
+    },
+    {
+      "category": "behavioral_indicator",
+      "sandbox": {
+        "event_id": "AR-BEH-002",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "action": "indicator_reported",
+        "target": "Manual execution by a user",
+        "source_file": "anyrun_windows10/reports/c368a0e9-abe7-4a45-a043-a0220e713075.report.html",
+        "source_locator": "Behavior activities: Manual execution by a user"
+      },
+      "status": "Not evaluated",
+      "reason": "No matching rule has been implemented for this category.",
+      "endpoint_evidence": [],
+      "endpoint_candidates": [],
+      "confidence_score": null,
+      "confidence_reason": "No confidence score has been assigned."
+    },
+    {
+      "category": "behavioral_indicator",
+      "sandbox": {
+        "event_id": "AR-BEH-003",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "action": "indicator_reported",
+        "target": "Checks supported languages",
+        "source_file": "anyrun_windows10/reports/c368a0e9-abe7-4a45-a043-a0220e713075.report.html",
+        "source_locator": "Behavior activities: Checks supported languages"
+      },
+      "status": "Not evaluated",
+      "reason": "No matching rule has been implemented for this category.",
+      "endpoint_evidence": [],
+      "endpoint_candidates": [],
+      "confidence_score": null,
+      "confidence_reason": "No confidence score has been assigned."
+    },
+    {
+      "category": "behavioral_indicator",
+      "sandbox": {
+        "event_id": "AR-BEH-004",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "action": "indicator_reported",
+        "target": "Reads security settings of Internet Explorer",
+        "source_file": "anyrun_windows10/reports/c368a0e9-abe7-4a45-a043-a0220e713075.report.html",
+        "source_locator": "Behavior activities: Reads security settings of Internet Explorer"
+      },
+      "status": "Not evaluated",
+      "reason": "No matching rule has been implemented for this category.",
+      "endpoint_evidence": [],
+      "endpoint_candidates": [],
+      "confidence_score": null,
+      "confidence_reason": "No confidence score has been assigned."
+    },
+    {
+      "category": "behavioral_indicator",
+      "sandbox": {
+        "event_id": "AR-BEH-005",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "action": "indicator_reported",
+        "target": "Reads security settings of Internet Explorer",
+        "source_file": "anyrun_windows10/reports/c368a0e9-abe7-4a45-a043-a0220e713075.report.html",
+        "source_locator": "Behavior activities: Reads security settings of Internet Explorer"
+      },
+      "status": "Not evaluated",
+      "reason": "No matching rule has been implemented for this category.",
+      "endpoint_evidence": [],
+      "endpoint_candidates": [],
+      "confidence_score": null,
+      "confidence_reason": "No confidence score has been assigned."
+    },
+    {
+      "category": "behavioral_indicator",
+      "sandbox": {
+        "event_id": "AR-BEH-006",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "action": "indicator_reported",
+        "target": "Reads the time zone",
+        "source_file": "anyrun_windows10/reports/c368a0e9-abe7-4a45-a043-a0220e713075.report.html",
+        "source_locator": "Behavior activities: Reads the time zone"
+      },
+      "status": "Not evaluated",
+      "reason": "No matching rule has been implemented for this category.",
+      "endpoint_evidence": [],
+      "endpoint_candidates": [],
+      "confidence_score": null,
+      "confidence_reason": "No confidence score has been assigned."
+    },
+    {
+      "sandbox": {
+        "event_id": "AR-DROP-001",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "action": "dropped_file_observed",
+        "target": "C:\\Users\\admin\\AppData\\Local\\Temp\\experiments\\FG_Run_1796352141914096500_2932\\Experiment_Profile.json",
+        "source_file": "anyrun_windows10/reports/c368a0e9-abe7-4a45-a043-a0220e713075.report.html",
+        "source_locator": "Dropped files row 2"
+      },
+      "experiment_relative_path": "experiment_profile.json",
+      "status": "Partially verified",
+      "reason": "A file was recovered at the same experiment-relative path in the endpoint run. The evidence supports file presence.",
+      "endpoint_evidence": [
+        {
+          "event_id": "EP_CUSTOM_0002",
+          "analysis_id": "CUSTOM_ENDPOINT_001",
+          "action": "experiment_profile_recovered",
+          "target": "raw/filesystem/experiments/FG_Run_1796841894113513700_5940/Experiment_Profile.json",
+          "source_file": "raw/filesystem/experiments/FG_Run_1796841894113513700_5940/Experiment_Profile.json",
+          "source_locator": "file"
+        }
+      ],
+      "category": "filesystem",
+      "confidence_score": 50,
+      "confidence_reason": "A file recovered in a separate endpoint run matched the experiment-relative path, supporting artifact presence."
+    },
+    {
+      "sandbox": {
+        "event_id": "AR-DROP-002",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "action": "dropped_file_observed",
+        "target": "C:\\Users\\admin\\AppData\\Local\\Temp\\experiments\\FG_Run_1796352141914096500_2932\\FG_ArtifactVault\\BlueTrace_Replica.txt",
+        "source_file": "anyrun_windows10/reports/c368a0e9-abe7-4a45-a043-a0220e713075.report.html",
+        "source_locator": "Dropped files row 4"
+      },
+      "experiment_relative_path": "fg_artifactvault/bluetrace_replica.txt",
+      "status": "Unverified",
+      "reason": "No recovered endpoint file matched the experiment-relative path.",
+      "endpoint_evidence": [],
+      "category": "filesystem",
+      "confidence_score": 0,
+      "confidence_reason": "No recovered endpoint file matched the experiment-relative path."
+    },
+    {
+      "sandbox": {
+        "event_id": "AR-DROP-003",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "action": "dropped_file_observed",
+        "target": "C:\\Users\\admin\\AppData\\Local\\Temp\\experiments\\FG_Run_1796352141914096500_2932\\FG_ArtifactVault\\Advanced_Evidence\\Project_Nebula_Report.txt",
+        "source_file": "anyrun_windows10/reports/c368a0e9-abe7-4a45-a043-a0220e713075.report.html",
+        "source_locator": "Dropped files row 6"
+      },
+      "experiment_relative_path": "fg_artifactvault/advanced_evidence/project_nebula_report.txt",
+      "status": "Unverified",
+      "reason": "No recovered endpoint file matched the experiment-relative path.",
+      "endpoint_evidence": [],
+      "category": "filesystem",
+      "confidence_score": 0,
+      "confidence_reason": "No recovered endpoint file matched the experiment-relative path."
+    },
+    {
+      "sandbox": {
+        "event_id": "AR-DROP-004",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "action": "dropped_file_observed",
+        "target": "C:\\Users\\admin\\AppData\\Local\\Temp\\experiments\\FG_Run_1796352141914096500_2932\\FG_ArtifactVault\\Advanced_Evidence\\Integrity_Before.txt",
+        "source_file": "anyrun_windows10/reports/c368a0e9-abe7-4a45-a043-a0220e713075.report.html",
+        "source_locator": "Dropped files row 8"
+      },
+      "experiment_relative_path": "fg_artifactvault/advanced_evidence/integrity_before.txt",
+      "status": "Partially verified",
+      "reason": "A file was recovered at the same experiment-relative path in the endpoint run. The evidence supports file presence.",
+      "endpoint_evidence": [
+        {
+          "event_id": "EP_CUSTOM_0007",
+          "analysis_id": "CUSTOM_ENDPOINT_001",
+          "action": "integrity_artifact_recovered",
+          "target": "raw/filesystem/experiments/FG_Run_1796841894113513700_5940/FG_ArtifactVault/Advanced_Evidence/Integrity_Before.txt",
+          "source_file": "raw/filesystem/experiments/FG_Run_1796841894113513700_5940/FG_ArtifactVault/Advanced_Evidence/Integrity_Before.txt",
+          "source_locator": "file"
+        }
+      ],
+      "category": "filesystem",
+      "confidence_score": 50,
+      "confidence_reason": "A file recovered in a separate endpoint run matched the experiment-relative path, supporting artifact presence."
+    },
+    {
+      "sandbox": {
+        "event_id": "AR-DROP-005",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "action": "dropped_file_observed",
+        "target": "C:\\Users\\admin\\AppData\\Local\\Temp\\experiments\\FG_Run_1796352141914096500_2932\\FG_ArtifactVault\\FG_TemporaryTrace.txt",
+        "source_file": "anyrun_windows10/reports/c368a0e9-abe7-4a45-a043-a0220e713075.report.html",
+        "source_locator": "Dropped files row 10"
+      },
+      "experiment_relative_path": "fg_artifactvault/fg_temporarytrace.txt",
+      "status": "Unverified",
+      "reason": "No recovered endpoint file matched the experiment-relative path.",
+      "endpoint_evidence": [],
+      "category": "filesystem",
+      "confidence_score": 0,
+      "confidence_reason": "No recovered endpoint file matched the experiment-relative path."
+    },
+    {
+      "sandbox": {
+        "event_id": "AR-DROP-006",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "action": "dropped_file_observed",
+        "target": "C:\\Users\\admin\\AppData\\Local\\Temp\\experiments\\FG_Run_1796352141914096500_2932\\FG_ArtifactVault\\Advanced_Evidence\\Integrity_Manifest.txt",
+        "source_file": "anyrun_windows10/reports/c368a0e9-abe7-4a45-a043-a0220e713075.report.html",
+        "source_locator": "Dropped files row 12"
+      },
+      "experiment_relative_path": "fg_artifactvault/advanced_evidence/integrity_manifest.txt",
+      "status": "Unverified",
+      "reason": "No recovered endpoint file matched the experiment-relative path.",
+      "endpoint_evidence": [],
+      "category": "filesystem",
+      "confidence_score": 0,
+      "confidence_reason": "No recovered endpoint file matched the experiment-relative path."
+    },
+    {
+      "sandbox": {
+        "event_id": "AR-DROP-007",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "action": "dropped_file_observed",
+        "target": "C:\\Users\\admin\\AppData\\Local\\Temp\\experiments\\FG_Run_1796352141914096500_2932\\FG_ArtifactVault\\Advanced_Evidence\\AI_Generated_Analysis.txt",
+        "source_file": "anyrun_windows10/reports/c368a0e9-abe7-4a45-a043-a0220e713075.report.html",
+        "source_locator": "Dropped files row 14"
+      },
+      "experiment_relative_path": "fg_artifactvault/advanced_evidence/ai_generated_analysis.txt",
+      "status": "Partially verified",
+      "reason": "A file was recovered at the same experiment-relative path in the endpoint run. The evidence supports file presence.",
+      "endpoint_evidence": [
+        {
+          "event_id": "EP_CUSTOM_0005",
+          "analysis_id": "CUSTOM_ENDPOINT_001",
+          "action": "mock_ai_artifact_recovered",
+          "target": "raw/filesystem/experiments/FG_Run_1796841894113513700_5940/FG_ArtifactVault/Advanced_Evidence/AI_Generated_Analysis.txt",
+          "source_file": "raw/filesystem/experiments/FG_Run_1796841894113513700_5940/FG_ArtifactVault/Advanced_Evidence/AI_Generated_Analysis.txt",
+          "source_locator": "file"
+        }
+      ],
+      "category": "filesystem",
+      "confidence_score": 50,
+      "confidence_reason": "A file recovered in a separate endpoint run matched the experiment-relative path, supporting artifact presence."
+    },
+    {
+      "sandbox": {
+        "event_id": "AR-DROP-008",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "action": "dropped_file_observed",
+        "target": "C:\\Users\\admin\\AppData\\Local\\Temp\\experiments\\FG_Run_1796352141914096500_2932\\FG_ArtifactVault\\Advanced_Evidence\\AI_Prompt_Trace.json",
+        "source_file": "anyrun_windows10/reports/c368a0e9-abe7-4a45-a043-a0220e713075.report.html",
+        "source_locator": "Dropped files row 16"
+      },
+      "experiment_relative_path": "fg_artifactvault/advanced_evidence/ai_prompt_trace.json",
+      "status": "Partially verified",
+      "reason": "A file was recovered at the same experiment-relative path in the endpoint run. The evidence supports file presence.",
+      "endpoint_evidence": [
+        {
+          "event_id": "EP_CUSTOM_0001",
+          "analysis_id": "CUSTOM_ENDPOINT_001",
+          "action": "mock_ai_artifact_recovered",
+          "target": "raw/filesystem/experiments/FG_Run_1796841894113513700_5940/FG_ArtifactVault/Advanced_Evidence/AI_Prompt_Trace.json",
+          "source_file": "raw/filesystem/experiments/FG_Run_1796841894113513700_5940/FG_ArtifactVault/Advanced_Evidence/AI_Prompt_Trace.json",
+          "source_locator": "file"
+        }
+      ],
+      "category": "filesystem",
+      "confidence_score": 50,
+      "confidence_reason": "A file recovered in a separate endpoint run matched the experiment-relative path, supporting artifact presence."
+    },
+    {
+      "sandbox": {
+        "event_id": "AR-DROP-009",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "action": "dropped_file_observed",
+        "target": "C:\\Users\\admin\\AppData\\Local\\Temp\\experiments\\FG_Run_1796352141914096500_2932\\Experiment_Summary.json",
+        "source_file": "anyrun_windows10/reports/c368a0e9-abe7-4a45-a043-a0220e713075.report.html",
+        "source_locator": "Dropped files row 18"
+      },
+      "experiment_relative_path": "experiment_summary.json",
+      "status": "Partially verified",
+      "reason": "A file was recovered at the same experiment-relative path in the endpoint run. The evidence supports file presence.",
+      "endpoint_evidence": [
+        {
+          "event_id": "EP_CUSTOM_0003",
+          "analysis_id": "CUSTOM_ENDPOINT_001",
+          "action": "experiment_summary_recovered",
+          "target": "raw/filesystem/experiments/FG_Run_1796841894113513700_5940/Experiment_Summary.json",
+          "source_file": "raw/filesystem/experiments/FG_Run_1796841894113513700_5940/Experiment_Summary.json",
+          "source_locator": "file"
+        }
+      ],
+      "category": "filesystem",
+      "confidence_score": 50,
+      "confidence_reason": "A file recovered in a separate endpoint run matched the experiment-relative path, supporting artifact presence."
+    },
+    {
+      "sandbox": {
+        "event_id": "AR-DROP-010",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "action": "dropped_file_observed",
+        "target": "C:\\ProgramData\\USOPrivate\\UpdateStore\\store.db-journal",
+        "source_file": "anyrun_windows10/reports/c368a0e9-abe7-4a45-a043-a0220e713075.report.html",
+        "source_locator": "Dropped files row 20"
+      },
+      "experiment_relative_path": null,
+      "status": "Unverified",
+      "reason": "The sandbox target has no recognizable experiment-relative path.",
+      "endpoint_evidence": [],
+      "category": "filesystem",
+      "confidence_score": 0,
+      "confidence_reason": "The sandbox target has no recognizable experiment-relative path."
+    },
+    {
+      "category": "process",
+      "sandbox": {
+        "event_id": "TR-W10-001",
+        "analysis_id": "TRIAGE_WIN10_001",
+        "action": "process_observed",
+        "target": "C:\\Users\\Admin\\AppData\\Local\\Temp\\ForensicGap_Test.exe",
+        "source_file": "triage_windows10/reports/d7b75e23eae7a78c0141ad179b79ff2eca28b0ca750f1abf5cb1ed06314d7f8a _ Triage\u2122.pdf",
+        "source_locator": "Part 4.4 Processes, line 1"
+      },
+      "status": "Not evaluated",
+      "reason": "No matching rule has been implemented for this category.",
+      "endpoint_evidence": [],
+      "endpoint_candidates": [],
+      "confidence_score": null,
+      "confidence_reason": "No confidence score has been assigned."
+    },
+    {
+      "category": "process",
+      "sandbox": {
+        "event_id": "TR-W10-002",
+        "analysis_id": "TRIAGE_WIN10_001",
+        "action": "process_observed",
+        "target": "C:\\Windows\\system32\\calc.exe",
+        "source_file": "triage_windows10/reports/d7b75e23eae7a78c0141ad179b79ff2eca28b0ca750f1abf5cb1ed06314d7f8a _ Triage\u2122.pdf",
+        "source_locator": "Part 4.4 Processes, line 3"
+      },
+      "status": "Not evaluated",
+      "reason": "No matching rule has been implemented for this category.",
+      "endpoint_evidence": [],
+      "endpoint_candidates": [],
+      "confidence_score": null,
+      "confidence_reason": "No confidence score has been assigned."
+    },
+    {
+      "category": "process",
+      "sandbox": {
+        "event_id": "TR-W10-003",
+        "analysis_id": "TRIAGE_WIN10_001",
+        "action": "process_observed",
+        "target": "C:\\Windows\\system32\\OpenWith.exe",
+        "source_file": "triage_windows10/reports/d7b75e23eae7a78c0141ad179b79ff2eca28b0ca750f1abf5cb1ed06314d7f8a _ Triage\u2122.pdf",
+        "source_locator": "Part 4.4 Processes, line 5"
+      },
+      "status": "Not evaluated",
+      "reason": "No matching rule has been implemented for this category.",
+      "endpoint_evidence": [],
+      "endpoint_candidates": [],
+      "confidence_score": null,
+      "confidence_reason": "No confidence score has been assigned."
+    },
+    {
+      "category": "behavioral_indicator",
+      "sandbox": {
+        "event_id": "TR-W10-004",
+        "analysis_id": "TRIAGE_WIN10_001",
+        "action": "indicator_reported",
+        "target": "Modifies registry class",
+        "source_file": "triage_windows10/reports/d7b75e23eae7a78c0141ad179b79ff2eca28b0ca750f1abf5cb1ed06314d7f8a _ Triage\u2122.pdf",
+        "source_locator": "Part 4.3 Signatures"
+      },
+      "status": "Not evaluated",
+      "reason": "No matching rule has been implemented for this category.",
+      "endpoint_evidence": [],
+      "endpoint_candidates": [],
+      "confidence_score": null,
+      "confidence_reason": "No confidence score has been assigned."
+    },
+    {
+      "category": "behavioral_indicator",
+      "sandbox": {
+        "event_id": "TR-W10-005",
+        "analysis_id": "TRIAGE_WIN10_001",
+        "action": "indicator_reported",
+        "target": "Suspicious use of SetWindowsHookEx",
+        "source_file": "triage_windows10/reports/d7b75e23eae7a78c0141ad179b79ff2eca28b0ca750f1abf5cb1ed06314d7f8a _ Triage\u2122.pdf",
+        "source_locator": "Part 4.3 Signatures"
+      },
+      "status": "Not evaluated",
+      "reason": "No matching rule has been implemented for this category.",
+      "endpoint_evidence": [],
+      "endpoint_candidates": [],
+      "confidence_score": null,
+      "confidence_reason": "No confidence score has been assigned."
+    },
+    {
+      "category": "behavioral_indicator",
+      "sandbox": {
+        "event_id": "TR-W10-006",
+        "analysis_id": "TRIAGE_WIN10_001",
+        "action": "indicator_reported",
+        "target": "Suspicious use of WriteProcessMemory",
+        "source_file": "triage_windows10/reports/d7b75e23eae7a78c0141ad179b79ff2eca28b0ca750f1abf5cb1ed06314d7f8a _ Triage\u2122.pdf",
+        "source_locator": "Part 4.3 Signatures"
+      },
+      "status": "Not evaluated",
+      "reason": "No matching rule has been implemented for this category.",
+      "endpoint_evidence": [],
+      "endpoint_candidates": [],
+      "confidence_score": null,
+      "confidence_reason": "No confidence score has been assigned."
+    },
+    {
+      "category": "network",
+      "sandbox": {
+        "event_id": "TR-W10-007",
+        "analysis_id": "TRIAGE_WIN10_001",
+        "action": "network_destination_observed",
+        "target": "c.pki.goog",
+        "source_file": "triage_windows10/reports/d7b75e23eae7a78c0141ad179b79ff2eca28b0ca750f1abf5cb1ed06314d7f8a _ Triage\u2122.pdf",
+        "source_locator": "Part 4.5 Network"
+      },
+      "status": "Not evaluated",
+      "reason": "No matching rule has been implemented for this category.",
+      "endpoint_evidence": [],
+      "endpoint_candidates": [],
+      "confidence_score": null,
+      "confidence_reason": "No confidence score has been assigned."
+    },
+    {
+      "category": "network",
+      "sandbox": {
+        "event_id": "TR-W10-008",
+        "analysis_id": "TRIAGE_WIN10_001",
+        "action": "network_destination_observed",
+        "target": "c.pki.goog",
+        "source_file": "triage_windows10/reports/d7b75e23eae7a78c0141ad179b79ff2eca28b0ca750f1abf5cb1ed06314d7f8a _ Triage\u2122.pdf",
+        "source_locator": "Part 4.5 Network"
+      },
+      "status": "Not evaluated",
+      "reason": "No matching rule has been implemented for this category.",
+      "endpoint_evidence": [],
+      "endpoint_candidates": [],
+      "confidence_score": null,
+      "confidence_reason": "No confidence score has been assigned."
+    },
+    {
+      "sandbox": {
+        "event_id": "TR-W10-009",
+        "analysis_id": "TRIAGE_WIN10_001",
+        "action": "dropped_file_observed",
+        "target": "C:\\Users\\Admin\\AppData\\Local\\Temp\\experiments\\FG_Run_1796318735582540200_4224\\FG_ArtifactVault\\FG_TemporaryTrace.txt",
+        "source_file": "triage_windows10/reports/d7b75e23eae7a78c0141ad179b79ff2eca28b0ca750f1abf5cb1ed06314d7f8a _ Triage\u2122.pdf",
+        "source_locator": "Part 4.6 Files, record 1"
+      },
+      "experiment_relative_path": "fg_artifactvault/fg_temporarytrace.txt",
+      "status": "Unverified",
+      "reason": "No recovered endpoint file matched the experiment-relative path.",
+      "endpoint_evidence": [],
+      "category": "filesystem",
+      "confidence_score": 0,
+      "confidence_reason": "No recovered endpoint file matched the experiment-relative path."
+    },
+    {
+      "sandbox": {
+        "event_id": "TR-W10-010",
+        "analysis_id": "TRIAGE_WIN10_001",
+        "action": "dropped_file_observed",
+        "target": "C:\\Users\\Admin\\AppData\\Local\\Temp\\experiments\\FG_Run_1796318735582540200_4224\\FG_ArtifactVault\\Operation_BlueTrace.txt",
+        "source_file": "triage_windows10/reports/d7b75e23eae7a78c0141ad179b79ff2eca28b0ca750f1abf5cb1ed06314d7f8a _ Triage\u2122.pdf",
+        "source_locator": "Part 4.6 Files, record 2"
+      },
+      "experiment_relative_path": "fg_artifactvault/operation_bluetrace.txt",
+      "status": "Unverified",
+      "reason": "No recovered endpoint file matched the experiment-relative path.",
+      "endpoint_evidence": [],
+      "category": "filesystem",
+      "confidence_score": 0,
+      "confidence_reason": "No recovered endpoint file matched the experiment-relative path."
+    },
+    {
+      "sandbox": {
+        "event_id": "TR-W10-011",
+        "analysis_id": "TRIAGE_WIN10_001",
+        "action": "dropped_file_observed",
+        "target": "C:\\Users\\Admin\\AppData\\Local\\Temp\\experiments\\FG_Run_1796318735582540200_4224\\FG_ArtifactVault\\Advanced_Evidence\\Projec",
+        "source_file": "triage_windows10/reports/d7b75e23eae7a78c0141ad179b79ff2eca28b0ca750f1abf5cb1ed06314d7f8a _ Triage\u2122.pdf",
+        "source_locator": "Part 4.6 Files, record 3"
+      },
+      "experiment_relative_path": "fg_artifactvault/advanced_evidence/projec",
+      "status": "Unverified",
+      "reason": "No recovered endpoint file matched the experiment-relative path.",
+      "endpoint_evidence": [],
+      "category": "filesystem",
+      "confidence_score": 0,
+      "confidence_reason": "No recovered endpoint file matched the experiment-relative path."
+    },
+    {
+      "sandbox": {
+        "event_id": "TR-W10-012",
+        "analysis_id": "TRIAGE_WIN10_001",
+        "action": "dropped_file_observed",
+        "target": "C:\\Users\\Admin\\AppData\\Local\\Temp\\experiments\\FG_Run_1796318735582540200_4224\\FG_ArtifactVault\\Advanced_Evidence\\Nebul",
+        "source_file": "triage_windows10/reports/d7b75e23eae7a78c0141ad179b79ff2eca28b0ca750f1abf5cb1ed06314d7f8a _ Triage\u2122.pdf",
+        "source_locator": "Part 4.6 Files, record 4"
+      },
+      "experiment_relative_path": "fg_artifactvault/advanced_evidence/nebul",
+      "status": "Unverified",
+      "reason": "No recovered endpoint file matched the experiment-relative path.",
+      "endpoint_evidence": [],
+      "category": "filesystem",
+      "confidence_score": 0,
+      "confidence_reason": "No recovered endpoint file matched the experiment-relative path."
+    },
+    {
+      "sandbox": {
+        "event_id": "TR-W10-013",
+        "analysis_id": "TRIAGE_WIN10_001",
+        "action": "dropped_file_observed",
+        "target": "C:\\Users\\Admin\\AppData\\Local\\Temp\\experiments\\FG_Run_1796318735582540200_4224\\FG_ArtifactVault\\Advanced_Evidence\\Integr",
+        "source_file": "triage_windows10/reports/d7b75e23eae7a78c0141ad179b79ff2eca28b0ca750f1abf5cb1ed06314d7f8a _ Triage\u2122.pdf",
+        "source_locator": "Part 4.6 Files, record 5"
+      },
+      "experiment_relative_path": "fg_artifactvault/advanced_evidence/integr",
+      "status": "Unverified",
+      "reason": "No recovered endpoint file matched the experiment-relative path.",
+      "endpoint_evidence": [],
+      "category": "filesystem",
+      "confidence_score": 0,
+      "confidence_reason": "No recovered endpoint file matched the experiment-relative path."
+    },
+    {
+      "sandbox": {
+        "event_id": "TR-W10-014",
+        "analysis_id": "TRIAGE_WIN10_001",
+        "action": "dropped_file_observed",
+        "target": "C:\\Users\\Admin\\AppData\\Local\\Temp\\experiments\\FG_Run_1796318735582540200_4224\\FG_ArtifactVault\\Advanced_Evidence\\Integr",
+        "source_file": "triage_windows10/reports/d7b75e23eae7a78c0141ad179b79ff2eca28b0ca750f1abf5cb1ed06314d7f8a _ Triage\u2122.pdf",
+        "source_locator": "Part 4.6 Files, record 6"
+      },
+      "experiment_relative_path": "fg_artifactvault/advanced_evidence/integr",
+      "status": "Unverified",
+      "reason": "No recovered endpoint file matched the experiment-relative path.",
+      "endpoint_evidence": [],
+      "category": "filesystem",
+      "confidence_score": 0,
+      "confidence_reason": "No recovered endpoint file matched the experiment-relative path."
+    },
+    {
+      "category": "process",
+      "sandbox": {
+        "event_id": "TR-W10-015",
+        "analysis_id": "TRIAGE_WIN10_001",
+        "action": "existing_process_observed",
+        "target": "C:\\Windows\\system32\\DllHost.exe",
+        "source_file": "triage_windows10/logs/Triage_Windows10_Process_Events.txt",
+        "source_locator": "Activity log record 1"
+      },
+      "status": "Not evaluated",
+      "reason": "No matching rule has been implemented for this category.",
+      "endpoint_evidence": [],
+      "endpoint_candidates": [],
+      "confidence_score": null,
+      "confidence_reason": "No confidence score has been assigned."
+    },
+    {
+      "category": "process",
+      "sandbox": {
+        "event_id": "TR-W10-016",
+        "analysis_id": "TRIAGE_WIN10_001",
+        "action": "existing_process_observed",
+        "target": "C:\\Windows\\system32\\DllHost.exe",
+        "source_file": "triage_windows10/logs/Triage_Windows10_Process_Events.txt",
+        "source_locator": "Activity log record 2"
+      },
+      "status": "Not evaluated",
+      "reason": "No matching rule has been implemented for this category.",
+      "endpoint_evidence": [],
+      "endpoint_candidates": [],
+      "confidence_score": null,
+      "confidence_reason": "No confidence score has been assigned."
+    },
+    {
+      "category": "process",
+      "sandbox": {
+        "event_id": "TR-W10-017",
+        "analysis_id": "TRIAGE_WIN10_001",
+        "action": "existing_process_observed",
+        "target": "C:\\Windows\\System32\\WUDFHost.exe",
+        "source_file": "triage_windows10/logs/Triage_Windows10_Process_Events.txt",
+        "source_locator": "Activity log record 3"
+      },
+      "status": "Not evaluated",
+      "reason": "No matching rule has been implemented for this category.",
+      "endpoint_evidence": [],
+      "endpoint_candidates": [],
+      "confidence_score": null,
+      "confidence_reason": "No confidence score has been assigned."
+    },
+    {
+      "category": "registry",
+      "sandbox": {
+        "event_id": "TR-W10-018",
+        "analysis_id": "TRIAGE_WIN10_001",
+        "action": "read_reported",
+        "target": "HKLM\\Software\\Clients\\Word Processing\\Microsoft Word\\Capabilities\\UrlAssociations",
+        "source_file": "triage_windows10/logs/Triage_Windows10_Process_Events.txt",
+        "source_locator": "Activity log record 4"
+      },
+      "status": "Unverified",
+      "reason": "The exact-value rule requires separate key and value fields.",
+      "endpoint_evidence": [],
+      "endpoint_candidates": [],
+      "confidence_score": 0,
+      "confidence_reason": "The exact-value rule requires separate key and value fields."
+    },
+    {
+      "category": "registry",
+      "sandbox": {
+        "event_id": "TR-W10-019",
+        "analysis_id": "TRIAGE_WIN10_001",
+        "action": "read_reported",
+        "target": "HKLM\\SOFTWARE\\Clients\\Word Processing\\Microsoft Word\\Capabilities\\URLAssociations\\ms-calculator",
+        "source_file": "triage_windows10/logs/Triage_Windows10_Process_Events.txt",
+        "source_locator": "Activity log record 5"
+      },
+      "status": "Unverified",
+      "reason": "The exact-value rule requires separate key and value fields.",
+      "endpoint_evidence": [],
+      "endpoint_candidates": [],
+      "confidence_score": 0,
+      "confidence_reason": "The exact-value rule requires separate key and value fields."
+    },
+    {
+      "category": "registry",
+      "sandbox": {
+        "event_id": "TR-W10-020",
+        "analysis_id": "TRIAGE_WIN10_001",
+        "action": "read_reported",
+        "target": "HKCU\\SOFTWARE\\Microsoft\\Internet Explorer\\Security\\RunBinaryControlHostProcessInSeparateAppContainer",
+        "source_file": "triage_windows10/logs/Triage_Windows10_Process_Events.txt",
+        "source_locator": "Activity log record 6"
+      },
+      "status": "Unverified",
+      "reason": "The exact-value rule requires separate key and value fields.",
+      "endpoint_evidence": [],
+      "endpoint_candidates": [],
+      "confidence_score": 0,
+      "confidence_reason": "The exact-value rule requires separate key and value fields."
+    },
+    {
+      "category": "registry",
+      "sandbox": {
+        "event_id": "TR-W10-021",
+        "analysis_id": "TRIAGE_WIN10_001",
+        "action": "read_reported",
+        "target": "HKLM\\SOFTWARE\\Microsoft\\Internet Explorer\\Security\\RunBinaryControlHostProcessInSeparateAppContainer",
+        "source_file": "triage_windows10/logs/Triage_Windows10_Process_Events.txt",
+        "source_locator": "Activity log record 7"
+      },
+      "status": "Unverified",
+      "reason": "The exact-value rule requires separate key and value fields.",
+      "endpoint_evidence": [],
+      "endpoint_candidates": [],
+      "confidence_score": 0,
+      "confidence_reason": "The exact-value rule requires separate key and value fields."
+    },
+    {
+      "category": "registry",
+      "sandbox": {
+        "event_id": "TR-W10-022",
+        "analysis_id": "TRIAGE_WIN10_001",
+        "action": "read_reported",
+        "target": "HKLM\\SOFTWARE\\Classes\\AppID\\{FBF23B40-E3F0-101B-8488-00AA003E56F8}\\ProcessMitigationPolicy",
+        "source_file": "triage_windows10/logs/Triage_Windows10_Process_Events.txt",
+        "source_locator": "Activity log record 8"
+      },
+      "status": "Unverified",
+      "reason": "The exact-value rule requires separate key and value fields.",
+      "endpoint_evidence": [],
+      "endpoint_candidates": [],
+      "confidence_score": 0,
+      "confidence_reason": "The exact-value rule requires separate key and value fields."
+    },
+    {
+      "category": "registry",
+      "sandbox": {
+        "event_id": "TR-W10-023",
+        "analysis_id": "TRIAGE_WIN10_001",
+        "action": "read_reported",
+        "target": "HKCU\\SOFTWARE\\Microsoft\\Internet Explorer\\Security\\RunBinaryControlHostProcessInSeparateAppContainer",
+        "source_file": "triage_windows10/logs/Triage_Windows10_Process_Events.txt",
+        "source_locator": "Activity log record 9"
+      },
+      "status": "Unverified",
+      "reason": "The exact-value rule requires separate key and value fields.",
+      "endpoint_evidence": [],
+      "endpoint_candidates": [],
+      "confidence_score": 0,
+      "confidence_reason": "The exact-value rule requires separate key and value fields."
+    },
+    {
+      "category": "registry",
+      "sandbox": {
+        "event_id": "TR-W10-024",
+        "analysis_id": "TRIAGE_WIN10_001",
+        "action": "read_reported",
+        "target": "HKLM\\SOFTWARE\\Microsoft\\Internet Explorer\\Security\\RunBinaryControlHostProcessInSeparateAppContainer",
+        "source_file": "triage_windows10/logs/Triage_Windows10_Process_Events.txt",
+        "source_locator": "Activity log record 10"
+      },
+      "status": "Unverified",
+      "reason": "The exact-value rule requires separate key and value fields.",
+      "endpoint_evidence": [],
+      "endpoint_candidates": [],
+      "confidence_score": 0,
+      "confidence_reason": "The exact-value rule requires separate key and value fields."
+    },
+    {
+      "category": "registry",
+      "sandbox": {
+        "event_id": "TR-W10-025",
+        "analysis_id": "TRIAGE_WIN10_001",
+        "action": "read_reported",
+        "target": "HKLM\\SOFTWARE\\Classes\\CLSID\\{66742402-F9B9-11D1-A202-0000F81FEDEE}\\DisableProcessIsolation",
+        "source_file": "triage_windows10/logs/Triage_Windows10_Process_Events.txt",
+        "source_locator": "Activity log record 11"
+      },
+      "status": "Unverified",
+      "reason": "The exact-value rule requires separate key and value fields.",
+      "endpoint_evidence": [],
+      "endpoint_candidates": [],
+      "confidence_score": 0,
+      "confidence_reason": "The exact-value rule requires separate key and value fields."
+    },
+    {
+      "category": "registry",
+      "sandbox": {
+        "event_id": "TR-W10-026",
+        "analysis_id": "TRIAGE_WIN10_001",
+        "action": "read_reported",
+        "target": "HKLM\\Software\\Clients\\Word Processing\\Microsoft Word\\Capabilities\\UrlAssociations",
+        "source_file": "triage_windows10/logs/Triage_Windows10_Process_Events.txt",
+        "source_locator": "Activity log record 12"
+      },
+      "status": "Unverified",
+      "reason": "The exact-value rule requires separate key and value fields.",
+      "endpoint_evidence": [],
+      "endpoint_candidates": [],
+      "confidence_score": 0,
+      "confidence_reason": "The exact-value rule requires separate key and value fields."
+    },
+    {
+      "category": "registry",
+      "sandbox": {
+        "event_id": "TR-W10-027",
+        "analysis_id": "TRIAGE_WIN10_001",
+        "action": "read_reported",
+        "target": "HKLM\\SOFTWARE\\Clients\\Word Processing\\Microsoft Word\\Capabilities\\URLAssociations\\ms-calculator",
+        "source_file": "triage_windows10/logs/Triage_Windows10_Process_Events.txt",
+        "source_locator": "Activity log record 13"
+      },
+      "status": "Unverified",
+      "reason": "The exact-value rule requires separate key and value fields.",
+      "endpoint_evidence": [],
+      "endpoint_candidates": [],
+      "confidence_score": 0,
+      "confidence_reason": "The exact-value rule requires separate key and value fields."
+    },
+    {
+      "category": "registry",
+      "sandbox": {
+        "event_id": "TR-W10-028",
+        "analysis_id": "TRIAGE_WIN10_001",
+        "action": "read_reported",
+        "target": "HKLM\\Software\\Clients\\Word Processing\\Microsoft Word\\Capabilities\\UrlAssociations",
+        "source_file": "triage_windows10/logs/Triage_Windows10_Process_Events.txt",
+        "source_locator": "Activity log record 14"
+      },
+      "status": "Unverified",
+      "reason": "The exact-value rule requires separate key and value fields.",
+      "endpoint_evidence": [],
+      "endpoint_candidates": [],
+      "confidence_score": 0,
+      "confidence_reason": "The exact-value rule requires separate key and value fields."
+    },
+    {
+      "category": "registry",
+      "sandbox": {
+        "event_id": "TR-W10-029",
+        "analysis_id": "TRIAGE_WIN10_001",
+        "action": "read_reported",
+        "target": "HKLM\\SOFTWARE\\Clients\\Word Processing\\Microsoft Word\\Capabilities\\URLAssociations\\ms-calculator",
+        "source_file": "triage_windows10/logs/Triage_Windows10_Process_Events.txt",
+        "source_locator": "Activity log record 15"
+      },
+      "status": "Unverified",
+      "reason": "The exact-value rule requires separate key and value fields.",
+      "endpoint_evidence": [],
+      "endpoint_candidates": [],
+      "confidence_score": 0,
+      "confidence_reason": "The exact-value rule requires separate key and value fields."
+    },
+    {
+      "category": "registry",
+      "sandbox": {
+        "event_id": "TR-W10-030",
+        "analysis_id": "TRIAGE_WIN10_001",
+        "action": "read_reported",
+        "target": "HKLM\\Software\\Clients\\Word Processing\\Microsoft Word\\Capabilities\\UrlAssociations",
+        "source_file": "triage_windows10/logs/Triage_Windows10_Process_Events.txt",
+        "source_locator": "Activity log record 16"
+      },
+      "status": "Unverified",
+      "reason": "The exact-value rule requires separate key and value fields.",
+      "endpoint_evidence": [],
+      "endpoint_candidates": [],
+      "confidence_score": 0,
+      "confidence_reason": "The exact-value rule requires separate key and value fields."
+    },
+    {
+      "category": "registry",
+      "sandbox": {
+        "event_id": "TR-W10-031",
+        "analysis_id": "TRIAGE_WIN10_001",
+        "action": "read_reported",
+        "target": "HKLM\\SOFTWARE\\Clients\\Word Processing\\Microsoft Word\\Capabilities\\URLAssociations\\ms-windows-store",
+        "source_file": "triage_windows10/logs/Triage_Windows10_Process_Events.txt",
+        "source_locator": "Activity log record 17"
+      },
+      "status": "Unverified",
+      "reason": "The exact-value rule requires separate key and value fields.",
+      "endpoint_evidence": [],
+      "endpoint_candidates": [],
+      "confidence_score": 0,
+      "confidence_reason": "The exact-value rule requires separate key and value fields."
+    },
+    {
+      "category": "registry",
+      "sandbox": {
+        "event_id": "TR-W10-032",
+        "analysis_id": "TRIAGE_WIN10_001",
+        "action": "read_reported",
+        "target": "HKLM\\SYSTEM\\ControlSet001\\Control\\Session Manager\\SafeProcessSearchMode",
+        "source_file": "triage_windows10/logs/Triage_Windows10_Process_Events.txt",
+        "source_locator": "Activity log record 18"
+      },
+      "status": "Unverified",
+      "reason": "The exact-value rule requires separate key and value fields.",
+      "endpoint_evidence": [],
+      "endpoint_candidates": [],
+      "confidence_score": 0,
+      "confidence_reason": "The exact-value rule requires separate key and value fields."
+    },
+    {
+      "category": "network",
+      "sandbox": {
+        "event_id": "TR-W10-033",
+        "analysis_id": "TRIAGE_WIN10_001",
+        "action": "http_request_reported",
+        "target": "https://settings-win.data.microsoft.com/settings/v3.0/WSD/WaaSAssessment?os=Windows&osVer=10.0.19041.1.amd64fre.vb_release.191206-&ring=Retail&sku=48&deviceClass=Windows.Desktop&locale=en-US&deviceId=844AFEC2-EB07-4197-B2DF-F1EDB78DCED5&FlightRing=Retail&TelemetryLevel=1&HidOverGattReg=C%3A%5CWindows%5CSystem32%5CDriverStore%5CFileRepository%5Chidbthle.inf_amd64_bfb3ee8e5a97c3be%5CMicrosoft.Bluetooth.Profiles.HidOverGatt.dll&AppVer=10.0&ProcessorIdentifier=AMD64%20Family%206%20Model%2013%20Stepping%202&OEMModel=Dady%20super%20powerful%20PC&ProcessorManufacturer=AuthenticAMD&InstallDate=1789139123&OEMModelBaseBoard=&BranchReadinessLevel=CB&IsCloudDomainJoined=0&DL_OSVersion=10.0.19041.1288&IsDeviceRetailDemo=0&FlightingBranchName=&OSUILocale=en-US&DeviceFamily=Windows.Desktop&WuClientVer=10.0.19041.1288&IsFlightingEnabled=0&OSSkuId=48&ProcessorClockSpeed=4192&TotalPhysicalRAM=4096&SecureBootCapable=0&App=WaaSAssessment&ProcessorCores=2&CurrentBranch=vb_release&IsVirtualDevice=0&InstallLanguage=en-US&HidparseDriversVer=10.0.19041.868&ServicingBranch=CB&OEMName_Uncleaned=DADY&TPMVersion=0&PrimaryDiskTotalCapacity=262144&InstallationType=Client&AttrDataVer=426&ProcessorModel=Intel%20Core%20Processor%20%28Broadwell%29&VBSState=0&IsEdgeWithChromiumInstalled=1&OSVersion=10.0.19041.1288&IsMDMEnrolled=0&ActivationChannel=Volume%3AGVLK&HonorWUfBDeferrals=0&ProductType=WinNT&FirmwareVersion=rel-1.16.3-0-ga6ed6b70-prebuilt.dady.org&OSArchitecture=AMD64&DefaultUserRegion=244&UpdateManagementGroup=2",
+        "source_file": "triage_windows10/logs/Triage_Windows10_Process_Events.txt",
+        "source_locator": "Activity log record 19"
+      },
+      "status": "Not evaluated",
+      "reason": "No matching rule has been implemented for this category.",
+      "endpoint_evidence": [],
+      "endpoint_candidates": [],
+      "confidence_score": null,
+      "confidence_reason": "No confidence score has been assigned."
+    },
+    {
+      "category": "network",
+      "sandbox": {
+        "event_id": "TR-W10-034",
+        "analysis_id": "TRIAGE_WIN10_001",
+        "action": "http_request_reported",
+        "target": "https://settings-win.data.microsoft.com/settings/v3.0/wsd/muse?ProcessorClockSpeed=4192&FlightIds=&BranchReadinessLevel=CB&OEMManufacturerName=DADY&IsCloudDomainJoined=0&ProcessorIdentifier=AMD64%20Family%206%20Model%2013%20Stepping%202&sku=48&ActivationChannel=Volume%3AGVLK&AttrDataVer=426&IsMDMEnrolled=0&ProcessorCores=2&ProcessorModel=Intel%20Core%20Processor%20%28Broadwell%29&TotalPhysicalRAM=4096&PrimaryDiskType=4294967295&FlightingBranchName=&ChassisTypeId=1&OEMModelNumber=Dady%20super%20powerful%20PC&SystemVolumeTotalCapacity=220882&sampleId=77009095&deviceClass=Windows.Desktop&App=muse&DisableDualScan=0&AppVer=10.0&locale=en-US&IsAlwaysOnAlwaysConnectedCapable=0&ms=0&DeviceForm=0&DefaultUserRegion=244&osVer=10.0.19041.1288.amd64fre.vb_release.191206-1406&os=windows&deviceId=s%3A844AFEC2-EB07-4197-B2DF-F1EDB78DCED5&ring=Retail",
+        "source_file": "triage_windows10/logs/Triage_Windows10_Process_Events.txt",
+        "source_locator": "Activity log record 20"
+      },
+      "status": "Not evaluated",
+      "reason": "No matching rule has been implemented for this category.",
+      "endpoint_evidence": [],
+      "endpoint_candidates": [],
+      "confidence_score": null,
+      "confidence_reason": "No confidence score has been assigned."
+    },
+    {
+      "category": "network",
+      "sandbox": {
+        "event_id": "TR-W10-035",
+        "analysis_id": "TRIAGE_WIN10_001",
+        "action": "http_request_reported",
+        "target": "https://settings-win.data.microsoft.com/settings/v3.0/FlightSettings/FSService?ProcessorClockSpeed=4192&IsRetailOS=1&sku=48&OEMManufacturerName=DADY&FlightingPolicyValue=3&EnablePreviewBuilds=4294967295&OSVersionFull=10.0.19041.1288.amd64fre.vb_release.191206-1406&ManagePreviewBuilds=3&BranchReadinessLevelSource=0&AttrDataVer=426&ProcessorCores=2&BranchReadinessLevelRaw=16&TotalPhysicalRAM=4096&TPMVersion=0&OEMModelNumber=Dady%20super%20powerful%20PC&SystemVolumeTotalCapacity=220882&DeviceId=s%3A844AFEC2-EB07-4197-B2DF-F1EDB78DCED5&App=FSS&IsVirtualDevice=0&AppVer=10.0&DeviceInfoGatherSuccessful=1&IsFlightingEnabled=0&ActiveHoursStart=8&SecureBootCapable=0&ActiveHoursEnd=17&DeviceFamily=Windows.Desktop",
+        "source_file": "triage_windows10/logs/Triage_Windows10_Process_Events.txt",
+        "source_locator": "Activity log record 21"
+      },
+      "status": "Not evaluated",
+      "reason": "No matching rule has been implemented for this category.",
+      "endpoint_evidence": [],
+      "endpoint_candidates": [],
+      "confidence_score": null,
+      "confidence_reason": "No confidence score has been assigned."
+    },
+    {
+      "category": "memory",
+      "sandbox": {
+        "event_id": "TR-MEM-001",
+        "analysis_id": "TRIAGE_WIN10_001",
+        "action": "memory_marker_examination",
+        "target": "4224-44-0x00007FF6B5440000-0x00007FF6B55B4000-memory.dmp",
+        "source_file": "triage_windows10/memory/4224-44-0x00007FF6B5440000-0x00007FF6B55B4000-memory.dmp",
+        "source_locator": "Byte search within captured memory region"
+      },
+      "status": "Not evaluated",
+      "reason": "No matching rule has been implemented for this category.",
+      "endpoint_evidence": [],
+      "endpoint_candidates": [],
+      "confidence_score": null,
+      "confidence_reason": "No confidence score has been assigned."
+    },
+    {
+      "category": "memory",
+      "sandbox": {
+        "event_id": "TR-MEM-002",
+        "analysis_id": "TRIAGE_WIN10_001",
+        "action": "memory_marker_examination",
+        "target": "4224-63-0x00007FF6B5440000-0x00007FF6B55B4000-memory.dmp",
+        "source_file": "triage_windows10/memory/4224-63-0x00007FF6B5440000-0x00007FF6B55B4000-memory.dmp",
+        "source_locator": "Byte search within captured memory region"
+      },
+      "status": "Not evaluated",
+      "reason": "No matching rule has been implemented for this category.",
+      "endpoint_evidence": [],
+      "endpoint_candidates": [],
+      "confidence_score": null,
+      "confidence_reason": "No confidence score has been assigned."
+    }
+  ]
+}

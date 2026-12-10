@@ -1,0 +1,2040 @@
+{
+  "case_id": "FG_SYSINTERNALS_001",
+  "sample_identity_status": "unverified_reference_hash",
+  "counts": {
+    "Unverified": 20,
+    "Not evaluated": 93
+  },
+  "endpoint_candidate_record_count": 8,
+  "distinct_candidate_artifact_count": 4,
+  "candidate_artifact_groups": [
+    {
+      "artifact_type": "Compatibility Assistant",
+      "export_records": [
+        {
+          "event_id": "EP_SYSINTERNALS_5937",
+          "analysis_id": "SYS_ENDPOINT_001",
+          "action": "registry_value_observed",
+          "target": "ROOT\\Software\\Microsoft\\Windows NT\\CurrentVersion\\AppCompatFlags\\Compatibility Assistant\\Store\\C:\\Users\\Public\\Downloads\\SysInternals.exe",
+          "source_file": "exports/registry/20261208202546_RECmd_Batch_AllRegExecutablesFoundOrRun_Output.csv",
+          "source_locator": "row 147",
+          "artifact_type": "Compatibility Assistant",
+          "execution_time_reported": null,
+          "registry_key_last_write_utc": "2022-11-15T21:19:38.156454Z",
+          "amcache_sha1": null
+        },
+        {
+          "event_id": "EP_SYSINTERNALS_5940",
+          "analysis_id": "SYS_ENDPOINT_001",
+          "action": "registry_value_observed",
+          "target": "ROOT\\Software\\Microsoft\\Windows NT\\CurrentVersion\\AppCompatFlags\\Compatibility Assistant\\Store\\C:\\Users\\Public\\Downloads\\SysInternals.exe",
+          "source_file": "exports/registry/20261208203412_RECmd_Batch_AllRegExecutablesFoundOrRun_Output.csv",
+          "source_locator": "row 147",
+          "artifact_type": "Compatibility Assistant",
+          "execution_time_reported": null,
+          "registry_key_last_write_utc": "2022-11-15T21:19:38.156454Z",
+          "amcache_sha1": null
+        }
+      ]
+    },
+    {
+      "artifact_type": "UserAssist",
+      "export_records": [
+        {
+          "event_id": "EP_SYSINTERNALS_6000",
+          "analysis_id": "SYS_ENDPOINT_001",
+          "action": "registry_value_observed",
+          "target": "ROOT\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\UserAssist\\{CEBFF5CD-ACE2-4F4F-9178-9926F41749EA}\\Count\\P:\\Hfref\\Choyvp\\Qbjaybnqf\\FlfVagreanyf.rkr",
+          "source_file": "exports/registry/20261208202546_RECmd_Batch_AllRegExecutablesFoundOrRun_Output.csv",
+          "source_locator": "row 137",
+          "artifact_type": "UserAssist",
+          "execution_time_reported": "Last executed: 2022-11-15 21:19:00.2610000",
+          "registry_key_last_write_utc": "2022-11-15T21:21:07.045300Z",
+          "amcache_sha1": null
+        },
+        {
+          "event_id": "EP_SYSINTERNALS_6025",
+          "analysis_id": "SYS_ENDPOINT_001",
+          "action": "registry_value_observed",
+          "target": "ROOT\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\UserAssist\\{CEBFF5CD-ACE2-4F4F-9178-9926F41749EA}\\Count\\P:\\Hfref\\Choyvp\\Qbjaybnqf\\FlfVagreanyf.rkr",
+          "source_file": "exports/registry/20261208203412_RECmd_Batch_AllRegExecutablesFoundOrRun_Output.csv",
+          "source_locator": "row 137",
+          "artifact_type": "UserAssist",
+          "execution_time_reported": "Last executed: 2022-11-15 21:19:00.2610000",
+          "registry_key_last_write_utc": "2022-11-15T21:21:07.045300Z",
+          "amcache_sha1": null
+        }
+      ]
+    },
+    {
+      "artifact_type": "BAM",
+      "export_records": [
+        {
+          "event_id": "EP_SYSINTERNALS_6043",
+          "analysis_id": "SYS_ENDPOINT_001",
+          "action": "registry_value_observed",
+          "target": "ROOT\\ControlSet001\\Services\\bam\\State\\UserSettings\\S-1-5-21-321011808-3761883066-353627080-1000\\\\Device\\HarddiskVolume1\\Users\\Public\\Downloads\\SysInternals.exe",
+          "source_file": "exports/registry/20261208202546_RECmd_Batch_AllRegExecutablesFoundOrRun_Output.csv",
+          "source_locator": "row 183",
+          "artifact_type": "BAM",
+          "execution_time_reported": "Execution time: 2022-11-15 21:19:36.3425442",
+          "registry_key_last_write_utc": "2022-11-15T21:21:09.647026Z",
+          "amcache_sha1": null
+        },
+        {
+          "event_id": "EP_SYSINTERNALS_6059",
+          "analysis_id": "SYS_ENDPOINT_001",
+          "action": "registry_value_observed",
+          "target": "ROOT\\ControlSet001\\Services\\bam\\State\\UserSettings\\S-1-5-21-321011808-3761883066-353627080-1000\\\\Device\\HarddiskVolume1\\Users\\Public\\Downloads\\SysInternals.exe",
+          "source_file": "exports/registry/20261208203412_RECmd_Batch_AllRegExecutablesFoundOrRun_Output.csv",
+          "source_locator": "row 183",
+          "artifact_type": "BAM",
+          "execution_time_reported": "Execution time: 2022-11-15 21:19:36.3425442",
+          "registry_key_last_write_utc": "2022-11-15T21:21:09.647026Z",
+          "amcache_sha1": null
+        }
+      ]
+    },
+    {
+      "artifact_type": "Amcache",
+      "export_records": [
+        {
+          "event_id": "EP_SYSINTERNALS_6098",
+          "analysis_id": "SYS_ENDPOINT_001",
+          "action": "usn_change_observed",
+          "target": "c:\\users\\public\\downloads\\sysinternals.exe",
+          "source_file": "exports/amcache/20261208202543_Amcache_UnassociatedFileEntries.csv",
+          "source_locator": "row 28",
+          "artifact_type": "Amcache",
+          "execution_time_reported": null,
+          "registry_key_last_write_utc": null,
+          "amcache_sha1": "fa1002b02fc5551e075ec44bb4ff9cc13d563dcf"
+        },
+        {
+          "event_id": "EP_SYSINTERNALS_6133",
+          "analysis_id": "SYS_ENDPOINT_001",
+          "action": "usn_change_observed",
+          "target": "c:\\users\\public\\downloads\\sysinternals.exe",
+          "source_file": "exports/amcache/20261208203317_Amcache_UnassociatedFileEntries.csv",
+          "source_locator": "row 28",
+          "artifact_type": "Amcache",
+          "execution_time_reported": null,
+          "registry_key_last_write_utc": null,
+          "amcache_sha1": "fa1002b02fc5551e075ec44bb4ff9cc13d563dcf"
+        }
+      ]
+    }
+  ],
+  "network_coverage": {
+    "endpoint_network_labeled_rows": 12,
+    "endpoint_rows_with_destination_or_query": 0,
+    "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query."
+  },
+  "results": [
+    {
+      "category": "filesystem",
+      "sandbox": {
+        "event_id": "SYS_FS_001",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "modified_file_observed",
+        "target": "C:\\Users\\admin\\AppData\\LocalLow\\Microsoft\\CryptnetUrlCache\\Content\\26C212D9399727259664BDFCA073966E_0C4CF5196B6676C60436CD17DE56BD63",
+        "source_file": "anyrun/logs/ANYRUN_Modified_Files.txt",
+        "source_locator": "Modified files record 1"
+      },
+      "status": "Unverified",
+      "reason": "No exact path candidate was found in the endpoint filesystem export.",
+      "confidence_score": 0,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "filesystem",
+      "sandbox": {
+        "event_id": "SYS_FS_002",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "modified_file_observed",
+        "target": "C:\\Users\\admin\\AppData\\LocalLow\\Microsoft\\CryptnetUrlCache\\MetaData\\26C212D9399727259664BDFCA073966E_0C4CF5196B6676C60436CD17DE56BD63",
+        "source_file": "anyrun/logs/ANYRUN_Modified_Files.txt",
+        "source_locator": "Modified files record 2"
+      },
+      "status": "Unverified",
+      "reason": "No exact path candidate was found in the endpoint filesystem export.",
+      "confidence_score": 0,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "filesystem",
+      "sandbox": {
+        "event_id": "SYS_FS_003",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "modified_file_observed",
+        "target": "C:\\Users\\admin\\AppData\\LocalLow\\Microsoft\\CryptnetUrlCache\\Content\\87D78C45136644DE48CA5BE9C7B7FB9E_BB00108E24CF7C583AE5C1D9CA671CA3",
+        "source_file": "anyrun/logs/ANYRUN_Modified_Files.txt",
+        "source_locator": "Modified files record 3"
+      },
+      "status": "Unverified",
+      "reason": "No exact path candidate was found in the endpoint filesystem export.",
+      "confidence_score": 0,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "filesystem",
+      "sandbox": {
+        "event_id": "SYS_FS_004",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "modified_file_observed",
+        "target": "C:\\Users\\admin\\AppData\\LocalLow\\Microsoft\\CryptnetUrlCache\\MetaData\\87D78C45136644DE48CA5BE9C7B7FB9E_BB00108E24CF7C583AE5C1D9CA671CA3",
+        "source_file": "anyrun/logs/ANYRUN_Modified_Files.txt",
+        "source_locator": "Modified files record 4"
+      },
+      "status": "Unverified",
+      "reason": "No exact path candidate was found in the endpoint filesystem export.",
+      "confidence_score": 0,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "filesystem",
+      "sandbox": {
+        "event_id": "SYS_FS_005",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "modified_file_observed",
+        "target": "C:\\Users\\admin\\AppData\\LocalLow\\Microsoft\\CryptnetUrlCache\\Content\\7423F88C7F265F0DEFC08EA88C3BDE45_AA1E8580D4EBC816148CE81268683776",
+        "source_file": "anyrun/logs/ANYRUN_Modified_Files.txt",
+        "source_locator": "Modified files record 5"
+      },
+      "status": "Unverified",
+      "reason": "No exact path candidate was found in the endpoint filesystem export.",
+      "confidence_score": 0,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "filesystem",
+      "sandbox": {
+        "event_id": "SYS_FS_006",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "modified_file_observed",
+        "target": "C:\\Users\\admin\\AppData\\LocalLow\\Microsoft\\CryptnetUrlCache\\MetaData\\7423F88C7F265F0DEFC08EA88C3BDE45_AA1E8580D4EBC816148CE81268683776",
+        "source_file": "anyrun/logs/ANYRUN_Modified_Files.txt",
+        "source_locator": "Modified files record 6"
+      },
+      "status": "Unverified",
+      "reason": "No exact path candidate was found in the endpoint filesystem export.",
+      "confidence_score": 0,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "filesystem",
+      "sandbox": {
+        "event_id": "SYS_FS_007",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "modified_file_observed",
+        "target": "C:\\Users\\admin\\AppData\\Local\\Microsoft\\Windows\\INetCache\\IE\\RR3E01RZ\\Hex2Dec[1].zip",
+        "source_file": "anyrun/logs/ANYRUN_Modified_Files.txt",
+        "source_locator": "Modified files record 7"
+      },
+      "status": "Unverified",
+      "reason": "No exact path candidate was found in the endpoint filesystem export. The ZIP filename search also returned no candidates.",
+      "confidence_score": 0,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "filesystem",
+      "sandbox": {
+        "event_id": "SYS_FS_008",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "modified_file_observed",
+        "target": "C:\\Windows\\Temp\\Hex2Dec.zip",
+        "source_file": "anyrun/logs/ANYRUN_Modified_Files.txt",
+        "source_locator": "Modified files record 8"
+      },
+      "status": "Unverified",
+      "reason": "No exact path candidate was found in the endpoint filesystem export. The ZIP filename search also returned no candidates.",
+      "confidence_score": 0,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "registry",
+      "sandbox": {
+        "event_id": "SYS_REG_001",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "write",
+        "target": "HKEY_CURRENT_USER\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Internet Settings\\5.0\\Cache\\Content",
+        "source_file": "anyrun/logs/ANYRUN_Registry_Events.txt",
+        "source_locator": "lines 5-9"
+      },
+      "status": "Unverified",
+      "reason": "No exact key and value name candidate was found among endpoint registry records with an explicit comparable key and value name.",
+      "confidence_score": 0,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "registry",
+      "sandbox": {
+        "event_id": "SYS_REG_002",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "write",
+        "target": "HKEY_CURRENT_USER\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Internet Settings\\5.0\\Cache\\Cookies",
+        "source_file": "anyrun/logs/ANYRUN_Registry_Events.txt",
+        "source_locator": "lines 10-14"
+      },
+      "status": "Unverified",
+      "reason": "No exact key and value name candidate was found among endpoint registry records with an explicit comparable key and value name.",
+      "confidence_score": 0,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "registry",
+      "sandbox": {
+        "event_id": "SYS_REG_003",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "write",
+        "target": "HKEY_CURRENT_USER\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Internet Settings\\5.0\\Cache\\History",
+        "source_file": "anyrun/logs/ANYRUN_Registry_Events.txt",
+        "source_locator": "lines 15-19"
+      },
+      "status": "Unverified",
+      "reason": "No exact key and value name candidate was found among endpoint registry records with an explicit comparable key and value name.",
+      "confidence_score": 0,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "network",
+      "sandbox": {
+        "event_id": "SYS_HTTP_001",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "http_request",
+        "target": "http://www.google.com/",
+        "source_file": "anyrun/logs/ANYRUN_HTTP_Requests.txt",
+        "source_locator": "Lines 9-17"
+      },
+      "status": "Not evaluated",
+      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "confidence_score": null,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "network",
+      "sandbox": {
+        "event_id": "SYS_HTTP_002",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "http_request",
+        "target": "http://ocsp.digicert.com/MFEwTzBNMEswSTAJBgUrDgMCGgUABBTrjrydRyt%2BApF3GSPypfHBxR5XtQQUs9tIpPmhxdiuNkHMEWNpYim8S8YCEA7y5dg2gVICVeksYI%2B8L%2FQ%3D",
+        "source_file": "anyrun/logs/ANYRUN_HTTP_Requests.txt",
+        "source_locator": "Lines 18-26"
+      },
+      "status": "Not evaluated",
+      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "confidence_score": null,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "network",
+      "sandbox": {
+        "event_id": "SYS_HTTP_003",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "http_request",
+        "target": "http://oneocsp.microsoft.com/ocsp/MFQwUjBQME4wTDAJBgUrDgMCGgUABBSQXI0BX8IeiVGTBY3Wzmndxh3q4gQUrVQdA1Rxxi9e1lsYWM5uJMXWogoCEzMAAARgUJNB7iYCa%2BgAAAAABGA%3D",
+        "source_file": "anyrun/logs/ANYRUN_HTTP_Requests.txt",
+        "source_locator": "Lines 27-35"
+      },
+      "status": "Not evaluated",
+      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "confidence_score": null,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "network",
+      "sandbox": {
+        "event_id": "SYS_HTTP_004",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "http_request",
+        "target": "http://www.microsoft.com/pkiops/crl/MicSecSerCA2011_2011-10-18.crl",
+        "source_file": "anyrun/logs/ANYRUN_HTTP_Requests.txt",
+        "source_locator": "Lines 36-44"
+      },
+      "status": "Not evaluated",
+      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "confidence_score": null,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "network",
+      "sandbox": {
+        "event_id": "SYS_HTTP_005",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "http_request",
+        "target": "http://ocsp.digicert.com/MFEwTzBNMEswSTAJBgUrDgMCGgUABBSAUQYBMq2awn1Rh6Doh%2FsBYgFV7gQUA95QNVbRTLtm8KPiGxvDl7I90VUCEAJ0LqoXyo4hxxe7H%2Fz9DKA%3D",
+        "source_file": "anyrun/logs/ANYRUN_HTTP_Requests.txt",
+        "source_locator": "Lines 45-53"
+      },
+      "status": "Not evaluated",
+      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "confidence_score": null,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "network",
+      "sandbox": {
+        "event_id": "SYS_HTTP_006",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "http_request",
+        "target": "http://ocsp.digicert.com/MFEwTzBNMEswSTAJBgUrDgMCGgUABBSAUQYBMq2awn1Rh6Doh%2FsBYgFV7gQUA95QNVbRTLtm8KPiGxvDl7I90VUCEAJ0LqoXyo4hxxe7H%2Fz9DKA%3D",
+        "source_file": "anyrun/logs/ANYRUN_HTTP_Requests.txt",
+        "source_locator": "Lines 54-62"
+      },
+      "status": "Not evaluated",
+      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "confidence_score": null,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "network",
+      "sandbox": {
+        "event_id": "SYS_HTTP_007",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "http_request",
+        "target": "http://www.microsoft.com/pkiops/crl/Microsoft%20ECC%20Product%20Root%20Certificate%20Authority%202018.crl",
+        "source_file": "anyrun/logs/ANYRUN_HTTP_Requests.txt",
+        "source_locator": "Lines 63-71"
+      },
+      "status": "Not evaluated",
+      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "confidence_score": null,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "network",
+      "sandbox": {
+        "event_id": "SYS_HTTP_008",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "http_request",
+        "target": "http://www.microsoft.com/pkiops/crl/Microsoft%20ECC%20Update%20Secure%20Server%20CA%202.1.crl",
+        "source_file": "anyrun/logs/ANYRUN_HTTP_Requests.txt",
+        "source_locator": "Lines 72-80"
+      },
+      "status": "Not evaluated",
+      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "confidence_score": null,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "network",
+      "sandbox": {
+        "event_id": "SYS_CONN_001",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "network_connection",
+        "target": "51.104.136.2:443",
+        "source_file": "anyrun/logs/ANYRUN_Connections.txt",
+        "source_locator": "Lines 12-20"
+      },
+      "status": "Not evaluated",
+      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "confidence_score": null,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "network",
+      "sandbox": {
+        "event_id": "SYS_CONN_002",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "network_connection",
+        "target": "192.168.100.255:138",
+        "source_file": "anyrun/logs/ANYRUN_Connections.txt",
+        "source_locator": "Lines 21-27"
+      },
+      "status": "Not evaluated",
+      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "confidence_score": null,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "network",
+      "sandbox": {
+        "event_id": "SYS_CONN_003",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "network_connection",
+        "target": "51.104.136.2:443",
+        "source_file": "anyrun/logs/ANYRUN_Connections.txt",
+        "source_locator": "Lines 28-36"
+      },
+      "status": "Not evaluated",
+      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "confidence_score": null,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "network",
+      "sandbox": {
+        "event_id": "SYS_CONN_004",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "network_connection",
+        "target": "51.104.136.2:443",
+        "source_file": "anyrun/logs/ANYRUN_Connections.txt",
+        "source_locator": "Lines 37-45"
+      },
+      "status": "Not evaluated",
+      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "confidence_score": null,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "network",
+      "sandbox": {
+        "event_id": "SYS_CONN_005",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "network_connection",
+        "target": "142.250.185.132:80",
+        "source_file": "anyrun/logs/ANYRUN_Connections.txt",
+        "source_locator": "Lines 46-55"
+      },
+      "status": "Not evaluated",
+      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "confidence_score": null,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "network",
+      "sandbox": {
+        "event_id": "SYS_CONN_006",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "network_connection",
+        "target": "23.56.206.34:443",
+        "source_file": "anyrun/logs/ANYRUN_Connections.txt",
+        "source_locator": "Lines 56-65"
+      },
+      "status": "Not evaluated",
+      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "confidence_score": null,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "network",
+      "sandbox": {
+        "event_id": "SYS_CONN_007",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "network_connection",
+        "target": "192.229.221.95:80",
+        "source_file": "anyrun/logs/ANYRUN_Connections.txt",
+        "source_locator": "Lines 66-75"
+      },
+      "status": "Not evaluated",
+      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "confidence_score": null,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "network",
+      "sandbox": {
+        "event_id": "SYS_CONN_008",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "network_connection",
+        "target": "204.79.197.203:80",
+        "source_file": "anyrun/logs/ANYRUN_Connections.txt",
+        "source_locator": "Lines 76-85"
+      },
+      "status": "Not evaluated",
+      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "confidence_score": null,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "network",
+      "sandbox": {
+        "event_id": "SYS_CONN_009",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "network_connection",
+        "target": "23.35.230.168:443",
+        "source_file": "anyrun/logs/ANYRUN_Connections.txt",
+        "source_locator": "Lines 86-95"
+      },
+      "status": "Not evaluated",
+      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "confidence_score": null,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "network",
+      "sandbox": {
+        "event_id": "SYS_CONN_010",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "network_connection",
+        "target": "51.124.78.146:443",
+        "source_file": "anyrun/logs/ANYRUN_Connections.txt",
+        "source_locator": "Lines 96-105"
+      },
+      "status": "Not evaluated",
+      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "confidence_score": null,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "network",
+      "sandbox": {
+        "event_id": "SYS_CONN_011",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "network_connection",
+        "target": "23.35.229.160:80",
+        "source_file": "anyrun/logs/ANYRUN_Connections.txt",
+        "source_locator": "Lines 106-115"
+      },
+      "status": "Not evaluated",
+      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "confidence_score": null,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "network",
+      "sandbox": {
+        "event_id": "SYS_CONN_012",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "network_connection",
+        "target": "152.199.19.160:443",
+        "source_file": "anyrun/logs/ANYRUN_Connections.txt",
+        "source_locator": "Lines 116-125"
+      },
+      "status": "Not evaluated",
+      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "confidence_score": null,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "network",
+      "sandbox": {
+        "event_id": "SYS_CONN_013",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "network_connection",
+        "target": "40.113.103.199:443",
+        "source_file": "anyrun/logs/ANYRUN_Connections.txt",
+        "source_locator": "Lines 126-135"
+      },
+      "status": "Not evaluated",
+      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "confidence_score": null,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "network",
+      "sandbox": {
+        "event_id": "SYS_CONN_014",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "network_connection",
+        "target": "51.124.78.146:443",
+        "source_file": "anyrun/logs/ANYRUN_Connections.txt",
+        "source_locator": "Lines 136-145"
+      },
+      "status": "Not evaluated",
+      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "confidence_score": null,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "network",
+      "sandbox": {
+        "event_id": "SYS_CONN_015",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "network_connection",
+        "target": "152.199.19.160:443",
+        "source_file": "anyrun/logs/ANYRUN_Connections.txt",
+        "source_locator": "Lines 146-155"
+      },
+      "status": "Not evaluated",
+      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "confidence_score": null,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "network",
+      "sandbox": {
+        "event_id": "SYS_CONN_016",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "network_connection",
+        "target": "40.126.32.74:443",
+        "source_file": "anyrun/logs/ANYRUN_Connections.txt",
+        "source_locator": "Lines 156-165"
+      },
+      "status": "Not evaluated",
+      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "confidence_score": null,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "network",
+      "sandbox": {
+        "event_id": "SYS_CONN_017",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "network_connection",
+        "target": "192.229.221.95:80",
+        "source_file": "anyrun/logs/ANYRUN_Connections.txt",
+        "source_locator": "Lines 166-175"
+      },
+      "status": "Not evaluated",
+      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "confidence_score": null,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "network",
+      "sandbox": {
+        "event_id": "SYS_CONN_018",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "network_connection",
+        "target": "40.126.32.74:443",
+        "source_file": "anyrun/logs/ANYRUN_Connections.txt",
+        "source_locator": "Lines 176-185"
+      },
+      "status": "Not evaluated",
+      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "confidence_score": null,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "network",
+      "sandbox": {
+        "event_id": "SYS_CONN_019",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "network_connection",
+        "target": "40.126.32.74:443",
+        "source_file": "anyrun/logs/ANYRUN_Connections.txt",
+        "source_locator": "Lines 186-195"
+      },
+      "status": "Not evaluated",
+      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "confidence_score": null,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "network",
+      "sandbox": {
+        "event_id": "SYS_CONN_020",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "network_connection",
+        "target": "192.168.100.255:137",
+        "source_file": "anyrun/logs/ANYRUN_Connections.txt",
+        "source_locator": "Lines 196-202"
+      },
+      "status": "Not evaluated",
+      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "confidence_score": null,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "network",
+      "sandbox": {
+        "event_id": "SYS_CONN_021",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "network_connection",
+        "target": "40.126.32.74:443",
+        "source_file": "anyrun/logs/ANYRUN_Connections.txt",
+        "source_locator": "Lines 203-212"
+      },
+      "status": "Not evaluated",
+      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "confidence_score": null,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "network",
+      "sandbox": {
+        "event_id": "SYS_CONN_022",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "network_connection",
+        "target": "40.126.32.74:443",
+        "source_file": "anyrun/logs/ANYRUN_Connections.txt",
+        "source_locator": "Lines 213-222"
+      },
+      "status": "Not evaluated",
+      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "confidence_score": null,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "network",
+      "sandbox": {
+        "event_id": "SYS_CONN_023",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "network_connection",
+        "target": "51.104.136.2:443",
+        "source_file": "anyrun/logs/ANYRUN_Connections.txt",
+        "source_locator": "Lines 223-232"
+      },
+      "status": "Not evaluated",
+      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "confidence_score": null,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "network",
+      "sandbox": {
+        "event_id": "SYS_CONN_024",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "network_connection",
+        "target": "20.12.23.50:443",
+        "source_file": "anyrun/logs/ANYRUN_Connections.txt",
+        "source_locator": "Lines 233-242"
+      },
+      "status": "Not evaluated",
+      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "confidence_score": null,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "network",
+      "sandbox": {
+        "event_id": "SYS_CONN_025",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "network_connection",
+        "target": "23.35.229.160:80",
+        "source_file": "anyrun/logs/ANYRUN_Connections.txt",
+        "source_locator": "Lines 243-252"
+      },
+      "status": "Not evaluated",
+      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "confidence_score": null,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "network",
+      "sandbox": {
+        "event_id": "SYS_CONN_026",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "network_connection",
+        "target": "40.126.32.74:443",
+        "source_file": "anyrun/logs/ANYRUN_Connections.txt",
+        "source_locator": "Lines 253-262"
+      },
+      "status": "Not evaluated",
+      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "confidence_score": null,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "network",
+      "sandbox": {
+        "event_id": "SYS_CONN_027",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "network_connection",
+        "target": "13.85.23.206:443",
+        "source_file": "anyrun/logs/ANYRUN_Connections.txt",
+        "source_locator": "Lines 263-272"
+      },
+      "status": "Not evaluated",
+      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "confidence_score": null,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "network",
+      "sandbox": {
+        "event_id": "SYS_CONN_028",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "network_connection",
+        "target": "51.104.136.2:443",
+        "source_file": "anyrun/logs/ANYRUN_Connections.txt",
+        "source_locator": "Lines 273-282"
+      },
+      "status": "Not evaluated",
+      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "confidence_score": null,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "network",
+      "sandbox": {
+        "event_id": "SYS_CONN_029",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "network_connection",
+        "target": "20.12.23.50:443",
+        "source_file": "anyrun/logs/ANYRUN_Connections.txt",
+        "source_locator": "Lines 283-292"
+      },
+      "status": "Not evaluated",
+      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "confidence_score": null,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "network",
+      "sandbox": {
+        "event_id": "SYS_CONN_030",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "network_connection",
+        "target": "20.12.23.50:443",
+        "source_file": "anyrun/logs/ANYRUN_Connections.txt",
+        "source_locator": "Lines 293-302"
+      },
+      "status": "Not evaluated",
+      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "confidence_score": null,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "network",
+      "sandbox": {
+        "event_id": "SYS_CONN_031",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "network_connection",
+        "target": "40.126.32.74:443",
+        "source_file": "anyrun/logs/ANYRUN_Connections.txt",
+        "source_locator": "Lines 303-312"
+      },
+      "status": "Not evaluated",
+      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "confidence_score": null,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "network",
+      "sandbox": {
+        "event_id": "SYS_CONN_032",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "network_connection",
+        "target": "40.126.32.74:443",
+        "source_file": "anyrun/logs/ANYRUN_Connections.txt",
+        "source_locator": "Lines 313-322"
+      },
+      "status": "Not evaluated",
+      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "confidence_score": null,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "network",
+      "sandbox": {
+        "event_id": "SYS_CONN_033",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "network_connection",
+        "target": "40.127.240.158:443",
+        "source_file": "anyrun/logs/ANYRUN_Connections.txt",
+        "source_locator": "Lines 323-332"
+      },
+      "status": "Not evaluated",
+      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "confidence_score": null,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "network",
+      "sandbox": {
+        "event_id": "SYS_CONN_034",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "network_connection",
+        "target": "239.255.255.250:1900",
+        "source_file": "anyrun/logs/ANYRUN_Connections.txt",
+        "source_locator": "Lines 333-339"
+      },
+      "status": "Not evaluated",
+      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "confidence_score": null,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "network",
+      "sandbox": {
+        "event_id": "SYS_CONN_035",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "network_connection",
+        "target": "40.126.32.74:443",
+        "source_file": "anyrun/logs/ANYRUN_Connections.txt",
+        "source_locator": "Lines 340-349"
+      },
+      "status": "Not evaluated",
+      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "confidence_score": null,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "network",
+      "sandbox": {
+        "event_id": "SYS_CONN_036",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "network_connection",
+        "target": "40.127.240.158:443",
+        "source_file": "anyrun/logs/ANYRUN_Connections.txt",
+        "source_locator": "Lines 350-359"
+      },
+      "status": "Not evaluated",
+      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "confidence_score": null,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "network",
+      "sandbox": {
+        "event_id": "SYS_CONN_037",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "network_connection",
+        "target": "40.91.76.224:443",
+        "source_file": "anyrun/logs/ANYRUN_Connections.txt",
+        "source_locator": "Lines 360-369"
+      },
+      "status": "Not evaluated",
+      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "confidence_score": null,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "network",
+      "sandbox": {
+        "event_id": "SYS_CONN_038",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "network_connection",
+        "target": "40.126.32.74:443",
+        "source_file": "anyrun/logs/ANYRUN_Connections.txt",
+        "source_locator": "Lines 370-379"
+      },
+      "status": "Not evaluated",
+      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "confidence_score": null,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "network",
+      "sandbox": {
+        "event_id": "SYS_CONN_039",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "network_connection",
+        "target": "40.113.103.199:443",
+        "source_file": "anyrun/logs/ANYRUN_Connections.txt",
+        "source_locator": "Lines 380-389"
+      },
+      "status": "Not evaluated",
+      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "confidence_score": null,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "network",
+      "sandbox": {
+        "event_id": "SYS_CONN_040",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "network_connection",
+        "target": "40.91.76.224:443",
+        "source_file": "anyrun/logs/ANYRUN_Connections.txt",
+        "source_locator": "Lines 390-399"
+      },
+      "status": "Not evaluated",
+      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "confidence_score": null,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "network",
+      "sandbox": {
+        "event_id": "SYS_DNS_001",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "dns_request",
+        "target": "settings-win.data.microsoft.com",
+        "source_file": "anyrun/logs/ANYRUN_DNS_Requests.txt",
+        "source_locator": "Lines 1-4"
+      },
+      "status": "Not evaluated",
+      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "confidence_score": null,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "network",
+      "sandbox": {
+        "event_id": "SYS_DNS_002",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "dns_request",
+        "target": "google.com",
+        "source_file": "anyrun/logs/ANYRUN_DNS_Requests.txt",
+        "source_locator": "Lines 5-8"
+      },
+      "status": "Not evaluated",
+      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "confidence_score": null,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "network",
+      "sandbox": {
+        "event_id": "SYS_DNS_003",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "dns_request",
+        "target": "www.google.com",
+        "source_file": "anyrun/logs/ANYRUN_DNS_Requests.txt",
+        "source_locator": "Lines 9-12"
+      },
+      "status": "Not evaluated",
+      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "confidence_score": null,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "network",
+      "sandbox": {
+        "event_id": "SYS_DNS_004",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "dns_request",
+        "target": "docs.microsoft.com",
+        "source_file": "anyrun/logs/ANYRUN_DNS_Requests.txt",
+        "source_locator": "Lines 13-16"
+      },
+      "status": "Not evaluated",
+      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "confidence_score": null,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "network",
+      "sandbox": {
+        "event_id": "SYS_DNS_005",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "dns_request",
+        "target": "ocsp.digicert.com",
+        "source_file": "anyrun/logs/ANYRUN_DNS_Requests.txt",
+        "source_locator": "Lines 17-20"
+      },
+      "status": "Not evaluated",
+      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "confidence_score": null,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "network",
+      "sandbox": {
+        "event_id": "SYS_DNS_006",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "dns_request",
+        "target": "oneocsp.microsoft.com",
+        "source_file": "anyrun/logs/ANYRUN_DNS_Requests.txt",
+        "source_locator": "Lines 21-24"
+      },
+      "status": "Not evaluated",
+      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "confidence_score": null,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "network",
+      "sandbox": {
+        "event_id": "SYS_DNS_007",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "dns_request",
+        "target": "learn.microsoft.com",
+        "source_file": "anyrun/logs/ANYRUN_DNS_Requests.txt",
+        "source_locator": "Lines 25-28"
+      },
+      "status": "Not evaluated",
+      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "confidence_score": null,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "network",
+      "sandbox": {
+        "event_id": "SYS_DNS_008",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "dns_request",
+        "target": "www.malware430.com",
+        "source_file": "anyrun/logs/ANYRUN_DNS_Requests.txt",
+        "source_locator": "Lines 29-32"
+      },
+      "status": "Not evaluated",
+      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "confidence_score": null,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "network",
+      "sandbox": {
+        "event_id": "SYS_DNS_009",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "dns_request",
+        "target": "settings-win.data.microsoft.com",
+        "source_file": "anyrun/logs/ANYRUN_DNS_Requests.txt",
+        "source_locator": "Lines 33-36"
+      },
+      "status": "Not evaluated",
+      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "confidence_score": null,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "network",
+      "sandbox": {
+        "event_id": "SYS_DNS_010",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "dns_request",
+        "target": "www.microsoft.com",
+        "source_file": "anyrun/logs/ANYRUN_DNS_Requests.txt",
+        "source_locator": "Lines 37-40"
+      },
+      "status": "Not evaluated",
+      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "confidence_score": null,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "network",
+      "sandbox": {
+        "event_id": "SYS_DNS_011",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "dns_request",
+        "target": "download.sysinternals.com",
+        "source_file": "anyrun/logs/ANYRUN_DNS_Requests.txt",
+        "source_locator": "Lines 41-44"
+      },
+      "status": "Not evaluated",
+      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "confidence_score": null,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "network",
+      "sandbox": {
+        "event_id": "SYS_DNS_012",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "dns_request",
+        "target": "client.wns.windows.com",
+        "source_file": "anyrun/logs/ANYRUN_DNS_Requests.txt",
+        "source_locator": "Lines 45-48"
+      },
+      "status": "Not evaluated",
+      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "confidence_score": null,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "network",
+      "sandbox": {
+        "event_id": "SYS_DNS_013",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "dns_request",
+        "target": "settings-win.data.microsoft.com",
+        "source_file": "anyrun/logs/ANYRUN_DNS_Requests.txt",
+        "source_locator": "Lines 49-52"
+      },
+      "status": "Not evaluated",
+      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "confidence_score": null,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "network",
+      "sandbox": {
+        "event_id": "SYS_DNS_014",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "dns_request",
+        "target": "login.live.com",
+        "source_file": "anyrun/logs/ANYRUN_DNS_Requests.txt",
+        "source_locator": "Lines 53-63"
+      },
+      "status": "Not evaluated",
+      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "confidence_score": null,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "network",
+      "sandbox": {
+        "event_id": "SYS_DNS_015",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "dns_request",
+        "target": "settings-win.data.microsoft.com",
+        "source_file": "anyrun/logs/ANYRUN_DNS_Requests.txt",
+        "source_locator": "Lines 64-67"
+      },
+      "status": "Not evaluated",
+      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "confidence_score": null,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "network",
+      "sandbox": {
+        "event_id": "SYS_DNS_016",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "dns_request",
+        "target": "slscr.update.microsoft.com",
+        "source_file": "anyrun/logs/ANYRUN_DNS_Requests.txt",
+        "source_locator": "Lines 68-71"
+      },
+      "status": "Not evaluated",
+      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "confidence_score": null,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "network",
+      "sandbox": {
+        "event_id": "SYS_DNS_017",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "dns_request",
+        "target": "www.microsoft.com",
+        "source_file": "anyrun/logs/ANYRUN_DNS_Requests.txt",
+        "source_locator": "Lines 72-75"
+      },
+      "status": "Not evaluated",
+      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "confidence_score": null,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "network",
+      "sandbox": {
+        "event_id": "SYS_DNS_018",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "dns_request",
+        "target": "fe3cr.delivery.mp.microsoft.com",
+        "source_file": "anyrun/logs/ANYRUN_DNS_Requests.txt",
+        "source_locator": "Lines 76-79"
+      },
+      "status": "Not evaluated",
+      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "confidence_score": null,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "network",
+      "sandbox": {
+        "event_id": "SYS_DNS_019",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "dns_request",
+        "target": "fe3cr.delivery.mp.microsoft.com",
+        "source_file": "anyrun/logs/ANYRUN_DNS_Requests.txt",
+        "source_locator": "Lines 80-83"
+      },
+      "status": "Not evaluated",
+      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "confidence_score": null,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "network",
+      "sandbox": {
+        "event_id": "SYS_DNS_020",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "dns_request",
+        "target": "slscr.update.microsoft.com",
+        "source_file": "anyrun/logs/ANYRUN_DNS_Requests.txt",
+        "source_locator": "Lines 84-87"
+      },
+      "status": "Not evaluated",
+      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "confidence_score": null,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "network",
+      "sandbox": {
+        "event_id": "SYS_DNS_021",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "dns_request",
+        "target": "settings-win.data.microsoft.com",
+        "source_file": "anyrun/logs/ANYRUN_DNS_Requests.txt",
+        "source_locator": "Lines 88-91"
+      },
+      "status": "Not evaluated",
+      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "confidence_score": null,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "network",
+      "sandbox": {
+        "event_id": "SYS_DNS_022",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "dns_request",
+        "target": "settings-win.data.microsoft.com",
+        "source_file": "anyrun/logs/ANYRUN_DNS_Requests.txt",
+        "source_locator": "Lines 92-95"
+      },
+      "status": "Not evaluated",
+      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "confidence_score": null,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "network",
+      "sandbox": {
+        "event_id": "SYS_DNS_023",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "dns_request",
+        "target": "activation-v2.sls.microsoft.com",
+        "source_file": "anyrun/logs/ANYRUN_DNS_Requests.txt",
+        "source_locator": "Lines 96-99"
+      },
+      "status": "Not evaluated",
+      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "confidence_score": null,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "network",
+      "sandbox": {
+        "event_id": "SYS_NETTHREAT_001",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "network_threat_reported",
+        "target": "ET HUNTING Suspicious UA (^IE[ds])",
+        "source_file": "anyrun/logs/ANYRUN_Network_Threats.txt",
+        "source_locator": "Lines 6-11"
+      },
+      "status": "Not evaluated",
+      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "confidence_score": null,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "process",
+      "sandbox": {
+        "event_id": "SYS_HTML_PROC_001",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "process_observed",
+        "target": "C:\\Users\\admin\\AppData\\Local\\Temp\\SysInternals[1].exe",
+        "source_file": "anyrun/reports/8e1a02c1-e5e0-453d-9a1c-2d372662a1e3.report.html",
+        "source_locator": "Process information row 2"
+      },
+      "status": "Unverified",
+      "reason": "Endpoint artifacts were checked by name and source. The historical endpoint binary's identity remains unresolved.",
+      "confidence_score": 0,
+      "endpoint_evidence": [],
+      "endpoint_candidates": [
+        {
+          "event_id": "EP_SYSINTERNALS_5937",
+          "analysis_id": "SYS_ENDPOINT_001",
+          "action": "registry_value_observed",
+          "target": "ROOT\\Software\\Microsoft\\Windows NT\\CurrentVersion\\AppCompatFlags\\Compatibility Assistant\\Store\\C:\\Users\\Public\\Downloads\\SysInternals.exe",
+          "source_file": "exports/registry/20261208202546_RECmd_Batch_AllRegExecutablesFoundOrRun_Output.csv",
+          "source_locator": "row 147",
+          "artifact_type": "Compatibility Assistant",
+          "execution_time_reported": null,
+          "registry_key_last_write_utc": "2022-11-15T21:19:38.156454Z",
+          "amcache_sha1": null
+        },
+        {
+          "event_id": "EP_SYSINTERNALS_5940",
+          "analysis_id": "SYS_ENDPOINT_001",
+          "action": "registry_value_observed",
+          "target": "ROOT\\Software\\Microsoft\\Windows NT\\CurrentVersion\\AppCompatFlags\\Compatibility Assistant\\Store\\C:\\Users\\Public\\Downloads\\SysInternals.exe",
+          "source_file": "exports/registry/20261208203412_RECmd_Batch_AllRegExecutablesFoundOrRun_Output.csv",
+          "source_locator": "row 147",
+          "artifact_type": "Compatibility Assistant",
+          "execution_time_reported": null,
+          "registry_key_last_write_utc": "2022-11-15T21:19:38.156454Z",
+          "amcache_sha1": null
+        },
+        {
+          "event_id": "EP_SYSINTERNALS_6000",
+          "analysis_id": "SYS_ENDPOINT_001",
+          "action": "registry_value_observed",
+          "target": "ROOT\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\UserAssist\\{CEBFF5CD-ACE2-4F4F-9178-9926F41749EA}\\Count\\P:\\Hfref\\Choyvp\\Qbjaybnqf\\FlfVagreanyf.rkr",
+          "source_file": "exports/registry/20261208202546_RECmd_Batch_AllRegExecutablesFoundOrRun_Output.csv",
+          "source_locator": "row 137",
+          "artifact_type": "UserAssist",
+          "execution_time_reported": "Last executed: 2022-11-15 21:19:00.2610000",
+          "registry_key_last_write_utc": "2022-11-15T21:21:07.045300Z",
+          "amcache_sha1": null
+        },
+        {
+          "event_id": "EP_SYSINTERNALS_6025",
+          "analysis_id": "SYS_ENDPOINT_001",
+          "action": "registry_value_observed",
+          "target": "ROOT\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\UserAssist\\{CEBFF5CD-ACE2-4F4F-9178-9926F41749EA}\\Count\\P:\\Hfref\\Choyvp\\Qbjaybnqf\\FlfVagreanyf.rkr",
+          "source_file": "exports/registry/20261208203412_RECmd_Batch_AllRegExecutablesFoundOrRun_Output.csv",
+          "source_locator": "row 137",
+          "artifact_type": "UserAssist",
+          "execution_time_reported": "Last executed: 2022-11-15 21:19:00.2610000",
+          "registry_key_last_write_utc": "2022-11-15T21:21:07.045300Z",
+          "amcache_sha1": null
+        },
+        {
+          "event_id": "EP_SYSINTERNALS_6043",
+          "analysis_id": "SYS_ENDPOINT_001",
+          "action": "registry_value_observed",
+          "target": "ROOT\\ControlSet001\\Services\\bam\\State\\UserSettings\\S-1-5-21-321011808-3761883066-353627080-1000\\\\Device\\HarddiskVolume1\\Users\\Public\\Downloads\\SysInternals.exe",
+          "source_file": "exports/registry/20261208202546_RECmd_Batch_AllRegExecutablesFoundOrRun_Output.csv",
+          "source_locator": "row 183",
+          "artifact_type": "BAM",
+          "execution_time_reported": "Execution time: 2022-11-15 21:19:36.3425442",
+          "registry_key_last_write_utc": "2022-11-15T21:21:09.647026Z",
+          "amcache_sha1": null
+        },
+        {
+          "event_id": "EP_SYSINTERNALS_6059",
+          "analysis_id": "SYS_ENDPOINT_001",
+          "action": "registry_value_observed",
+          "target": "ROOT\\ControlSet001\\Services\\bam\\State\\UserSettings\\S-1-5-21-321011808-3761883066-353627080-1000\\\\Device\\HarddiskVolume1\\Users\\Public\\Downloads\\SysInternals.exe",
+          "source_file": "exports/registry/20261208203412_RECmd_Batch_AllRegExecutablesFoundOrRun_Output.csv",
+          "source_locator": "row 183",
+          "artifact_type": "BAM",
+          "execution_time_reported": "Execution time: 2022-11-15 21:19:36.3425442",
+          "registry_key_last_write_utc": "2022-11-15T21:21:09.647026Z",
+          "amcache_sha1": null
+        },
+        {
+          "event_id": "EP_SYSINTERNALS_6098",
+          "analysis_id": "SYS_ENDPOINT_001",
+          "action": "usn_change_observed",
+          "target": "c:\\users\\public\\downloads\\sysinternals.exe",
+          "source_file": "exports/amcache/20261208202543_Amcache_UnassociatedFileEntries.csv",
+          "source_locator": "row 28",
+          "artifact_type": "Amcache",
+          "execution_time_reported": null,
+          "registry_key_last_write_utc": null,
+          "amcache_sha1": "fa1002b02fc5551e075ec44bb4ff9cc13d563dcf"
+        },
+        {
+          "event_id": "EP_SYSINTERNALS_6133",
+          "analysis_id": "SYS_ENDPOINT_001",
+          "action": "usn_change_observed",
+          "target": "c:\\users\\public\\downloads\\sysinternals.exe",
+          "source_file": "exports/amcache/20261208203317_Amcache_UnassociatedFileEntries.csv",
+          "source_locator": "row 28",
+          "artifact_type": "Amcache",
+          "execution_time_reported": null,
+          "registry_key_last_write_utc": null,
+          "amcache_sha1": "fa1002b02fc5551e075ec44bb4ff9cc13d563dcf"
+        }
+      ]
+    },
+    {
+      "category": "process",
+      "sandbox": {
+        "event_id": "SYS_HTML_PROC_002",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "process_observed",
+        "target": "C:\\Windows\\System32\\slui.exe",
+        "source_file": "anyrun/reports/8e1a02c1-e5e0-453d-9a1c-2d372662a1e3.report.html",
+        "source_locator": "Process information row 4"
+      },
+      "status": "Not evaluated",
+      "reason": "The sandbox labels this as another process and supplies no parent PID. The current rule cannot link it to SysInternals.",
+      "confidence_score": null,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "process",
+      "sandbox": {
+        "event_id": "SYS_HTML_PROC_003",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "process_observed",
+        "target": "C:\\Windows\\System32\\conhost.exe",
+        "source_file": "anyrun/reports/8e1a02c1-e5e0-453d-9a1c-2d372662a1e3.report.html",
+        "source_locator": "Process information row 6"
+      },
+      "status": "Not evaluated",
+      "reason": "The sandbox labels this as another process and supplies no parent PID. The current rule cannot link it to SysInternals.",
+      "confidence_score": null,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "process",
+      "sandbox": {
+        "event_id": "SYS_HTML_PROC_004",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "process_observed",
+        "target": "C:\\Windows\\System32\\conhost.exe",
+        "source_file": "anyrun/reports/8e1a02c1-e5e0-453d-9a1c-2d372662a1e3.report.html",
+        "source_locator": "Process information row 8"
+      },
+      "status": "Not evaluated",
+      "reason": "The sandbox labels this as another process and supplies no parent PID. The current rule cannot link it to SysInternals.",
+      "confidence_score": null,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "process",
+      "sandbox": {
+        "event_id": "SYS_HTML_PROC_005",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "process_observed",
+        "target": "C:\\Windows\\SysWOW64\\cmd.exe",
+        "source_file": "anyrun/reports/8e1a02c1-e5e0-453d-9a1c-2d372662a1e3.report.html",
+        "source_locator": "Process information row 10"
+      },
+      "status": "Not evaluated",
+      "reason": "The sandbox labels this as another process and supplies no parent PID. The current rule cannot link it to SysInternals.",
+      "confidence_score": null,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "process",
+      "sandbox": {
+        "event_id": "SYS_HTML_PROC_006",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "process_observed",
+        "target": "C:\\Windows\\System32\\slui.exe",
+        "source_file": "anyrun/reports/8e1a02c1-e5e0-453d-9a1c-2d372662a1e3.report.html",
+        "source_locator": "Process information row 12"
+      },
+      "status": "Not evaluated",
+      "reason": "The sandbox labels this as another process and supplies no parent PID. The current rule cannot link it to SysInternals.",
+      "confidence_score": null,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "process",
+      "sandbox": {
+        "event_id": "SYS_HTML_PROC_007",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "process_observed",
+        "target": "C:\\Windows\\System32\\SppExtComObj.Exe",
+        "source_file": "anyrun/reports/8e1a02c1-e5e0-453d-9a1c-2d372662a1e3.report.html",
+        "source_locator": "Process information row 14"
+      },
+      "status": "Not evaluated",
+      "reason": "The sandbox labels this as another process and supplies no parent PID. The current rule cannot link it to SysInternals.",
+      "confidence_score": null,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "behavioral_indicator",
+      "sandbox": {
+        "event_id": "SYS_HTML_BEH_001",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "indicator_reported",
+        "target": "XORed URL has been found (YARA)",
+        "source_file": "anyrun/reports/8e1a02c1-e5e0-453d-9a1c-2d372662a1e3.report.html",
+        "source_locator": "Behavior activities: XORed URL has been found (YARA)"
+      },
+      "status": "Not evaluated",
+      "reason": "This is a sandbox-reported indicator. It requires a behavior-specific comparison with endpoint evidence.",
+      "confidence_score": null,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "behavioral_indicator",
+      "sandbox": {
+        "event_id": "SYS_HTML_BEH_002",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "indicator_reported",
+        "target": "Checks Windows Trust Settings",
+        "source_file": "anyrun/reports/8e1a02c1-e5e0-453d-9a1c-2d372662a1e3.report.html",
+        "source_locator": "Behavior activities: Checks Windows Trust Settings"
+      },
+      "status": "Not evaluated",
+      "reason": "This is a sandbox-reported indicator. It requires a behavior-specific comparison with endpoint evidence.",
+      "confidence_score": null,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "behavioral_indicator",
+      "sandbox": {
+        "event_id": "SYS_HTML_BEH_003",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "indicator_reported",
+        "target": "Reads security settings of Internet Explorer",
+        "source_file": "anyrun/reports/8e1a02c1-e5e0-453d-9a1c-2d372662a1e3.report.html",
+        "source_locator": "Behavior activities: Reads security settings of Internet Explorer"
+      },
+      "status": "Not evaluated",
+      "reason": "This is a sandbox-reported indicator. It requires a behavior-specific comparison with endpoint evidence.",
+      "confidence_score": null,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "behavioral_indicator",
+      "sandbox": {
+        "event_id": "SYS_HTML_BEH_004",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "indicator_reported",
+        "target": "Starts CMD.EXE for commands execution",
+        "source_file": "anyrun/reports/8e1a02c1-e5e0-453d-9a1c-2d372662a1e3.report.html",
+        "source_locator": "Behavior activities: Starts CMD.EXE for commands execution"
+      },
+      "status": "Not evaluated",
+      "reason": "This is a sandbox-reported indicator. It requires a behavior-specific comparison with endpoint evidence.",
+      "confidence_score": null,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "behavioral_indicator",
+      "sandbox": {
+        "event_id": "SYS_HTML_BEH_005",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "indicator_reported",
+        "target": "Creates files or folders in the user directory",
+        "source_file": "anyrun/reports/8e1a02c1-e5e0-453d-9a1c-2d372662a1e3.report.html",
+        "source_locator": "Behavior activities: Creates files or folders in the user directory"
+      },
+      "status": "Not evaluated",
+      "reason": "This is a sandbox-reported indicator. It requires a behavior-specific comparison with endpoint evidence.",
+      "confidence_score": null,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "behavioral_indicator",
+      "sandbox": {
+        "event_id": "SYS_HTML_BEH_006",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "indicator_reported",
+        "target": "The process uses the downloaded file",
+        "source_file": "anyrun/reports/8e1a02c1-e5e0-453d-9a1c-2d372662a1e3.report.html",
+        "source_locator": "Behavior activities: The process uses the downloaded file"
+      },
+      "status": "Not evaluated",
+      "reason": "This is a sandbox-reported indicator. It requires a behavior-specific comparison with endpoint evidence.",
+      "confidence_score": null,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "behavioral_indicator",
+      "sandbox": {
+        "event_id": "SYS_HTML_BEH_007",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "indicator_reported",
+        "target": "Reads the software policy settings",
+        "source_file": "anyrun/reports/8e1a02c1-e5e0-453d-9a1c-2d372662a1e3.report.html",
+        "source_locator": "Behavior activities: Reads the software policy settings"
+      },
+      "status": "Not evaluated",
+      "reason": "This is a sandbox-reported indicator. It requires a behavior-specific comparison with endpoint evidence.",
+      "confidence_score": null,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "behavioral_indicator",
+      "sandbox": {
+        "event_id": "SYS_HTML_BEH_008",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "indicator_reported",
+        "target": "Reads the software policy settings",
+        "source_file": "anyrun/reports/8e1a02c1-e5e0-453d-9a1c-2d372662a1e3.report.html",
+        "source_locator": "Behavior activities: Reads the software policy settings"
+      },
+      "status": "Not evaluated",
+      "reason": "This is a sandbox-reported indicator. It requires a behavior-specific comparison with endpoint evidence.",
+      "confidence_score": null,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "behavioral_indicator",
+      "sandbox": {
+        "event_id": "SYS_HTML_BEH_009",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "indicator_reported",
+        "target": "Reads the software policy settings",
+        "source_file": "anyrun/reports/8e1a02c1-e5e0-453d-9a1c-2d372662a1e3.report.html",
+        "source_locator": "Behavior activities: Reads the software policy settings"
+      },
+      "status": "Not evaluated",
+      "reason": "This is a sandbox-reported indicator. It requires a behavior-specific comparison with endpoint evidence.",
+      "confidence_score": null,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "behavioral_indicator",
+      "sandbox": {
+        "event_id": "SYS_HTML_BEH_010",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "indicator_reported",
+        "target": "Checks proxy server information",
+        "source_file": "anyrun/reports/8e1a02c1-e5e0-453d-9a1c-2d372662a1e3.report.html",
+        "source_locator": "Behavior activities: Checks proxy server information"
+      },
+      "status": "Not evaluated",
+      "reason": "This is a sandbox-reported indicator. It requires a behavior-specific comparison with endpoint evidence.",
+      "confidence_score": null,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "behavioral_indicator",
+      "sandbox": {
+        "event_id": "SYS_HTML_BEH_011",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "indicator_reported",
+        "target": "Checks proxy server information",
+        "source_file": "anyrun/reports/8e1a02c1-e5e0-453d-9a1c-2d372662a1e3.report.html",
+        "source_locator": "Behavior activities: Checks proxy server information"
+      },
+      "status": "Not evaluated",
+      "reason": "This is a sandbox-reported indicator. It requires a behavior-specific comparison with endpoint evidence.",
+      "confidence_score": null,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "behavioral_indicator",
+      "sandbox": {
+        "event_id": "SYS_HTML_BEH_012",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "indicator_reported",
+        "target": "Reads the computer name",
+        "source_file": "anyrun/reports/8e1a02c1-e5e0-453d-9a1c-2d372662a1e3.report.html",
+        "source_locator": "Behavior activities: Reads the computer name"
+      },
+      "status": "Not evaluated",
+      "reason": "This is a sandbox-reported indicator. It requires a behavior-specific comparison with endpoint evidence.",
+      "confidence_score": null,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "behavioral_indicator",
+      "sandbox": {
+        "event_id": "SYS_HTML_BEH_013",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "indicator_reported",
+        "target": "Checks supported languages",
+        "source_file": "anyrun/reports/8e1a02c1-e5e0-453d-9a1c-2d372662a1e3.report.html",
+        "source_locator": "Behavior activities: Checks supported languages"
+      },
+      "status": "Not evaluated",
+      "reason": "This is a sandbox-reported indicator. It requires a behavior-specific comparison with endpoint evidence.",
+      "confidence_score": null,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "behavioral_indicator",
+      "sandbox": {
+        "event_id": "SYS_HTML_BEH_014",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "indicator_reported",
+        "target": "Reads the machine GUID from the registry",
+        "source_file": "anyrun/reports/8e1a02c1-e5e0-453d-9a1c-2d372662a1e3.report.html",
+        "source_locator": "Behavior activities: Reads the machine GUID from the registry"
+      },
+      "status": "Not evaluated",
+      "reason": "This is a sandbox-reported indicator. It requires a behavior-specific comparison with endpoint evidence.",
+      "confidence_score": null,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "behavioral_indicator",
+      "sandbox": {
+        "event_id": "SYS_HTML_BEH_015",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "indicator_reported",
+        "target": "Process checks computer location settings",
+        "source_file": "anyrun/reports/8e1a02c1-e5e0-453d-9a1c-2d372662a1e3.report.html",
+        "source_locator": "Behavior activities: Process checks computer location settings"
+      },
+      "status": "Not evaluated",
+      "reason": "This is a sandbox-reported indicator. It requires a behavior-specific comparison with endpoint evidence.",
+      "confidence_score": null,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "filesystem",
+      "sandbox": {
+        "event_id": "SYS_HTML_DROP_001",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "dropped_file_observed",
+        "target": "C:\\Users\\admin\\AppData\\LocalLow\\Microsoft\\CryptnetUrlCache\\MetaData\\26C212D9399727259664BDFCA073966E_0C4CF5196B6676C60436CD17DE56BD63",
+        "source_file": "anyrun/reports/8e1a02c1-e5e0-453d-9a1c-2d372662a1e3.report.html",
+        "source_locator": "Dropped files row 2"
+      },
+      "status": "Unverified",
+      "reason": "No exact path candidate was found in the endpoint filesystem export.",
+      "confidence_score": 0,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "filesystem",
+      "sandbox": {
+        "event_id": "SYS_HTML_DROP_002",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "dropped_file_observed",
+        "target": "C:\\Users\\admin\\AppData\\LocalLow\\Microsoft\\CryptnetUrlCache\\MetaData\\7423F88C7F265F0DEFC08EA88C3BDE45_AA1E8580D4EBC816148CE81268683776",
+        "source_file": "anyrun/reports/8e1a02c1-e5e0-453d-9a1c-2d372662a1e3.report.html",
+        "source_locator": "Dropped files row 4"
+      },
+      "status": "Unverified",
+      "reason": "No exact path candidate was found in the endpoint filesystem export.",
+      "confidence_score": 0,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "filesystem",
+      "sandbox": {
+        "event_id": "SYS_HTML_DROP_003",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "dropped_file_observed",
+        "target": "C:\\Users\\admin\\AppData\\LocalLow\\Microsoft\\CryptnetUrlCache\\Content\\26C212D9399727259664BDFCA073966E_0C4CF5196B6676C60436CD17DE56BD63",
+        "source_file": "anyrun/reports/8e1a02c1-e5e0-453d-9a1c-2d372662a1e3.report.html",
+        "source_locator": "Dropped files row 6"
+      },
+      "status": "Unverified",
+      "reason": "No exact path candidate was found in the endpoint filesystem export.",
+      "confidence_score": 0,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "filesystem",
+      "sandbox": {
+        "event_id": "SYS_HTML_DROP_004",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "dropped_file_observed",
+        "target": "C:\\Users\\admin\\AppData\\LocalLow\\Microsoft\\CryptnetUrlCache\\MetaData\\87D78C45136644DE48CA5BE9C7B7FB9E_BB00108E24CF7C583AE5C1D9CA671CA3",
+        "source_file": "anyrun/reports/8e1a02c1-e5e0-453d-9a1c-2d372662a1e3.report.html",
+        "source_locator": "Dropped files row 8"
+      },
+      "status": "Unverified",
+      "reason": "No exact path candidate was found in the endpoint filesystem export.",
+      "confidence_score": 0,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "filesystem",
+      "sandbox": {
+        "event_id": "SYS_HTML_DROP_005",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "dropped_file_observed",
+        "target": "C:\\Users\\admin\\AppData\\LocalLow\\Microsoft\\CryptnetUrlCache\\Content\\87D78C45136644DE48CA5BE9C7B7FB9E_BB00108E24CF7C583AE5C1D9CA671CA3",
+        "source_file": "anyrun/reports/8e1a02c1-e5e0-453d-9a1c-2d372662a1e3.report.html",
+        "source_locator": "Dropped files row 10"
+      },
+      "status": "Unverified",
+      "reason": "No exact path candidate was found in the endpoint filesystem export.",
+      "confidence_score": 0,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "filesystem",
+      "sandbox": {
+        "event_id": "SYS_HTML_DROP_006",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "dropped_file_observed",
+        "target": "C:\\Users\\admin\\AppData\\LocalLow\\Microsoft\\CryptnetUrlCache\\Content\\7423F88C7F265F0DEFC08EA88C3BDE45_AA1E8580D4EBC816148CE81268683776",
+        "source_file": "anyrun/reports/8e1a02c1-e5e0-453d-9a1c-2d372662a1e3.report.html",
+        "source_locator": "Dropped files row 12"
+      },
+      "status": "Unverified",
+      "reason": "No exact path candidate was found in the endpoint filesystem export.",
+      "confidence_score": 0,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "filesystem",
+      "sandbox": {
+        "event_id": "SYS_HTML_DROP_007",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "dropped_file_observed",
+        "target": "C:\\Users\\admin\\AppData\\Local\\Microsoft\\Windows\\INetCache\\IE\\RR3E01RZ\\Hex2Dec[1].zip",
+        "source_file": "anyrun/reports/8e1a02c1-e5e0-453d-9a1c-2d372662a1e3.report.html",
+        "source_locator": "Dropped files row 14"
+      },
+      "status": "Unverified",
+      "reason": "No exact path candidate was found in the endpoint filesystem export. The ZIP filename search also returned no candidates.",
+      "confidence_score": 0,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    },
+    {
+      "category": "filesystem",
+      "sandbox": {
+        "event_id": "SYS_HTML_DROP_008",
+        "analysis_id": "SYS_ANYRUN_001",
+        "action": "dropped_file_observed",
+        "target": "C:\\Windows\\Temp\\Hex2Dec.zip",
+        "source_file": "anyrun/reports/8e1a02c1-e5e0-453d-9a1c-2d372662a1e3.report.html",
+        "source_locator": "Dropped files row 16"
+      },
+      "status": "Unverified",
+      "reason": "No exact path candidate was found in the endpoint filesystem export. The ZIP filename search also returned no candidates.",
+      "confidence_score": 0,
+      "endpoint_evidence": [],
+      "endpoint_candidates": []
+    }
+  ]
+}
