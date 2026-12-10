@@ -3,7 +3,7 @@ import re
 from collections import Counter
 from pathlib import Path
 
-from load_evidence import ROOT, load_evidence
+from load_evidence import ROOT, endpoint_identity_metadata, load_evidence
 from match_files import evidence_reference
 from match_registry import registry_value_id  # Step 25: reuse the Case 1 matcher.
 
@@ -173,6 +173,7 @@ def main():
     if sandbox["case_id"] != endpoint["case_id"]:
         raise ValueError("The sandbox and endpoint case IDs differ.")
 
+    identity = endpoint_identity_metadata("sysinternals", endpoint)
     candidates, artifact_groups = collect_candidates(endpoint["events"])
 
     # Step 25: index endpoint registry values once by normalized key and value name.
@@ -282,7 +283,8 @@ def main():
     counts = dict(Counter(row["status"] for row in results))
     report = {
         "case_id": sandbox["case_id"],
-        "sample_identity_status": "unverified_reference_hash",
+        "sample_identity_status": identity["status"],
+        "endpoint_sample_identity": identity,
         "counts": counts,
         "endpoint_candidate_record_count": len(candidates),
         "distinct_candidate_artifact_count": len(artifact_groups),

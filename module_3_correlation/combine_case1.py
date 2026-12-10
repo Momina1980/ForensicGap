@@ -2,8 +2,8 @@ import json
 from collections import Counter
 from pathlib import Path
 
-from load_evidence import ENDPOINT, SANDBOX, load_evidence
-from match_files import evidence_reference
+from load_evidence import ENDPOINT, SANDBOX, endpoint_identity_metadata, load_evidence
+from match_files import compare_files, evidence_reference
 from match_registry import registry_value_id
 
 
@@ -13,17 +13,11 @@ FOLDER = Path(__file__).resolve().parent
 def main():
     sandbox = load_evidence(SANDBOX)
     endpoint = load_evidence(ENDPOINT)
-    file_report = json.loads(
-        (FOLDER / "custom_file_results.json").read_text(encoding="utf-8")
-    )
-
-    case_id = sandbox["case_id"]
-    if endpoint["case_id"] != case_id or file_report["case_id"] != case_id:
-        raise ValueError("The evidence and file results must belong to the same case.")
-
     file_results = {
-        row["sandbox"]["event_id"]: row for row in file_report["results"]
+        row["sandbox"]["event_id"]: row for row in compare_files(sandbox, endpoint)
     }
+    case_id = sandbox["case_id"]
+    identity = endpoint_identity_metadata("custom", endpoint)
 
     endpoint_registry = {}
     for event in endpoint["events"]:
@@ -86,6 +80,7 @@ def main():
     }
     report = {
         "case_id": case_id,
+        "endpoint_sample_identity": identity,
         "counts": counts,
         "distinct_supporting_endpoint_records": len(supporting_ids),
         "results": results,

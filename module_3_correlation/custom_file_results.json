@@ -1,0 +1,551 @@
+{
+  "case_id": "FG_CUSTOM_001",
+  "counts": {
+    "Partially verified": 12,
+    "Unverified": 19
+  },
+  "results": [
+    {
+      "sandbox": {
+        "event_id": "AR-FS-001",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "action": "modified_file_observed",
+        "target": "C:\\Users\\admin\\AppData\\Local\\Temp\\experiments\\FG_Run_1796352141914096500_2932\\Experiment_Profile.json",
+        "source_file": "anyrun_windows10/logs/ANYRUN_Modified_Files.txt",
+        "source_locator": "Modified files record 1"
+      },
+      "experiment_relative_path": "experiment_profile.json",
+      "status": "Partially verified",
+      "reason": "A file was recovered at the same experiment-relative path in the endpoint run. The evidence supports file presence.",
+      "endpoint_evidence": [
+        {
+          "event_id": "EP_CUSTOM_0002",
+          "analysis_id": "CUSTOM_ENDPOINT_001",
+          "action": "experiment_profile_recovered",
+          "target": "raw/filesystem/experiments/FG_Run_1796841894113513700_5940/Experiment_Profile.json",
+          "source_file": "raw/filesystem/experiments/FG_Run_1796841894113513700_5940/Experiment_Profile.json",
+          "source_locator": "file"
+        }
+      ]
+    },
+    {
+      "sandbox": {
+        "event_id": "AR-FS-002",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "action": "modified_file_observed",
+        "target": "C:\\Users\\admin\\AppData\\Local\\Temp\\experiments\\FG_Run_1796352141914096500_2932\\FG_ArtifactVault\\Operation_BlueTrace.txt",
+        "source_file": "anyrun_windows10/logs/ANYRUN_Modified_Files.txt",
+        "source_locator": "Modified files record 2"
+      },
+      "experiment_relative_path": "fg_artifactvault/operation_bluetrace.txt",
+      "status": "Unverified",
+      "reason": "No recovered endpoint file matched the experiment-relative path.",
+      "endpoint_evidence": []
+    },
+    {
+      "sandbox": {
+        "event_id": "AR-FS-003",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "action": "modified_file_observed",
+        "target": "C:\\Users\\admin\\AppData\\Local\\Temp\\experiments\\FG_Run_1796352141914096500_2932\\FG_ArtifactVault\\BlueTrace_Replica.txt",
+        "source_file": "anyrun_windows10/logs/ANYRUN_Modified_Files.txt",
+        "source_locator": "Modified files record 3"
+      },
+      "experiment_relative_path": "fg_artifactvault/bluetrace_replica.txt",
+      "status": "Unverified",
+      "reason": "No recovered endpoint file matched the experiment-relative path.",
+      "endpoint_evidence": []
+    },
+    {
+      "sandbox": {
+        "event_id": "AR-FS-004",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "action": "modified_file_observed",
+        "target": "C:\\Users\\admin\\AppData\\Local\\Temp\\experiments\\FG_Run_1796352141914096500_2932\\FG_ArtifactVault\\BlueTrace_Archived.txt",
+        "source_file": "anyrun_windows10/logs/ANYRUN_Modified_Files.txt",
+        "source_locator": "Modified files record 4"
+      },
+      "experiment_relative_path": "fg_artifactvault/bluetrace_archived.txt",
+      "status": "Unverified",
+      "reason": "No recovered endpoint file matched the experiment-relative path.",
+      "endpoint_evidence": []
+    },
+    {
+      "sandbox": {
+        "event_id": "AR-FS-005",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "action": "modified_file_observed",
+        "target": "C:\\Users\\admin\\AppData\\Local\\Temp\\experiments\\FG_Run_1796352141914096500_2932\\FG_ArtifactVault\\FG_TemporaryTrace.txt",
+        "source_file": "anyrun_windows10/logs/ANYRUN_Modified_Files.txt",
+        "source_locator": "Modified files record 5"
+      },
+      "experiment_relative_path": "fg_artifactvault/fg_temporarytrace.txt",
+      "status": "Unverified",
+      "reason": "No recovered endpoint file matched the experiment-relative path.",
+      "endpoint_evidence": []
+    },
+    {
+      "sandbox": {
+        "event_id": "AR-FS-006",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "action": "modified_file_observed",
+        "target": "C:\\Users\\admin\\AppData\\Local\\Temp\\experiments\\FG_Run_1796352141914096500_2932\\FG_ArtifactVault\\Advanced_Evidence\\AI_Prompt_Trace.json",
+        "source_file": "anyrun_windows10/logs/ANYRUN_Modified_Files.txt",
+        "source_locator": "Modified files record 6"
+      },
+      "experiment_relative_path": "fg_artifactvault/advanced_evidence/ai_prompt_trace.json",
+      "status": "Partially verified",
+      "reason": "A file was recovered at the same experiment-relative path in the endpoint run. The evidence supports file presence.",
+      "endpoint_evidence": [
+        {
+          "event_id": "EP_CUSTOM_0001",
+          "analysis_id": "CUSTOM_ENDPOINT_001",
+          "action": "mock_ai_artifact_recovered",
+          "target": "raw/filesystem/experiments/FG_Run_1796841894113513700_5940/FG_ArtifactVault/Advanced_Evidence/AI_Prompt_Trace.json",
+          "source_file": "raw/filesystem/experiments/FG_Run_1796841894113513700_5940/FG_ArtifactVault/Advanced_Evidence/AI_Prompt_Trace.json",
+          "source_locator": "file"
+        }
+      ]
+    },
+    {
+      "sandbox": {
+        "event_id": "AR-FS-007",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "action": "modified_file_observed",
+        "target": "C:\\Users\\admin\\AppData\\Local\\Temp\\experiments\\FG_Run_1796352141914096500_2932\\FG_ArtifactVault\\Advanced_Evidence\\Project_Nebula_Report.txt",
+        "source_file": "anyrun_windows10/logs/ANYRUN_Modified_Files.txt",
+        "source_locator": "Modified files record 7"
+      },
+      "experiment_relative_path": "fg_artifactvault/advanced_evidence/project_nebula_report.txt",
+      "status": "Unverified",
+      "reason": "No recovered endpoint file matched the experiment-relative path.",
+      "endpoint_evidence": []
+    },
+    {
+      "sandbox": {
+        "event_id": "AR-FS-008",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "action": "modified_file_observed",
+        "target": "C:\\Users\\admin\\AppData\\Local\\Temp\\experiments\\FG_Run_1796352141914096500_2932\\FG_ArtifactVault\\Advanced_Evidence\\Integrity_After.txt",
+        "source_file": "anyrun_windows10/logs/ANYRUN_Modified_Files.txt",
+        "source_locator": "Modified files record 8"
+      },
+      "experiment_relative_path": "fg_artifactvault/advanced_evidence/integrity_after.txt",
+      "status": "Partially verified",
+      "reason": "A file was recovered at the same experiment-relative path in the endpoint run. The evidence supports file presence.",
+      "endpoint_evidence": [
+        {
+          "event_id": "EP_CUSTOM_0006",
+          "analysis_id": "CUSTOM_ENDPOINT_001",
+          "action": "integrity_artifact_recovered",
+          "target": "raw/filesystem/experiments/FG_Run_1796841894113513700_5940/FG_ArtifactVault/Advanced_Evidence/Integrity_After.txt",
+          "source_file": "raw/filesystem/experiments/FG_Run_1796841894113513700_5940/FG_ArtifactVault/Advanced_Evidence/Integrity_After.txt",
+          "source_locator": "file"
+        }
+      ]
+    },
+    {
+      "sandbox": {
+        "event_id": "AR-FS-009",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "action": "modified_file_observed",
+        "target": "C:\\Users\\admin\\AppData\\Local\\Temp\\experiments\\FG_Run_1796352141914096500_2932\\FG_ArtifactVault\\Advanced_Evidence\\Integrity_Before.txt",
+        "source_file": "anyrun_windows10/logs/ANYRUN_Modified_Files.txt",
+        "source_locator": "Modified files record 9"
+      },
+      "experiment_relative_path": "fg_artifactvault/advanced_evidence/integrity_before.txt",
+      "status": "Partially verified",
+      "reason": "A file was recovered at the same experiment-relative path in the endpoint run. The evidence supports file presence.",
+      "endpoint_evidence": [
+        {
+          "event_id": "EP_CUSTOM_0007",
+          "analysis_id": "CUSTOM_ENDPOINT_001",
+          "action": "integrity_artifact_recovered",
+          "target": "raw/filesystem/experiments/FG_Run_1796841894113513700_5940/FG_ArtifactVault/Advanced_Evidence/Integrity_Before.txt",
+          "source_file": "raw/filesystem/experiments/FG_Run_1796841894113513700_5940/FG_ArtifactVault/Advanced_Evidence/Integrity_Before.txt",
+          "source_locator": "file"
+        }
+      ]
+    },
+    {
+      "sandbox": {
+        "event_id": "AR-FS-010",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "action": "modified_file_observed",
+        "target": "C:\\Users\\admin\\AppData\\Local\\Temp\\experiments\\FG_Run_1796352141914096500_2932\\FG_ArtifactVault\\Advanced_Evidence\\AI_Generated_Analysis.txt",
+        "source_file": "anyrun_windows10/logs/ANYRUN_Modified_Files.txt",
+        "source_locator": "Modified files record 10"
+      },
+      "experiment_relative_path": "fg_artifactvault/advanced_evidence/ai_generated_analysis.txt",
+      "status": "Partially verified",
+      "reason": "A file was recovered at the same experiment-relative path in the endpoint run. The evidence supports file presence.",
+      "endpoint_evidence": [
+        {
+          "event_id": "EP_CUSTOM_0005",
+          "analysis_id": "CUSTOM_ENDPOINT_001",
+          "action": "mock_ai_artifact_recovered",
+          "target": "raw/filesystem/experiments/FG_Run_1796841894113513700_5940/FG_ArtifactVault/Advanced_Evidence/AI_Generated_Analysis.txt",
+          "source_file": "raw/filesystem/experiments/FG_Run_1796841894113513700_5940/FG_ArtifactVault/Advanced_Evidence/AI_Generated_Analysis.txt",
+          "source_locator": "file"
+        }
+      ]
+    },
+    {
+      "sandbox": {
+        "event_id": "AR-FS-011",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "action": "modified_file_observed",
+        "target": "C:\\Users\\admin\\AppData\\Local\\Temp\\experiments\\FG_Run_1796352141914096500_2932\\FG_ArtifactVault\\Advanced_Evidence\\AI_Decision_Provenance.txt",
+        "source_file": "anyrun_windows10/logs/ANYRUN_Modified_Files.txt",
+        "source_locator": "Modified files record 11"
+      },
+      "experiment_relative_path": "fg_artifactvault/advanced_evidence/ai_decision_provenance.txt",
+      "status": "Partially verified",
+      "reason": "A file was recovered at the same experiment-relative path in the endpoint run. The evidence supports file presence.",
+      "endpoint_evidence": [
+        {
+          "event_id": "EP_CUSTOM_0004",
+          "analysis_id": "CUSTOM_ENDPOINT_001",
+          "action": "mock_ai_artifact_recovered",
+          "target": "raw/filesystem/experiments/FG_Run_1796841894113513700_5940/FG_ArtifactVault/Advanced_Evidence/AI_Decision_Provenance.txt",
+          "source_file": "raw/filesystem/experiments/FG_Run_1796841894113513700_5940/FG_ArtifactVault/Advanced_Evidence/AI_Decision_Provenance.txt",
+          "source_locator": "file"
+        }
+      ]
+    },
+    {
+      "sandbox": {
+        "event_id": "AR-FS-012",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "action": "modified_file_observed",
+        "target": "C:\\Users\\admin\\AppData\\Local\\Temp\\experiments\\FG_Run_1796352141914096500_2932\\FG_ArtifactVault\\Advanced_Evidence\\Nebula_Evidence_Archive.txt.gz",
+        "source_file": "anyrun_windows10/logs/ANYRUN_Modified_Files.txt",
+        "source_locator": "Modified files record 12"
+      },
+      "experiment_relative_path": "fg_artifactvault/advanced_evidence/nebula_evidence_archive.txt.gz",
+      "status": "Unverified",
+      "reason": "No recovered endpoint file matched the experiment-relative path.",
+      "endpoint_evidence": []
+    },
+    {
+      "sandbox": {
+        "event_id": "AR-FS-013",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "action": "modified_file_observed",
+        "target": "C:\\Users\\admin\\AppData\\Local\\Temp\\experiments\\FG_Run_1796352141914096500_2932\\FG_ArtifactVault\\Advanced_Evidence\\Integrity_Manifest.txt",
+        "source_file": "anyrun_windows10/logs/ANYRUN_Modified_Files.txt",
+        "source_locator": "Modified files record 13"
+      },
+      "experiment_relative_path": "fg_artifactvault/advanced_evidence/integrity_manifest.txt",
+      "status": "Unverified",
+      "reason": "No recovered endpoint file matched the experiment-relative path.",
+      "endpoint_evidence": []
+    },
+    {
+      "sandbox": {
+        "event_id": "AR-FS-014",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "action": "modified_file_observed",
+        "target": "C:\\Users\\admin\\AppData\\Local\\Temp\\experiments\\FG_Run_1796352141914096500_2932\\Experiment_Summary.json",
+        "source_file": "anyrun_windows10/logs/ANYRUN_Modified_Files.txt",
+        "source_locator": "Modified files record 14"
+      },
+      "experiment_relative_path": "experiment_summary.json",
+      "status": "Partially verified",
+      "reason": "A file was recovered at the same experiment-relative path in the endpoint run. The evidence supports file presence.",
+      "endpoint_evidence": [
+        {
+          "event_id": "EP_CUSTOM_0003",
+          "analysis_id": "CUSTOM_ENDPOINT_001",
+          "action": "experiment_summary_recovered",
+          "target": "raw/filesystem/experiments/FG_Run_1796841894113513700_5940/Experiment_Summary.json",
+          "source_file": "raw/filesystem/experiments/FG_Run_1796841894113513700_5940/Experiment_Summary.json",
+          "source_locator": "file"
+        }
+      ]
+    },
+    {
+      "sandbox": {
+        "event_id": "AR-FS-015",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "action": "modified_file_observed",
+        "target": "C:\\Users\\admin\\AppData\\Local\\Temp\\experiments\\FG_Run_1796352141914096500_2932\\ground_truth.jsonl",
+        "source_file": "anyrun_windows10/logs/ANYRUN_Modified_Files.txt",
+        "source_locator": "Modified files record 15"
+      },
+      "experiment_relative_path": "ground_truth.jsonl",
+      "status": "Unverified",
+      "reason": "No recovered endpoint file matched the experiment-relative path.",
+      "endpoint_evidence": []
+    },
+    {
+      "sandbox": {
+        "event_id": "AR-DROP-001",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "action": "dropped_file_observed",
+        "target": "C:\\Users\\admin\\AppData\\Local\\Temp\\experiments\\FG_Run_1796352141914096500_2932\\Experiment_Profile.json",
+        "source_file": "anyrun_windows10/reports/c368a0e9-abe7-4a45-a043-a0220e713075.report.html",
+        "source_locator": "Dropped files row 2"
+      },
+      "experiment_relative_path": "experiment_profile.json",
+      "status": "Partially verified",
+      "reason": "A file was recovered at the same experiment-relative path in the endpoint run. The evidence supports file presence.",
+      "endpoint_evidence": [
+        {
+          "event_id": "EP_CUSTOM_0002",
+          "analysis_id": "CUSTOM_ENDPOINT_001",
+          "action": "experiment_profile_recovered",
+          "target": "raw/filesystem/experiments/FG_Run_1796841894113513700_5940/Experiment_Profile.json",
+          "source_file": "raw/filesystem/experiments/FG_Run_1796841894113513700_5940/Experiment_Profile.json",
+          "source_locator": "file"
+        }
+      ]
+    },
+    {
+      "sandbox": {
+        "event_id": "AR-DROP-002",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "action": "dropped_file_observed",
+        "target": "C:\\Users\\admin\\AppData\\Local\\Temp\\experiments\\FG_Run_1796352141914096500_2932\\FG_ArtifactVault\\BlueTrace_Replica.txt",
+        "source_file": "anyrun_windows10/reports/c368a0e9-abe7-4a45-a043-a0220e713075.report.html",
+        "source_locator": "Dropped files row 4"
+      },
+      "experiment_relative_path": "fg_artifactvault/bluetrace_replica.txt",
+      "status": "Unverified",
+      "reason": "No recovered endpoint file matched the experiment-relative path.",
+      "endpoint_evidence": []
+    },
+    {
+      "sandbox": {
+        "event_id": "AR-DROP-003",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "action": "dropped_file_observed",
+        "target": "C:\\Users\\admin\\AppData\\Local\\Temp\\experiments\\FG_Run_1796352141914096500_2932\\FG_ArtifactVault\\Advanced_Evidence\\Project_Nebula_Report.txt",
+        "source_file": "anyrun_windows10/reports/c368a0e9-abe7-4a45-a043-a0220e713075.report.html",
+        "source_locator": "Dropped files row 6"
+      },
+      "experiment_relative_path": "fg_artifactvault/advanced_evidence/project_nebula_report.txt",
+      "status": "Unverified",
+      "reason": "No recovered endpoint file matched the experiment-relative path.",
+      "endpoint_evidence": []
+    },
+    {
+      "sandbox": {
+        "event_id": "AR-DROP-004",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "action": "dropped_file_observed",
+        "target": "C:\\Users\\admin\\AppData\\Local\\Temp\\experiments\\FG_Run_1796352141914096500_2932\\FG_ArtifactVault\\Advanced_Evidence\\Integrity_Before.txt",
+        "source_file": "anyrun_windows10/reports/c368a0e9-abe7-4a45-a043-a0220e713075.report.html",
+        "source_locator": "Dropped files row 8"
+      },
+      "experiment_relative_path": "fg_artifactvault/advanced_evidence/integrity_before.txt",
+      "status": "Partially verified",
+      "reason": "A file was recovered at the same experiment-relative path in the endpoint run. The evidence supports file presence.",
+      "endpoint_evidence": [
+        {
+          "event_id": "EP_CUSTOM_0007",
+          "analysis_id": "CUSTOM_ENDPOINT_001",
+          "action": "integrity_artifact_recovered",
+          "target": "raw/filesystem/experiments/FG_Run_1796841894113513700_5940/FG_ArtifactVault/Advanced_Evidence/Integrity_Before.txt",
+          "source_file": "raw/filesystem/experiments/FG_Run_1796841894113513700_5940/FG_ArtifactVault/Advanced_Evidence/Integrity_Before.txt",
+          "source_locator": "file"
+        }
+      ]
+    },
+    {
+      "sandbox": {
+        "event_id": "AR-DROP-005",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "action": "dropped_file_observed",
+        "target": "C:\\Users\\admin\\AppData\\Local\\Temp\\experiments\\FG_Run_1796352141914096500_2932\\FG_ArtifactVault\\FG_TemporaryTrace.txt",
+        "source_file": "anyrun_windows10/reports/c368a0e9-abe7-4a45-a043-a0220e713075.report.html",
+        "source_locator": "Dropped files row 10"
+      },
+      "experiment_relative_path": "fg_artifactvault/fg_temporarytrace.txt",
+      "status": "Unverified",
+      "reason": "No recovered endpoint file matched the experiment-relative path.",
+      "endpoint_evidence": []
+    },
+    {
+      "sandbox": {
+        "event_id": "AR-DROP-006",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "action": "dropped_file_observed",
+        "target": "C:\\Users\\admin\\AppData\\Local\\Temp\\experiments\\FG_Run_1796352141914096500_2932\\FG_ArtifactVault\\Advanced_Evidence\\Integrity_Manifest.txt",
+        "source_file": "anyrun_windows10/reports/c368a0e9-abe7-4a45-a043-a0220e713075.report.html",
+        "source_locator": "Dropped files row 12"
+      },
+      "experiment_relative_path": "fg_artifactvault/advanced_evidence/integrity_manifest.txt",
+      "status": "Unverified",
+      "reason": "No recovered endpoint file matched the experiment-relative path.",
+      "endpoint_evidence": []
+    },
+    {
+      "sandbox": {
+        "event_id": "AR-DROP-007",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "action": "dropped_file_observed",
+        "target": "C:\\Users\\admin\\AppData\\Local\\Temp\\experiments\\FG_Run_1796352141914096500_2932\\FG_ArtifactVault\\Advanced_Evidence\\AI_Generated_Analysis.txt",
+        "source_file": "anyrun_windows10/reports/c368a0e9-abe7-4a45-a043-a0220e713075.report.html",
+        "source_locator": "Dropped files row 14"
+      },
+      "experiment_relative_path": "fg_artifactvault/advanced_evidence/ai_generated_analysis.txt",
+      "status": "Partially verified",
+      "reason": "A file was recovered at the same experiment-relative path in the endpoint run. The evidence supports file presence.",
+      "endpoint_evidence": [
+        {
+          "event_id": "EP_CUSTOM_0005",
+          "analysis_id": "CUSTOM_ENDPOINT_001",
+          "action": "mock_ai_artifact_recovered",
+          "target": "raw/filesystem/experiments/FG_Run_1796841894113513700_5940/FG_ArtifactVault/Advanced_Evidence/AI_Generated_Analysis.txt",
+          "source_file": "raw/filesystem/experiments/FG_Run_1796841894113513700_5940/FG_ArtifactVault/Advanced_Evidence/AI_Generated_Analysis.txt",
+          "source_locator": "file"
+        }
+      ]
+    },
+    {
+      "sandbox": {
+        "event_id": "AR-DROP-008",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "action": "dropped_file_observed",
+        "target": "C:\\Users\\admin\\AppData\\Local\\Temp\\experiments\\FG_Run_1796352141914096500_2932\\FG_ArtifactVault\\Advanced_Evidence\\AI_Prompt_Trace.json",
+        "source_file": "anyrun_windows10/reports/c368a0e9-abe7-4a45-a043-a0220e713075.report.html",
+        "source_locator": "Dropped files row 16"
+      },
+      "experiment_relative_path": "fg_artifactvault/advanced_evidence/ai_prompt_trace.json",
+      "status": "Partially verified",
+      "reason": "A file was recovered at the same experiment-relative path in the endpoint run. The evidence supports file presence.",
+      "endpoint_evidence": [
+        {
+          "event_id": "EP_CUSTOM_0001",
+          "analysis_id": "CUSTOM_ENDPOINT_001",
+          "action": "mock_ai_artifact_recovered",
+          "target": "raw/filesystem/experiments/FG_Run_1796841894113513700_5940/FG_ArtifactVault/Advanced_Evidence/AI_Prompt_Trace.json",
+          "source_file": "raw/filesystem/experiments/FG_Run_1796841894113513700_5940/FG_ArtifactVault/Advanced_Evidence/AI_Prompt_Trace.json",
+          "source_locator": "file"
+        }
+      ]
+    },
+    {
+      "sandbox": {
+        "event_id": "AR-DROP-009",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "action": "dropped_file_observed",
+        "target": "C:\\Users\\admin\\AppData\\Local\\Temp\\experiments\\FG_Run_1796352141914096500_2932\\Experiment_Summary.json",
+        "source_file": "anyrun_windows10/reports/c368a0e9-abe7-4a45-a043-a0220e713075.report.html",
+        "source_locator": "Dropped files row 18"
+      },
+      "experiment_relative_path": "experiment_summary.json",
+      "status": "Partially verified",
+      "reason": "A file was recovered at the same experiment-relative path in the endpoint run. The evidence supports file presence.",
+      "endpoint_evidence": [
+        {
+          "event_id": "EP_CUSTOM_0003",
+          "analysis_id": "CUSTOM_ENDPOINT_001",
+          "action": "experiment_summary_recovered",
+          "target": "raw/filesystem/experiments/FG_Run_1796841894113513700_5940/Experiment_Summary.json",
+          "source_file": "raw/filesystem/experiments/FG_Run_1796841894113513700_5940/Experiment_Summary.json",
+          "source_locator": "file"
+        }
+      ]
+    },
+    {
+      "sandbox": {
+        "event_id": "AR-DROP-010",
+        "analysis_id": "ANYRUN_WIN10_001",
+        "action": "dropped_file_observed",
+        "target": "C:\\ProgramData\\USOPrivate\\UpdateStore\\store.db-journal",
+        "source_file": "anyrun_windows10/reports/c368a0e9-abe7-4a45-a043-a0220e713075.report.html",
+        "source_locator": "Dropped files row 20"
+      },
+      "experiment_relative_path": null,
+      "status": "Unverified",
+      "reason": "The sandbox target has no recognizable experiment-relative path.",
+      "endpoint_evidence": []
+    },
+    {
+      "sandbox": {
+        "event_id": "TR-W10-009",
+        "analysis_id": "TRIAGE_WIN10_001",
+        "action": "dropped_file_observed",
+        "target": "C:\\Users\\Admin\\AppData\\Local\\Temp\\experiments\\FG_Run_1796318735582540200_4224\\FG_ArtifactVault\\FG_TemporaryTrace.txt",
+        "source_file": "triage_windows10/reports/d7b75e23eae7a78c0141ad179b79ff2eca28b0ca750f1abf5cb1ed06314d7f8a _ Triage\u2122.pdf",
+        "source_locator": "Part 4.6 Files, record 1"
+      },
+      "experiment_relative_path": "fg_artifactvault/fg_temporarytrace.txt",
+      "status": "Unverified",
+      "reason": "No recovered endpoint file matched the experiment-relative path.",
+      "endpoint_evidence": []
+    },
+    {
+      "sandbox": {
+        "event_id": "TR-W10-010",
+        "analysis_id": "TRIAGE_WIN10_001",
+        "action": "dropped_file_observed",
+        "target": "C:\\Users\\Admin\\AppData\\Local\\Temp\\experiments\\FG_Run_1796318735582540200_4224\\FG_ArtifactVault\\Operation_BlueTrace.txt",
+        "source_file": "triage_windows10/reports/d7b75e23eae7a78c0141ad179b79ff2eca28b0ca750f1abf5cb1ed06314d7f8a _ Triage\u2122.pdf",
+        "source_locator": "Part 4.6 Files, record 2"
+      },
+      "experiment_relative_path": "fg_artifactvault/operation_bluetrace.txt",
+      "status": "Unverified",
+      "reason": "No recovered endpoint file matched the experiment-relative path.",
+      "endpoint_evidence": []
+    },
+    {
+      "sandbox": {
+        "event_id": "TR-W10-011",
+        "analysis_id": "TRIAGE_WIN10_001",
+        "action": "dropped_file_observed",
+        "target": "C:\\Users\\Admin\\AppData\\Local\\Temp\\experiments\\FG_Run_1796318735582540200_4224\\FG_ArtifactVault\\Advanced_Evidence\\Projec",
+        "source_file": "triage_windows10/reports/d7b75e23eae7a78c0141ad179b79ff2eca28b0ca750f1abf5cb1ed06314d7f8a _ Triage\u2122.pdf",
+        "source_locator": "Part 4.6 Files, record 3"
+      },
+      "experiment_relative_path": "fg_artifactvault/advanced_evidence/projec",
+      "status": "Unverified",
+      "reason": "No recovered endpoint file matched the experiment-relative path.",
+      "endpoint_evidence": []
+    },
+    {
+      "sandbox": {
+        "event_id": "TR-W10-012",
+        "analysis_id": "TRIAGE_WIN10_001",
+        "action": "dropped_file_observed",
+        "target": "C:\\Users\\Admin\\AppData\\Local\\Temp\\experiments\\FG_Run_1796318735582540200_4224\\FG_ArtifactVault\\Advanced_Evidence\\Nebul",
+        "source_file": "triage_windows10/reports/d7b75e23eae7a78c0141ad179b79ff2eca28b0ca750f1abf5cb1ed06314d7f8a _ Triage\u2122.pdf",
+        "source_locator": "Part 4.6 Files, record 4"
+      },
+      "experiment_relative_path": "fg_artifactvault/advanced_evidence/nebul",
+      "status": "Unverified",
+      "reason": "No recovered endpoint file matched the experiment-relative path.",
+      "endpoint_evidence": []
+    },
+    {
+      "sandbox": {
+        "event_id": "TR-W10-013",
+        "analysis_id": "TRIAGE_WIN10_001",
+        "action": "dropped_file_observed",
+        "target": "C:\\Users\\Admin\\AppData\\Local\\Temp\\experiments\\FG_Run_1796318735582540200_4224\\FG_ArtifactVault\\Advanced_Evidence\\Integr",
+        "source_file": "triage_windows10/reports/d7b75e23eae7a78c0141ad179b79ff2eca28b0ca750f1abf5cb1ed06314d7f8a _ Triage\u2122.pdf",
+        "source_locator": "Part 4.6 Files, record 5"
+      },
+      "experiment_relative_path": "fg_artifactvault/advanced_evidence/integr",
+      "status": "Unverified",
+      "reason": "No recovered endpoint file matched the experiment-relative path.",
+      "endpoint_evidence": []
+    },
+    {
+      "sandbox": {
+        "event_id": "TR-W10-014",
+        "analysis_id": "TRIAGE_WIN10_001",
+        "action": "dropped_file_observed",
+        "target": "C:\\Users\\Admin\\AppData\\Local\\Temp\\experiments\\FG_Run_1796318735582540200_4224\\FG_ArtifactVault\\Advanced_Evidence\\Integr",
+        "source_file": "triage_windows10/reports/d7b75e23eae7a78c0141ad179b79ff2eca28b0ca750f1abf5cb1ed06314d7f8a _ Triage\u2122.pdf",
+        "source_locator": "Part 4.6 Files, record 6"
+      },
+      "experiment_relative_path": "fg_artifactvault/advanced_evidence/integr",
+      "status": "Unverified",
+      "reason": "No recovered endpoint file matched the experiment-relative path.",
+      "endpoint_evidence": []
+    }
+  ]
+}

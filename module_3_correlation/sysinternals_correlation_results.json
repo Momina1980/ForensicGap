@@ -1,6 +1,10 @@
 {
   "case_id": "FG_SYSINTERNALS_001",
   "sample_identity_status": "unverified_reference_hash",
+  "endpoint_sample_identity": {
+    "status": "unverified_reference_hash",
+    "source": null
+  },
   "counts": {
     "Unverified": 20,
     "Not evaluated": 93

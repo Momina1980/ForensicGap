@@ -3,7 +3,7 @@ import re
 from collections import Counter, defaultdict
 from pathlib import Path
 
-from load_evidence import ENDPOINT, SANDBOX, load_evidence
+from load_evidence import ENDPOINT, SANDBOX, load_evidence, require_matching_recorded_hashes
 
 
 RUN_PATH = re.compile(
@@ -33,9 +33,8 @@ def evidence_reference(event):
     }
 
 
-def main():
-    sandbox = load_evidence(SANDBOX)
-    endpoint = load_evidence(ENDPOINT)
+def compare_files(sandbox, endpoint):
+    require_matching_recorded_hashes(sandbox, endpoint)
 
     if sandbox["case_id"] != endpoint["case_id"]:
         raise ValueError("The sandbox and endpoint case IDs differ.")
@@ -59,7 +58,8 @@ def main():
             status = "Partially verified"
             reason = (
                 "A file was recovered at the same experiment-relative path "
-                "in the endpoint run. The evidence supports file presence."
+                "in the endpoint run. This supports file presence across runs. "
+                "The modification and the process responsible remain unresolved."
             )
         elif path is None:
             status = "Unverified"
@@ -76,10 +76,12 @@ def main():
             "endpoint_evidence": [evidence_reference(match) for match in matches],
         })
 
-        if matches:
-            endpoint_ids = ", ".join(match["event_id"] for match in matches)
-            print(f"{event['event_id']} -> {endpoint_ids} | {status}")
+    return results
 
+
+def main():
+    sandbox = load_evidence(SANDBOX)
+    results = compare_files(sandbox, load_evidence(ENDPOINT))
     counts = dict(Counter(result["status"] for result in results))
     output = Path(__file__).with_name("custom_file_results.json")
     output.write_text(

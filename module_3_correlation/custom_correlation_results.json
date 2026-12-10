@@ -1,5 +1,9 @@
 {
   "case_id": "FG_CUSTOM_001",
+  "endpoint_sample_identity": {
+    "status": "approved_reference_hash",
+    "source": null
+  },
   "counts": {
     "Partially verified": 12,
     "Unverified": 64,
@@ -18,7 +22,7 @@
       },
       "experiment_relative_path": "experiment_profile.json",
       "status": "Partially verified",
-      "reason": "A file was recovered at the same experiment-relative path in the endpoint run. The evidence supports file presence.",
+      "reason": "A file was recovered at the same experiment-relative path in the endpoint run. This supports file presence across runs. The modification and the process responsible remain unresolved.",
       "endpoint_evidence": [
         {
           "event_id": "EP_CUSTOM_0002",
@@ -112,7 +116,7 @@
       },
       "experiment_relative_path": "fg_artifactvault/advanced_evidence/ai_prompt_trace.json",
       "status": "Partially verified",
-      "reason": "A file was recovered at the same experiment-relative path in the endpoint run. The evidence supports file presence.",
+      "reason": "A file was recovered at the same experiment-relative path in the endpoint run. This supports file presence across runs. The modification and the process responsible remain unresolved.",
       "endpoint_evidence": [
         {
           "event_id": "EP_CUSTOM_0001",
@@ -155,7 +159,7 @@
       },
       "experiment_relative_path": "fg_artifactvault/advanced_evidence/integrity_after.txt",
       "status": "Partially verified",
-      "reason": "A file was recovered at the same experiment-relative path in the endpoint run. The evidence supports file presence.",
+      "reason": "A file was recovered at the same experiment-relative path in the endpoint run. This supports file presence across runs. The modification and the process responsible remain unresolved.",
       "endpoint_evidence": [
         {
           "event_id": "EP_CUSTOM_0006",
@@ -181,7 +185,7 @@
       },
       "experiment_relative_path": "fg_artifactvault/advanced_evidence/integrity_before.txt",
       "status": "Partially verified",
-      "reason": "A file was recovered at the same experiment-relative path in the endpoint run. The evidence supports file presence.",
+      "reason": "A file was recovered at the same experiment-relative path in the endpoint run. This supports file presence across runs. The modification and the process responsible remain unresolved.",
       "endpoint_evidence": [
         {
           "event_id": "EP_CUSTOM_0007",
@@ -207,7 +211,7 @@
       },
       "experiment_relative_path": "fg_artifactvault/advanced_evidence/ai_generated_analysis.txt",
       "status": "Partially verified",
-      "reason": "A file was recovered at the same experiment-relative path in the endpoint run. The evidence supports file presence.",
+      "reason": "A file was recovered at the same experiment-relative path in the endpoint run. This supports file presence across runs. The modification and the process responsible remain unresolved.",
       "endpoint_evidence": [
         {
           "event_id": "EP_CUSTOM_0005",
@@ -233,7 +237,7 @@
       },
       "experiment_relative_path": "fg_artifactvault/advanced_evidence/ai_decision_provenance.txt",
       "status": "Partially verified",
-      "reason": "A file was recovered at the same experiment-relative path in the endpoint run. The evidence supports file presence.",
+      "reason": "A file was recovered at the same experiment-relative path in the endpoint run. This supports file presence across runs. The modification and the process responsible remain unresolved.",
       "endpoint_evidence": [
         {
           "event_id": "EP_CUSTOM_0004",
@@ -293,7 +297,7 @@
       },
       "experiment_relative_path": "experiment_summary.json",
       "status": "Partially verified",
-      "reason": "A file was recovered at the same experiment-relative path in the endpoint run. The evidence supports file presence.",
+      "reason": "A file was recovered at the same experiment-relative path in the endpoint run. This supports file presence across runs. The modification and the process responsible remain unresolved.",
       "endpoint_evidence": [
         {
           "event_id": "EP_CUSTOM_0003",
@@ -1101,7 +1105,7 @@
       },
       "experiment_relative_path": "experiment_profile.json",
       "status": "Partially verified",
-      "reason": "A file was recovered at the same experiment-relative path in the endpoint run. The evidence supports file presence.",
+      "reason": "A file was recovered at the same experiment-relative path in the endpoint run. This supports file presence across runs. The modification and the process responsible remain unresolved.",
       "endpoint_evidence": [
         {
           "event_id": "EP_CUSTOM_0002",
@@ -1161,7 +1165,7 @@
       },
       "experiment_relative_path": "fg_artifactvault/advanced_evidence/integrity_before.txt",
       "status": "Partially verified",
-      "reason": "A file was recovered at the same experiment-relative path in the endpoint run. The evidence supports file presence.",
+      "reason": "A file was recovered at the same experiment-relative path in the endpoint run. This supports file presence across runs. The modification and the process responsible remain unresolved.",
       "endpoint_evidence": [
         {
           "event_id": "EP_CUSTOM_0007",
@@ -1221,7 +1225,7 @@
       },
       "experiment_relative_path": "fg_artifactvault/advanced_evidence/ai_generated_analysis.txt",
       "status": "Partially verified",
-      "reason": "A file was recovered at the same experiment-relative path in the endpoint run. The evidence supports file presence.",
+      "reason": "A file was recovered at the same experiment-relative path in the endpoint run. This supports file presence across runs. The modification and the process responsible remain unresolved.",
       "endpoint_evidence": [
         {
           "event_id": "EP_CUSTOM_0005",
@@ -1247,7 +1251,7 @@
       },
       "experiment_relative_path": "fg_artifactvault/advanced_evidence/ai_prompt_trace.json",
       "status": "Partially verified",
-      "reason": "A file was recovered at the same experiment-relative path in the endpoint run. The evidence supports file presence.",
+      "reason": "A file was recovered at the same experiment-relative path in the endpoint run. This supports file presence across runs. The modification and the process responsible remain unresolved.",
       "endpoint_evidence": [
         {
           "event_id": "EP_CUSTOM_0001",
@@ -1273,7 +1277,7 @@
       },
       "experiment_relative_path": "experiment_summary.json",
       "status": "Partially verified",
-      "reason": "A file was recovered at the same experiment-relative path in the endpoint run. The evidence supports file presence.",
+      "reason": "A file was recovered at the same experiment-relative path in the endpoint run. This supports file presence across runs. The modification and the process responsible remain unresolved.",
       "endpoint_evidence": [
         {
           "event_id": "EP_CUSTOM_0003",
