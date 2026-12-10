@@ -59,6 +59,7 @@
                 "sample_identity_verification: unverified_reference_hash",
                 "Timestamps are source-utc-assumed; the collection did not declare a timezone, so the UTC basis must be confirmed before publishing a timeline.",
                 "Case 2 exports are tool-generated CSV/JSON artifacts; native EVTX, registry hives, Prefetch, and Amcache files were not parsed directly.",
+                "Raw native Prefetch .pf files and Amcache.hve are staged but not parsed; only PECmd/AmcacheParser CSV exports are parsed.",
                 "Browser history, hosts file, scheduled-task, service, sample-identity export, and Autopsy/FTK export were not available; these are collection gaps, not evidence of absence.",
                 "The output retains both repeated Amcache and RECmd export rows across source files.",
                 "Event count is 6148 normalized rows; grouping repeated export records gives 5965 distinct artifact observations.",
@@ -20196,7 +20197,7 @@
                     "channel": "security",
                     "event_id": 1100,
                     "sysmon_provider": false,
-                    "security_auditing_provider": true
+                    "security_auditing_provider": false
                 },
                 "channel": "Security",
                 "provider": "Microsoft-Windows-Eventlog",
@@ -69942,7 +69943,7 @@
                     "channel": "security",
                     "event_id": 1100,
                     "sysmon_provider": false,
-                    "security_auditing_provider": true
+                    "security_auditing_provider": false
                 },
                 "channel": "Security",
                 "provider": "Microsoft-Windows-Eventlog",
@@ -91290,7 +91291,7 @@
                     "channel": "security",
                     "event_id": 1100,
                     "sysmon_provider": false,
-                    "security_auditing_provider": true
+                    "security_auditing_provider": false
                 },
                 "channel": "Security",
                 "provider": "Microsoft-Windows-Eventlog",
@@ -105988,7 +105989,7 @@
                     "channel": "security",
                     "event_id": 1100,
                     "sysmon_provider": false,
-                    "security_auditing_provider": true
+                    "security_auditing_provider": false
                 },
                 "channel": "Security",
                 "provider": "Microsoft-Windows-Eventlog",
@@ -120214,7 +120215,7 @@
                     "channel": "security",
                     "event_id": 1100,
                     "sysmon_provider": false,
-                    "security_auditing_provider": true
+                    "security_auditing_provider": false
                 },
                 "channel": "Security",
                 "provider": "Microsoft-Windows-Eventlog",
@@ -134914,7 +134915,7 @@
                     "channel": "security",
                     "event_id": 1100,
                     "sysmon_provider": false,
-                    "security_auditing_provider": true
+                    "security_auditing_provider": false
                 },
                 "channel": "Security",
                 "provider": "Microsoft-Windows-Eventlog",
@@ -272289,7 +272290,7 @@
                     "channel": "security",
                     "event_id": 1100,
                     "sysmon_provider": false,
-                    "security_auditing_provider": true
+                    "security_auditing_provider": false
                 },
                 "channel": "Security",
                 "provider": "Microsoft-Windows-Eventlog",
@@ -294651,7 +294652,7 @@
                     "channel": "security",
                     "event_id": 1100,
                     "sysmon_provider": false,
-                    "security_auditing_provider": true
+                    "security_auditing_provider": false
                 },
                 "channel": "Security",
                 "provider": "Microsoft-Windows-Eventlog",
@@ -311295,7 +311296,7 @@
                     "channel": "security",
                     "event_id": 1100,
                     "sysmon_provider": false,
-                    "security_auditing_provider": true
+                    "security_auditing_provider": false
                 },
                 "channel": "Security",
                 "provider": "Microsoft-Windows-Eventlog",
@@ -344549,7 +344550,7 @@
                     "channel": "security",
                     "event_id": 1100,
                     "sysmon_provider": false,
-                    "security_auditing_provider": true
+                    "security_auditing_provider": false
                 },
                 "channel": "Security",
                 "provider": "Microsoft-Windows-Eventlog",
@@ -369783,7 +369784,7 @@
                     "channel": "security",
                     "event_id": 1100,
                     "sysmon_provider": false,
-                    "security_auditing_provider": true
+                    "security_auditing_provider": false
                 },
                 "channel": "Security",
                 "provider": "Microsoft-Windows-Eventlog",
@@ -427591,7 +427592,7 @@
                     "channel": "security",
                     "event_id": 1100,
                     "sysmon_provider": false,
-                    "security_auditing_provider": true
+                    "security_auditing_provider": false
                 },
                 "channel": "Security",
                 "provider": "Microsoft-Windows-Eventlog",
@@ -453309,7 +453310,7 @@
                     "channel": "security",
                     "event_id": 1100,
                     "sysmon_provider": false,
-                    "security_auditing_provider": true
+                    "security_auditing_provider": false
                 },
                 "channel": "Security",
                 "provider": "Microsoft-Windows-Eventlog",
@@ -486525,7 +486526,7 @@
                     "channel": "security",
                     "event_id": 1100,
                     "sysmon_provider": false,
-                    "security_auditing_provider": true
+                    "security_auditing_provider": false
                 },
                 "channel": "Security",
                 "provider": "Microsoft-Windows-Eventlog",

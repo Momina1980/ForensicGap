@@ -71,6 +71,50 @@ def validate_document(document, schema):
     print("JSON schema validation: PASSED")
 
 
+def verify_case(case_name, case_root):
+    case_root = Path(case_root).resolve()
+
+    inventory = (
+        case_root / "Evidence_SHA256_Inventory.csv"
+    )
+
+    if not inventory.is_file():
+
+        return {
+            "case_name": case_name,
+            "inventory": str(inventory),
+            "status": "INVENTORY_MISSING",
+            "files": [],
+            "total_files": 0,
+            "verified_files": 0,
+            "failed_files": 0
+        }
+
+    results = verify_inventory(case_root)
+
+    verified = sum(
+        result["status"] == "VERIFIED"
+        for result in results
+    )
+
+    if len(results) == 0:
+        status = "EMPTY"
+    elif verified == len(results):
+        status = "VERIFIED"
+    else:
+        status = "FAILED"
+
+    return {
+        "case_name": case_name,
+        "inventory": str(inventory),
+        "status": status,
+        "files": results,
+        "total_files": len(results),
+        "verified_files": verified,
+        "failed_files": len(results) - verified
+    }
+
+
 def main():
 
     print("=" * 65)
@@ -91,50 +135,21 @@ def main():
         print(f"\nCase: {case_name}")
         print("-" * 65)
 
-        inventory = (
-            case_root / "Evidence_SHA256_Inventory.csv"
-        )
+        result = verify_case(case_name, case_root)
 
-        if not inventory.is_file():
+        all_results[case_name] = result
 
-            print(
-                "[SKIP] Inventory not found:",
-                inventory
-            )
-
-            all_results[case_name] = {
-                "inventory": str(inventory),
-                "status": "INVENTORY_MISSING",
-                "files": []
-            }
-
-            continue
-
-        results = verify_inventory(case_root)
-
-        all_results[case_name] = {
-            "inventory": str(inventory),
-            "status": "CHECKED",
-            "files": results
-        }
-
-        for result in results:
+        for file_result in result["files"]:
 
             print(
-                f"[{result['status']}] "
-                f"{result['file']}"
+                f"[{file_result['status']}] "
+                f"{file_result['file']}"
             )
 
-        verified = sum(
-            result["status"] == "VERIFIED"
-            for result in results
-        )
-
-        print(f"\nTotal files: {len(results)}")
-        print(f"Verified: {verified}")
-        print(
-            f"Failed: {len(results) - verified}"
-        )
+        print(f"\nTotal files: {result['total_files']}")
+        print(f"Verified: {result['verified_files']}")
+        print(f"Failed: {result['failed_files']}")
+        print(f"Case status: {result['status']}")
 
     for case_name, evidence_file in EVIDENCE_FILES.items():
 

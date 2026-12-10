@@ -158,6 +158,9 @@ def build_limitations(
         "Case 2 exports are tool-generated CSV/JSON "
         "artifacts; native EVTX, registry hives, Prefetch, "
         "and Amcache files were not parsed directly.",
+        "Raw native Prefetch .pf files and Amcache.hve are "
+        "staged but not parsed; only PECmd/AmcacheParser "
+        "CSV exports are parsed.",
         "Browser history, hosts file, scheduled-task, "
         "service, sample-identity export, and Autopsy/FTK "
         "export were not available; these are collection "

@@ -1,7 +1,7 @@
 {
     "module": "module_2_endpoint",
     "schema_version": "1.0.0",
-    "generated_utc": "2026-12-10T16:18:40.918286Z",
+    "generated_utc": "2026-12-10T19:34:40.093210Z",
     "cases": {
         "custom": {
             "case_id": "FG_CUSTOM_001",
@@ -553,6 +553,7 @@
                 "sample_identity_verification: unverified_reference_hash",
                 "Timestamps are source-utc-assumed; the collection did not declare a timezone, so the UTC basis must be confirmed before publishing a timeline.",
                 "Case 2 exports are tool-generated CSV/JSON artifacts; native EVTX, registry hives, Prefetch, and Amcache files were not parsed directly.",
+                "Raw native Prefetch .pf files and Amcache.hve are staged but not parsed; only PECmd/AmcacheParser CSV exports are parsed.",
                 "Browser history, hosts file, scheduled-task, service, sample-identity export, and Autopsy/FTK export were not available; these are collection gaps, not evidence of absence.",
                 "The output retains both repeated Amcache and RECmd export rows across source files.",
                 "Event count is 6148 normalized rows; grouping repeated export records gives 5965 distinct artifact observations.",
@@ -592,6 +593,6 @@
             "PECmd": [],
             "Registry Explorer / RECmd": []
         },
-        "limitation_count": 34
+        "limitation_count": 35
     }
 }

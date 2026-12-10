@@ -129,18 +129,30 @@ def event_source(row):
     return provider, channel
 
 
-def provider_is_sysmon(provider, channel):
+def provider_channel_match(provider, channel, provider_expectations, channel_expectations):
     return (
-        "sysmon" in provider
-        or "microsoft-windows-sysmon" in provider
-        or "sysmon" in channel
+        provider is not None
+        and channel is not None
+        and provider.casefold() in provider_expectations
+        and channel.casefold() in channel_expectations
+    )
+
+
+def provider_is_sysmon(provider, channel):
+    return provider_channel_match(
+        provider,
+        channel,
+        {"microsoft-windows-sysmon"},
+        {"microsoft-windows-sysmon/operational"},
     )
 
 
 def provider_is_security_auditing(provider, channel):
-    return (
-        "microsoft-windows-security-auditing" in provider
-        or channel == "security"
+    return provider_channel_match(
+        provider,
+        channel,
+        {"microsoft-windows-security-auditing"},
+        {"security"},
     )
 
 

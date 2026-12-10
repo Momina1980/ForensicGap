@@ -422,6 +422,7 @@
                 "hash_algorithm": "SHA-256",
                 "hash_match": true,
                 "raw_line": "Before SHA256: 80151fb56e133496399f8fef696d17fee1c9248d001514c8d745a630cd970f20",
+                "ambiguous_candidates": [],
                 "relative_time_basis": "unknown"
             },
             "feature_ids": [
@@ -470,6 +471,7 @@
                 "hash_algorithm": "SHA-256",
                 "hash_match": true,
                 "raw_line": "After SHA256: b7e206c40110b3fb5fc35a6d4c35ba99f8299fbd1012cea31b8278ed1d76365e",
+                "ambiguous_candidates": [],
                 "relative_time_basis": "unknown"
             },
             "feature_ids": [
@@ -518,6 +520,7 @@
                 "hash_algorithm": "SHA-256",
                 "hash_match": true,
                 "raw_line": "Archive SHA256: 45a0ad7e2155ac5bf41d01737de13f9e3bbf95f98fe0a64ce302fa3046e1ce07",
+                "ambiguous_candidates": [],
                 "relative_time_basis": "unknown"
             },
             "feature_ids": [

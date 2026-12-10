@@ -100,6 +100,143 @@ class TestEvtxClassification(unittest.TestCase):
             )
         )
 
+    def test_sysmon_provider_wrong_channel_is_system(self):
+        self.assertEqual(
+            self.classify(
+                1,
+                "Microsoft-Windows-Sysmon",
+                "System"
+            ),
+            (
+                "system",
+                "evtx_event_observed",
+                "direct_event"
+            )
+        )
+
+    def test_sysmon_channel_wrong_provider_is_system(self):
+        self.assertEqual(
+            self.classify(
+                1,
+                "Microsoft-Windows-Kernel-General",
+                "Microsoft-Windows-Sysmon/Operational"
+            ),
+            (
+                "system",
+                "evtx_event_observed",
+                "direct_event"
+            )
+        )
+
+    def test_security_provider_wrong_channel_is_system(self):
+        self.assertEqual(
+            self.classify(
+                4688,
+                "Microsoft-Windows-Security-Auditing",
+                "System"
+            ),
+            (
+                "system",
+                "evtx_event_observed",
+                "direct_event"
+            )
+        )
+
+    def test_security_channel_wrong_provider_is_system(self):
+        self.assertEqual(
+            self.classify(
+                4688,
+                "Microsoft-Windows-Kernel-General",
+                "Security"
+            ),
+            (
+                "system",
+                "evtx_event_observed",
+                "direct_event"
+            )
+        )
+
+    def test_sysmon_event_id_three_wrong_channel_is_system(self):
+        self.assertEqual(
+            self.classify(
+                3,
+                "Microsoft-Windows-Sysmon",
+                "Security"
+            ),
+            (
+                "system",
+                "evtx_event_observed",
+                "direct_event"
+            )
+        )
+
+    def test_security_event_id_4688_sysmon_channel_is_system(self):
+        self.assertEqual(
+            self.classify(
+                4688,
+                "Microsoft-Windows-Sysmon",
+                "Microsoft-Windows-Sysmon/Operational"
+            ),
+            (
+                "system",
+                "evtx_event_observed",
+                "direct_event"
+            )
+        )
+
+    def test_missing_provider_or_channel_is_system(self):
+        self.assertEqual(
+            self.classify(
+                1,
+                "Microsoft-Windows-Sysmon",
+                ""
+            ),
+            (
+                "system",
+                "evtx_event_observed",
+                "direct_event"
+            )
+        )
+
+        self.assertEqual(
+            self.classify(
+                1,
+                "",
+                "Microsoft-Windows-Sysmon/Operational"
+            ),
+            (
+                "system",
+                "evtx_event_observed",
+                "direct_event"
+            )
+        )
+
+        self.assertEqual(
+            self.classify(
+                4688,
+                "Microsoft-Windows-Security-Auditing",
+                ""
+            ),
+            (
+                "system",
+                "evtx_event_observed",
+                "direct_event"
+            )
+        )
+
+        self.assertEqual(
+            self.classify(
+                4688,
+                "",
+                "Security"
+            ),
+            (
+                "system",
+                "evtx_event_observed",
+                "direct_event"
+            )
+        )
+
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)

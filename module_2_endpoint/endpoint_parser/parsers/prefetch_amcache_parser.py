@@ -473,6 +473,9 @@ def parse_shimcache_file(
 
 
 def parse_file(file_path, case_root, analysis_id, tool_version):
+    if file_path.suffix.casefold() != ".csv":
+        return []
+
     prefetch = parse_prefetch_file(
         file_path, case_root, analysis_id, tool_version
     )
@@ -499,7 +502,10 @@ def parse_all(case_root, analysis_id=ANALYSIS_ID):
 
     for relative in SOURCE_DIRECTORIES:
         files.extend(
-            common.list_files(case_root / relative)
+            common.list_files(
+                case_root / relative,
+                patterns=("*.csv",)
+            )
         )
 
     events = []

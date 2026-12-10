@@ -380,20 +380,33 @@ def resolve_manifest_entry(case_root, raw_path, context):
             label
         )
 
-    resolved = resolve_manifest_path(case_root, raw_path)
+    resolution = resolve_manifest_path_details(case_root, raw_path)
+
+    resolved = resolution["resolved_path"]
+
+    entry_status = resolution["status"]
+
+    if entry_status == "resolved":
+        entry_status = "resolved_path"
+    elif entry_status == "unmatched":
+        entry_status = "unresolved_path"
 
     return (
         resolved,
-        "resolved_path" if resolved else "unresolved_path",
+        entry_status,
         None
     )
 
 
-def resolve_manifest_path(case_root, raw_path):
+def resolve_manifest_path_details(case_root, raw_path):
     text = common.clean(raw_path)
 
     if text is None:
-        return None
+        return {
+            "resolved_path": None,
+            "status": "unmatched",
+            "candidates": []
+        }
 
     text = text.strip('"').replace("/", "\\")
 
@@ -401,8 +414,12 @@ def resolve_manifest_path(case_root, raw_path):
 
     direct = (root / text).resolve()
 
+    direct_candidates = []
+
     if direct.is_relative_to(root) and direct.is_file():
-        return direct
+        direct_candidates.append(direct)
+
+    suffix_candidates = []
 
     parts = PureWindowsPath(text).parts
 
@@ -415,9 +432,25 @@ def resolve_manifest_path(case_root, raw_path):
             continue
 
         if resolved.is_relative_to(root) and resolved.is_file():
-            return resolved
+            suffix_candidates.append(resolved)
+
+    prefix_candidates = sorted(set(direct_candidates + suffix_candidates))
 
     name = PureWindowsPath(text).name
+
+    if prefix_candidates:
+        if len(prefix_candidates) == 1:
+            return {
+                "resolved_path": prefix_candidates[0],
+                "status": "resolved",
+                "candidates": []
+            }
+
+        return {
+            "resolved_path": None,
+            "status": "ambiguous_match",
+            "candidates": [str(path) for path in prefix_candidates]
+        }
 
     matches = [
         path.resolve()
@@ -425,18 +458,33 @@ def resolve_manifest_path(case_root, raw_path):
         if path.is_file()
     ]
 
-    if not matches:
-        return None
+    unique_matches = sorted(set(matches))
 
-    normalized = text.casefold()
+    if not unique_matches:
+        return {
+            "resolved_path": None,
+            "status": "unmatched",
+            "candidates": []
+        }
 
-    for match in matches:
-        match_text = str(match).casefold().replace("/", "\\")
+    if len(unique_matches) == 1:
+        return {
+            "resolved_path": unique_matches[0],
+            "status": "resolved",
+            "candidates": []
+        }
 
-        if match_text.endswith(normalized):
-            return match
+    return {
+        "resolved_path": None,
+        "status": "ambiguous_match",
+        "candidates": [str(path) for path in unique_matches]
+    }
 
-    return matches[0]
+
+def resolve_manifest_path(case_root, raw_path):
+    return resolve_manifest_path_details(
+        case_root, raw_path
+    )["resolved_path"]
 
 
 def base_details(path, case_root, kind, features):
@@ -630,6 +678,10 @@ def parse_integrity_file(
             else None
         )
 
+        resolution = resolve_manifest_path_details(
+            case_root, entry["path"]
+        )
+
         entry_details = dict(details)
 
         entry_details.update({
@@ -645,7 +697,12 @@ def parse_integrity_file(
                 and actual_sha256
                 == entry["recorded_sha256"]
             ),
-            "raw_line": entry["raw_line"]
+            "raw_line": entry["raw_line"],
+            "ambiguous_candidates": (
+                resolution["candidates"]
+                if resolution_status == "ambiguous_match"
+                else []
+            )
         })
 
         events.append(common.make_event(

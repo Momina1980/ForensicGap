@@ -376,6 +376,9 @@ def parse_file(file_path, case_root, analysis_id, tool_version):
             file_path, case_root, analysis_id, tool_version
         )
 
+    if file_path.suffix.casefold() == ".hiv":
+        return []
+
     fieldnames, records = common.read_csv_records(file_path)
 
     if not looks_like_registry(fieldnames):

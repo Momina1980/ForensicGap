@@ -1,7 +1,8 @@
 {
     "custom": {
+        "case_name": "custom",
         "inventory": "D:\\ForensicGap_Work\\ForensicGap\\module_2_endpoint\\cases\\custom\\Evidence_SHA256_Inventory.csv",
-        "status": "CHECKED",
+        "status": "VERIFIED",
         "files": [
             {
                 "file": "raw/evtx/Application.evtx",
@@ -129,11 +130,15 @@
                 "actual_sha256": "62f270474f0641021d5fc2aabc747ec1cc2a11fb3a2251c95e6d4f231a3ffe47",
                 "status": "VERIFIED"
             }
-        ]
+        ],
+        "total_files": 21,
+        "verified_files": 21,
+        "failed_files": 0
     },
     "sysinternals": {
+        "case_name": "sysinternals",
         "inventory": "D:\\ForensicGap_Work\\ForensicGap\\module_2_endpoint\\cases\\sysinternals\\Evidence_SHA256_Inventory.csv",
-        "status": "CHECKED",
+        "status": "VERIFIED",
         "files": [
             {
                 "file": "raw/evtx/Application.evtx",
@@ -219,6 +224,9 @@
                 "actual_sha256": "077b8e5c30fb9e2e5759bde9d27cad26ffb2f39991d179b25faeca320457c888",
                 "status": "VERIFIED"
             }
-        ]
+        ],
+        "total_files": 14,
+        "verified_files": 14,
+        "failed_files": 0
     }
 }
