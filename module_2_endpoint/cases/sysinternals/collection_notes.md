@@ -50,10 +50,15 @@ SHA-256 inventory covers the raw artifacts; the global
 ## Current parsed result
 
 - Output: `output/sysinternals_endpoint_evidence.json`
-- Event count: **6,148**
+- Normalized event count: **6,148 observations**
+- Grouped/distinct artifact count: **5,965**
 - Schema validation: **PASSED**
-- Categories: 5,653 system, 197 process, 195 registry, 91 filesystem, 12 network
+- Categories: 5,841 system, 157 process, 150 registry
 - Feature IDs are intentionally empty for Case 2.
+
+The 6,148 normalized rows retain repeated Amcache and RECmd export observations.
+The summary separately reports 5,965 grouped/distinct artifact observations so
+the repeated exports are not mistaken for unique activity.
 
 Main parsed sources include `exports/evtx/evtx_export.csv`, the two RECmd batch
 outputs, the two Amcache unassociated-file-entry outputs, and
@@ -64,9 +69,12 @@ outputs, the two Amcache unassociated-file-entry outputs, and
 - Reference sample SHA-256:
   `72e6d1728a546c2f3ee32c063ed09fa6ba8c46ac33b0dd2e354087c1ad26ef48`
 - Status: `unverified_reference_hash`
-- No sample-identity export or independent in-image hash verification was
-  available in this run. The reference hash is retained and verification is
-  still pending.
+- Verification basis: `unverified_reference`
+- Amcache SHA-1:
+  `fa1002b02fc5551e075ec44bb4ff9cc13d563dcf`
+- The Amcache SHA-1 matches the reference sample SHA-1 in both Amcache export
+  runs. This supports identity but is not an independent in-image SHA-256
+  verification, so the SHA-256 remains unverified.
 
 ## Limitations and parser/path gaps
 
@@ -79,14 +87,17 @@ outputs, the two Amcache unassociated-file-entry outputs, and
 - Native EVTX, registry hives, Prefetch files, and `Amcache.hve` are staged, but
   the current parsers consume the CSV exports rather than the native binaries.
 - Two Amcache export runs and two RECmd export runs are present and both are
-  parsed. The current pipeline does not deduplicate across export runs, so
-  repeated observations may be present.
+  parsed. The output preserves the repeated rows; the summary groups them to
+  5,965 distinct observations.
 - `exports/prefetch/prefetch_export_Timeline.csv` is not parsed; the pipeline
   uses `prefetch_export.csv`.
 - The registry parser consumes the RECmd batch output. The per-hive CSVs and
   BamDam/UserAssist/RunMRU/LastVisitedPidlMRU tables are not separately mapped.
-- No browser history, hosts file, scheduled task, service, or sample-identity
-  export was available.
-- No Autopsy/FTK export is staged for the Case 2 exports parser.
+- Missing telemetry: browser history, hosts file, scheduled tasks, services,
+  Autopsy/FTK export, and sample-identity export were not available for Case 2.
+  These gaps mean the activity is not represented in the parsed output; they are
+  not evidence that the activity did not occur.
+- Timestamps are treated as `source-utc-assumed` because no timezone declaration
+  is present; no offset is applied and no timestamp is fabricated.
 - Feature IDs are intentionally empty; published findings remain hypotheses
   until independently recovered from the image.

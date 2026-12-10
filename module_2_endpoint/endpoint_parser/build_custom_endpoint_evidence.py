@@ -322,7 +322,18 @@ def build_limitations(
         "Missing artifacts are reported as collection "
         "gaps, not as evidence of absence.",
         "Feature IDs are candidate associations, not "
-        "verified behavior."
+        "verified behavior.",
+        "Native EVTX logs and .hiv registry hives were "
+        "staged but were not parsed; only CSV, JSON, and "
+        ".reg exports are supported.",
+        "Procmon, MFT/USN, Prefetch/Amcache, browser, "
+        "memory, and persistence telemetry were not "
+        "present for this Case 1 collection.",
+        "Recovered files and registry snapshots establish "
+        "presence or state only; read, write, rename, and "
+        "delete claims require operation telemetry.",
+        "Case 1 summary timestamp and process ID are "
+        "program-reported metadata from Experiment_Summary.json."
     ]
 
     limitations.extend(
@@ -525,6 +536,11 @@ def main():
         "source_files": analysis_source_files(
             CASE_ROOT, events
         ),
+        "normalized_row_count": len(events),
+        "grouped_artifact_count": (
+            common.grouped_event_count(events)
+        ),
+        "identity_evidence": identity,
         "limitations": limitations
     }
 

@@ -44,10 +44,27 @@ ARTIFACTS = {
     "AI_Decision_Provenance.txt": {
         "kind": "ai_decision_provenance",
         "features": ["F25"]
+    },
+    "Operation_BlueTrace.txt": {
+        "kind": "recovered_file_artifact",
+        "features": ["F04", "F06"]
+    },
+    "BlueTrace_Archived.txt": {
+        "kind": "recovered_file_artifact",
+        "features": ["F08"]
+    },
+    "Project_Nebula_Report.txt": {
+        "kind": "recovered_file_artifact",
+        "features": ["F18"]
+    },
+    "Nebula_Evidence_Archive.txt.gz": {
+        "kind": "recovered_file_artifact",
+        "features": ["F18"]
     }
 }
 
 TIMESTAMP_KEYS = [
+    "summary_timestamp_utc",
     "timestamp_utc",
     "started_utc",
     "completed_utc",
@@ -242,6 +259,136 @@ def extract_hash_entries(text):
     return entries
 
 
+def manifest_label(raw_path):
+    text = common.clean(raw_path)
+
+    if text is None or any(
+        separator in text for separator in ["\\", "/", ":"]
+    ):
+        return None
+
+    normalized = re.sub(
+        r"\b(?:sha[-\s]?256|sha256|hash)\b",
+        "",
+        text,
+        flags=re.IGNORECASE
+    )
+
+    normalized = re.sub(
+        r"\s+", " ", normalized
+    ).strip(" .:-_").casefold()
+
+    if normalized in {"before", "after", "archive"}:
+        return normalized
+
+    return None
+
+
+def manifest_file_context(text):
+    context = {}
+
+    pattern = re.compile(
+        r"^\s*(?P<label>Before|After|Archive)\s+file\s*:"
+        r"\s*(?P<path>.+?)\s*$",
+        re.IGNORECASE
+    )
+
+    for line in text.splitlines():
+        match = pattern.match(line)
+
+        if not match:
+            continue
+
+        context[match.group("label").casefold()] = common.clean(
+            match.group("path")
+        )
+
+    return context
+
+
+def archive_candidates(case_root):
+    root = Path(case_root).resolve()
+
+    archive_suffixes = {
+        ".gz", ".zip", ".7z", ".rar", ".tar",
+        ".tgz", ".bz2", ".xz"
+    }
+
+    candidates = [
+        path.resolve()
+        for path in root.rglob("*")
+        if path.is_file()
+        and path.suffix.casefold() in archive_suffixes
+    ]
+
+    if len(candidates) == 1:
+        return candidates
+
+    named = [
+        path for path in candidates
+        if "archive" in path.name.casefold()
+    ]
+
+    if len(named) == 1:
+        return named
+
+    return candidates
+
+
+def resolve_manifest_label(case_root, label, context):
+    target = context.get(label)
+
+    if target:
+        resolved = resolve_manifest_path(case_root, target)
+
+        if resolved is not None:
+            return resolved
+
+    defaults = {
+        "before": "Integrity_Before.txt",
+        "after": "Integrity_After.txt"
+    }
+
+    if label in defaults:
+        resolved = resolve_manifest_path(
+            case_root, defaults[label]
+        )
+
+        if resolved is not None:
+            return resolved
+
+    if label == "archive":
+        candidates = archive_candidates(case_root)
+
+        if len(candidates) == 1:
+            return candidates[0]
+
+    return None
+
+
+def resolve_manifest_entry(case_root, raw_path, context):
+    label = manifest_label(raw_path)
+
+    if label is not None:
+        resolved = resolve_manifest_label(
+            case_root, label, context
+        )
+
+        return (
+            resolved,
+            "resolved_label" if resolved else "unresolved_label",
+            label
+        )
+
+    resolved = resolve_manifest_path(case_root, raw_path)
+
+    return (
+        resolved,
+        "resolved_path" if resolved else "unresolved_path",
+        None
+    )
+
+
 def resolve_manifest_path(case_root, raw_path):
     text = common.clean(raw_path)
 
@@ -330,6 +477,9 @@ def parse_experiment_json(
     except (OSError, ValueError) as error:
         parse_error = str(error)
 
+    program_summary_timestamp = None
+    program_process_id = None
+
     if data is not None:
         run_id = find_run_id(data)
         relative_time_ms = find_relative_ms(data)
@@ -342,6 +492,14 @@ def parse_experiment_json(
                 and "utc" in timestamp_key.casefold()
             )
         )
+
+        if isinstance(data, dict):
+            program_summary_timestamp = common.clean(
+                data.get("summary_timestamp_utc")
+            )
+            program_process_id = common.to_int(
+                data.get("process_id")
+            )
 
         tool_version = (
             common.clean(
@@ -363,6 +521,18 @@ def parse_experiment_json(
                 if timestamp_value
                 else "unknown"
             ),
+            "program_reported_summary_timestamp_utc": (
+                program_summary_timestamp
+            ),
+            "program_reported_process_id": (
+                program_process_id
+            ),
+            "program_reported_fields": {
+                "summary_timestamp_utc": (
+                    program_summary_timestamp
+                ),
+                "process_id": program_process_id
+            },
             "content": data
         })
     else:
@@ -389,7 +559,7 @@ def parse_experiment_json(
         timestamp_utc=timestamp_utc,
         relative_time_ms=relative_time_ms,
         process_name=TOOL,
-        process_id=None,
+        process_id=program_process_id,
         parent_process_id=None,
         feature_ids=features
     )]
@@ -404,6 +574,8 @@ def parse_integrity_file(
     text = common.safe_read_text(path)
 
     entries = extract_hash_entries(text)
+
+    context = manifest_file_context(text)
 
     details = base_details(
         path, case_root, kind, features
@@ -440,12 +612,20 @@ def parse_integrity_file(
     events = []
 
     for index, entry in enumerate(entries, start=1):
-        resolved = resolve_manifest_path(
-            case_root, entry["path"]
+        resolved, resolution_status, label = (
+            resolve_manifest_entry(
+                case_root, entry["path"], context
+            )
         )
 
         actual_sha256 = (
             calculate_sha256(resolved)
+            if resolved
+            else None
+        )
+
+        resolved_path = (
+            common.source_relative(case_root, resolved)
             if resolved
             else None
         )
@@ -456,13 +636,9 @@ def parse_integrity_file(
             "recorded_sha256": entry["recorded_sha256"],
             "actual_sha256": actual_sha256,
             "path_exists": resolved is not None,
-            "resolved_path": (
-                common.source_relative(
-                    case_root, resolved
-                )
-                if resolved
-                else None
-            ),
+            "resolution_status": resolution_status,
+            "manifest_label": label,
+            "resolved_path": resolved_path,
             "hash_algorithm": "SHA-256",
             "hash_match": (
                 actual_sha256 is not None
@@ -477,7 +653,7 @@ def parse_integrity_file(
             analysis_id=analysis_id,
             category="integrity",
             action="integrity_manifest_entry_observed",
-            target=entry["path"],
+            target=resolved_path or entry["path"],
             observation_type="artifact_metadata",
             source_file=source_file,
             source_locator=f"line {entry['line_number']}",
@@ -620,6 +796,45 @@ def parse_artifact(path, case_root, analysis_id, default_tool_version):
             features,
             default_tool_version
         )
+
+    if kind == "recovered_file_artifact":
+        source_file = common.source_relative(case_root, path)
+        details = base_details(path, case_root, kind, features)
+        details.update({
+            "tool_version": default_tool_version,
+            "artifact_scope": "recovered_artifact_metadata",
+            "artifact_name": path.name,
+            "artifact_path": source_file,
+            "artifact_sha256": details["file_sha256"],
+            "operation_claim": "presence_or_state_only",
+            "claims_not_supported": [
+                "read",
+                "write",
+                "rename",
+                "delete"
+            ],
+            "claim_limitation": (
+                "Presence and file state are directly observed; "
+                "operations on the file require operation telemetry."
+            )
+        })
+        return [common.make_event(
+            event_id="C1ART-0001",
+            analysis_id=analysis_id,
+            category="filesystem",
+            action="recovered_file_artifact_observed",
+            target=source_file,
+            observation_type="artifact_metadata",
+            source_file=source_file,
+            source_locator="file",
+            details=details,
+            timestamp_utc=None,
+            relative_time_ms=None,
+            process_name=None,
+            process_id=None,
+            parent_process_id=None,
+            feature_ids=features
+        )]
 
     return parse_ai_file(
         path,

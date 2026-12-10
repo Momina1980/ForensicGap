@@ -459,13 +459,28 @@ def build_custom_case(case_root):
         {
             "run_id": "FG_Run_123_1234",
             "status": "completed",
-            "elapsed_ms": 7000
+            "elapsed_ms": 7000,
+            "summary_timestamp_utc": "2026-01-02T15:04:08Z",
+            "process_id": 5551
         }
     )
 
     artifact = experiment_root / "Operation_BlueTrace.txt"
     write_text(artifact, "test")
-    artifact_hash = sha256_file(artifact)
+
+    write_text(
+        experiment_root / "BlueTrace_Archived.txt",
+        "archived"
+    )
+    write_text(
+        experiment_root / "Project_Nebula_Report.txt",
+        "nebula"
+    )
+    archive = (
+        experiment_root / "Nebula_Evidence_Archive.txt.gz"
+    )
+    write_text(archive, "nebula archive")
+    archive_hash = sha256_file(archive)
 
     write_text(
         experiment_root / "Integrity_Before.txt",
@@ -473,11 +488,25 @@ def build_custom_case(case_root):
     )
     write_text(
         experiment_root / "Integrity_After.txt",
-        f"{artifact_hash}  Operation_BlueTrace.txt\n"
+        "Changed\n"
+    )
+    before_hash = sha256_file(
+        experiment_root / "Integrity_Before.txt"
+    )
+    after_hash = sha256_file(
+        experiment_root / "Integrity_After.txt"
     )
     write_text(
         experiment_root / "Integrity_Manifest.txt",
-        f"{artifact_hash}  Operation_BlueTrace.txt\n"
+        (
+            "Before file: Integrity_Before.txt\n"
+            f"Before SHA256: {before_hash}\n"
+            "\n"
+            "After file: Integrity_After.txt\n"
+            f"After SHA256: {after_hash}\n"
+            "\n"
+            f"Archive SHA256: {archive_hash}\n"
+        )
     )
     write_text(
         experiment_root / "AI_Generated_Analysis.txt",

@@ -38,6 +38,14 @@ def looks_like_amcache(fieldnames):
     ):
         return True
 
+    if (
+        "applicationname" in headers
+        and "programid" in headers
+        and "fullpath" in headers
+        and "sha1" in headers
+    ):
+        return True
+
     return bool(
         "amcache" in headers
         and (

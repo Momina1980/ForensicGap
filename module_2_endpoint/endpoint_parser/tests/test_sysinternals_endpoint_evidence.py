@@ -421,6 +421,30 @@ class TestSysinternalsEndpointEvidence(unittest.TestCase):
             for result in results
         ))
 
+    def test_15_count_basis_and_amcache_sha1(self):
+        analysis = self.document["analyses"][0]
+
+        self.assertEqual(
+            analysis["normalized_row_count"],
+            len(self.events)
+        )
+        self.assertLessEqual(
+            analysis["grouped_artifact_count"],
+            analysis["normalized_row_count"]
+        )
+        self.assertEqual(
+            analysis["time_basis"],
+            "source-utc-assumed"
+        )
+
+        evidence = analysis["sample_identity_evidence"]
+
+        self.assertTrue(evidence["sha1_matches_reference"])
+        self.assertEqual(
+            evidence["amcache_sha1"],
+            support.SYS_SHA1
+        )
+
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)

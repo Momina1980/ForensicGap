@@ -1,7 +1,7 @@
 {
     "module": "module_2_endpoint",
     "schema_version": "1.0.0",
-    "generated_utc": "2026-12-09T19:42:08.958752Z",
+    "generated_utc": "2026-12-10T16:18:40.918286Z",
     "cases": {
         "custom": {
             "case_id": "FG_CUSTOM_001",
@@ -14,18 +14,28 @@
                 "size_bytes": 3552225
             },
             "analysis_count": 1,
-            "event_count": 15,
+            "event_count": 19,
+            "normalized_row_count": 19,
+            "grouped_artifact_count": 19,
+            "count_basis": {
+                "normalized_observations": 19,
+                "grouped_distinct_artifacts": 19
+            },
+            "time_basis": null,
+            "identity_evidence": null,
             "category_counts": {
                 "ai_simulation": 3,
+                "filesystem": 4,
                 "integrity": 5,
                 "other": 2,
                 "registry": 5
             },
             "observation_type_counts": {
-                "artifact_metadata": 15
+                "artifact_metadata": 19
             },
             "source_files": [
                 "Evidence_SHA256_Inventory.csv",
+                "collection_notes.md",
                 "raw/filesystem/experiments/FG_Run_1796841894113513700_5940/Experiment_Profile.json",
                 "raw/filesystem/experiments/FG_Run_1796841894113513700_5940/Experiment_Summary.json",
                 "raw/filesystem/experiments/FG_Run_1796841894113513700_5940/FG_ArtifactVault/Advanced_Evidence/AI_Decision_Provenance.txt",
@@ -34,6 +44,10 @@
                 "raw/filesystem/experiments/FG_Run_1796841894113513700_5940/FG_ArtifactVault/Advanced_Evidence/Integrity_After.txt",
                 "raw/filesystem/experiments/FG_Run_1796841894113513700_5940/FG_ArtifactVault/Advanced_Evidence/Integrity_Before.txt",
                 "raw/filesystem/experiments/FG_Run_1796841894113513700_5940/FG_ArtifactVault/Advanced_Evidence/Integrity_Manifest.txt",
+                "raw/filesystem/experiments/FG_Run_1796841894113513700_5940/FG_ArtifactVault/Advanced_Evidence/Nebula_Evidence_Archive.txt.gz",
+                "raw/filesystem/experiments/FG_Run_1796841894113513700_5940/FG_ArtifactVault/Advanced_Evidence/Project_Nebula_Report.txt",
+                "raw/filesystem/experiments/FG_Run_1796841894113513700_5940/FG_ArtifactVault/BlueTrace_Archived.txt",
+                "raw/filesystem/experiments/FG_Run_1796841894113513700_5940/FG_ArtifactVault/Operation_BlueTrace.txt",
                 "raw/registry/HKCU_Run.reg",
                 "raw/registry/HKLM_Run.reg"
             ],
@@ -253,7 +267,8 @@
                 "status": "approved_reference_hash",
                 "source": null,
                 "sha256": "d7b75e23eae7a78c0141ad179b79ff2eca28b0ca750f1abf5cb1ed06314d7f8a",
-                "reference_sha256": "d7b75e23eae7a78c0141ad179b79ff2eca28b0ca750f1abf5cb1ed06314d7f8a"
+                "reference_sha256": "d7b75e23eae7a78c0141ad179b79ff2eca28b0ca750f1abf5cb1ed06314d7f8a",
+                "verification_basis": "approved_reference"
             },
             "tools": {
                 "ForensicGap_Test.exe": [
@@ -265,6 +280,10 @@
                 "Endpoint observations derive from exported forensic artifacts; live telemetry was not assumed available.",
                 "Missing artifacts are reported as collection gaps, not as evidence of absence.",
                 "Feature IDs are candidate associations, not verified behavior.",
+                "Native EVTX logs and .hiv registry hives were staged but were not parsed; only CSV, JSON, and .reg exports are supported.",
+                "Procmon, MFT/USN, Prefetch/Amcache, browser, memory, and persistence telemetry were not present for this Case 1 collection.",
+                "Recovered files and registry snapshots establish presence or state only; read, write, rename, and delete claims require operation telemetry.",
+                "Case 1 summary timestamp and process ID are program-reported metadata from Experiment_Summary.json.",
                 "No parsed Procmon observations were available.",
                 "No parsed Sysmon/Security EVTX observations were available.",
                 "No parsed MFT/USN observations were available.",
@@ -288,18 +307,36 @@
             },
             "analysis_count": 1,
             "event_count": 6148,
+            "normalized_row_count": 6148,
+            "grouped_artifact_count": 5965,
+            "count_basis": {
+                "normalized_observations": 6148,
+                "grouped_distinct_artifacts": 5965
+            },
+            "time_basis": "source-utc-assumed",
+            "identity_evidence": {
+                "amcache_sha1": "fa1002b02fc5551e075ec44bb4ff9cc13d563dcf",
+                "reference_sha1": "fa1002b02fc5551e075ec44bb4ff9cc13d563dcf",
+                "sha1_matches_reference": true,
+                "matched_record_count": 2,
+                "source_files": [
+                    "exports/amcache/20261208202543_Amcache_UnassociatedFileEntries.csv",
+                    "exports/amcache/20261208203317_Amcache_UnassociatedFileEntries.csv"
+                ],
+                "limitation": "Amcache SHA-1 supports the reference identity assessment but is not an independent in-image SHA-256 verification."
+            },
             "category_counts": {
-                "filesystem": 91,
-                "network": 12,
-                "process": 197,
-                "registry": 195,
-                "system": 5653
+                "process": 157,
+                "registry": 150,
+                "system": 5841
             },
             "observation_type_counts": {
                 "artifact_metadata": 222,
                 "direct_event": 5926
             },
             "source_files": [
+                "Evidence_SHA256_Inventory.csv",
+                "collection_notes.md",
                 "exports/amcache/20261208202543_Amcache_UnassociatedFileEntries.csv",
                 "exports/amcache/20261208203317_Amcache_UnassociatedFileEntries.csv",
                 "exports/evtx/evtx_export.csv",
@@ -496,11 +533,12 @@
                 "status": "unverified_reference_hash",
                 "source": null,
                 "sha256": "72e6d1728a546c2f3ee32c063ed09fa6ba8c46ac33b0dd2e354087c1ad26ef48",
-                "reference_sha256": "72e6d1728a546c2f3ee32c063ed09fa6ba8c46ac33b0dd2e354087c1ad26ef48"
+                "reference_sha256": "72e6d1728a546c2f3ee32c063ed09fa6ba8c46ac33b0dd2e354087c1ad26ef48",
+                "verification_basis": "unverified_reference"
             },
             "tools": {
+                "AmcacheParser": [],
                 "EvtxECmd": [],
-                "MFTECmd": [],
                 "PECmd": [],
                 "Registry Explorer / RECmd": []
             },
@@ -513,9 +551,16 @@
                 "Feature IDs are intentionally empty for Case 2.",
                 "No controlled ground truth is available for Case 2.",
                 "sample_identity_verification: unverified_reference_hash",
+                "Timestamps are source-utc-assumed; the collection did not declare a timezone, so the UTC basis must be confirmed before publishing a timeline.",
+                "Case 2 exports are tool-generated CSV/JSON artifacts; native EVTX, registry hives, Prefetch, and Amcache files were not parsed directly.",
+                "Browser history, hosts file, scheduled-task, service, sample-identity export, and Autopsy/FTK export were not available; these are collection gaps, not evidence of absence.",
+                "The output retains both repeated Amcache and RECmd export rows across source files.",
+                "Event count is 6148 normalized rows; grouping repeated export records gives 5965 distinct artifact observations.",
+                "No parsed MFT/USN observations were available.",
                 "No parsed Autopsy/FTK export observations were available.",
                 "No parsed Scheduled task/service export observations were available.",
-                "Reference SHA-256 retained; in-image hash verification is pending."
+                "Reference SHA-256 retained; in-image hash verification is pending.",
+                "Amcache SHA-1 fa1002b02fc5551e075ec44bb4ff9cc13d563dcf matches the reference sample SHA-1; this supports identity but is not an in-image SHA-256 verification."
             ]
         }
     },
@@ -526,7 +571,9 @@
             "sysinternals"
         ],
         "cases_missing": [],
-        "total_event_count": 6163,
+        "total_event_count": 6167,
+        "total_normalized_row_count": 6167,
+        "total_grouped_artifact_count": 5984,
         "total_analysis_count": 2,
         "integrity_statuses": {
             "custom": "VERIFIED",
@@ -537,14 +584,14 @@
             "sysinternals": "unverified_reference_hash"
         },
         "tools": {
+            "AmcacheParser": [],
             "EvtxECmd": [],
             "ForensicGap_Test.exe": [
                 "1.7.0"
             ],
-            "MFTECmd": [],
             "PECmd": [],
             "Registry Explorer / RECmd": []
         },
-        "limitation_count": 23
+        "limitation_count": 34
     }
 }

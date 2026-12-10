@@ -16,6 +16,13 @@ def looks_like_mft(fieldnames):
     headers = common.header_set(fieldnames)
 
     if (
+        "applicationname" in headers
+        and "sha1" in headers
+        and "fullpath" in headers
+    ):
+        return False
+
+    if (
         "updatereasons" in headers
         or "usnrecordtype" in headers
         or "usn" in headers

@@ -388,6 +388,117 @@ class TestCustomEndpointEvidence(unittest.TestCase):
 
         self.assertEqual(gaps, [])
 
+    def test_13_recovered_case1_artifacts(self):
+        recovered = [
+            event for event in self.events
+            if event["action"]
+            == "recovered_file_artifact_observed"
+        ]
+
+        self.assertEqual(len(recovered), 4)
+
+        names = {
+            event["details"]["artifact_name"]
+            for event in recovered
+        }
+
+        self.assertEqual(
+            names,
+            {
+                "Operation_BlueTrace.txt",
+                "BlueTrace_Archived.txt",
+                "Project_Nebula_Report.txt",
+                "Nebula_Evidence_Archive.txt.gz"
+            }
+        )
+
+        for event in recovered:
+            details = event["details"]
+
+            self.assertTrue(details["file_sha256"])
+            self.assertEqual(
+                details["artifact_sha256"],
+                details["file_sha256"]
+            )
+            self.assertEqual(
+                details["operation_claim"],
+                "presence_or_state_only"
+            )
+            self.assertTrue(details["artifact_path"])
+
+    def test_14_manifest_labels_resolve_and_match(self):
+        integrity_events = [
+            event for event in self.events
+            if event["action"]
+            == "integrity_manifest_entry_observed"
+        ]
+
+        labels = {
+            event["details"]["manifest_label"]
+            for event in integrity_events
+        }
+
+        self.assertEqual(
+            labels, {"before", "after", "archive"}
+        )
+
+        for event in integrity_events:
+            details = event["details"]
+
+            self.assertEqual(
+                details["resolution_status"],
+                "resolved_label"
+            )
+            self.assertTrue(details["path_exists"])
+            self.assertTrue(details["hash_match"])
+            self.assertTrue(details["resolved_path"])
+
+    def test_15_summary_program_metadata(self):
+        summaries = [
+            event for event in self.events
+            if event["action"]
+            == "experiment_summary_recovered"
+        ]
+
+        self.assertEqual(len(summaries), 1)
+
+        summary = summaries[0]
+
+        self.assertEqual(summary["process_id"], 5551)
+        self.assertEqual(
+            summary["timestamp_utc"],
+            "2026-01-02T15:04:08Z"
+        )
+        self.assertEqual(
+            summary["details"][
+                "program_reported_process_id"
+            ],
+            5551
+        )
+        self.assertEqual(
+            summary["details"][
+                "program_reported_summary_timestamp_utc"
+            ],
+            "2026-01-02T15:04:08Z"
+        )
+
+    def test_16_identity_basis(self):
+        identity = self.document["analyses"][0][
+            "identity_evidence"
+        ]
+
+        self.assertEqual(
+            identity["status"], "approved_reference_hash"
+        )
+        self.assertEqual(
+            identity["verification_basis"],
+            "approved_reference"
+        )
+        self.assertEqual(
+            identity["sha256"],
+            support.CUSTOM_SHA256
+        )
+
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)

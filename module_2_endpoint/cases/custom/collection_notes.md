@@ -39,8 +39,9 @@ separate reference file and is not merged into endpoint events.
   `2026-12-09T18:44:54Z`; this timestamp is parsed into the event.
 - `Experiment_Summary.json` contains the real values
   `summary_timestamp_utc = 2026-12-09T18:46:01.921Z` and `process_id = 5940`.
-  The current artifact parser does not map these fields to event timestamps or
-  process IDs, so they remain `null` rather than being guessed.
+  These are mapped to the summary event timestamp and process ID as
+  program-reported metadata; the original values are also retained in event
+  details.
 - `.reg` values contain no timestamps; their event timestamps remain `null`.
 - Native EVTX files were not parsed, so no timestamps or PIDs were inferred from
   them.
@@ -48,39 +49,41 @@ separate reference file and is not merged into endpoint events.
 ## Current parsed result
 
 - Output: `output/custom_endpoint_evidence.json`
-- Event count: **15**
+- Event count: **19**
 - Analysis run ID: `FG_Run_1796841894113513700_5940`
 - Schema validation: **PASSED**
-- Categories: 5 registry, 5 integrity, 3 AI simulation, 2 other
-- Feature candidates observed: `F03`, `F15`, `F21`, `F24`, `F25`
+- Categories: 5 registry, 5 integrity, 4 filesystem, 3 AI simulation, 2 other
+- Feature candidates observed: `F03`, `F04`, `F06`, `F08`, `F15`, `F18`,
+  `F21`, `F24`, `F25`
 
-Recognized Case 1 artifacts produced 10 events. The `.reg` exports produced 5
-registry-value events.
+The four recovered file artifacts are emitted as filesystem records with
+`operation_claim = presence_or_state_only`. The integrity manifest labels resolve
+to `Integrity_Before.txt`, `Integrity_After.txt`, and
+`Nebula_Evidence_Archive.txt.gz`; all three hashes match the staged files.
 
 ## Sample identity status
 
-- Reference sample SHA-256:
+- Approved reference SHA-256:
   `d7b75e23eae7a78c0141ad179b79ff2eca28b0ca750f1abf5cb1ed06314d7f8a`
 - Status: `approved_reference_hash`
-- No sample-identity export or independent in-VM executable hash was available,
-  so the status is not `verified_in_vm_hash`.
+- Verification basis: `approved_reference`
+- The approved SHA-256 is the verified hash supplied for `ForensicGap_Test.exe`.
+  No separate in-VM sample-identity export is staged, so the status is not
+  `verified_in_vm_hash`.
 
 ## Limitations and parser/path gaps
 
-- `raw/procmon/` and the source `filesystem/` export are empty: no Procmon,
-  MFT/USN, or Prefetch/Amcache observations.
-- Native `.evtx` files are staged, but `evtx_parser` reads only CSV/JSON/JSONL.
-  EvtxECmd/Hayabusa CSV exports or binary EVTX support are required.
-- Native `.hiv` hives are staged, but `registry_parser` reads only `.reg`/CSV.
-  No hive events were parsed.
+- Missing telemetry: Procmon, MFT/USN, Prefetch/Amcache, browser history, memory,
+  scheduled tasks, services, and a sample-identity export were not available for
+  Case 1. These gaps mean the activity is not represented in the parsed output;
+  they are not evidence that the activity did not occur.
+- Native `.evtx` files are staged but were not parsed. `evtx_parser` reads
+  EvtxECmd/Hayabusa CSV/JSON exports, not binary EVTX.
+- Native `.hiv` hives are staged but were not parsed. `registry_parser` reads
+  `.reg`/CSV exports, not registry hive binaries.
+- `raw/procmon/` is empty, and no MFT/USN or Prefetch/Amcache export is staged.
 - The duplicate `registry/` export folder contained zero-byte hive files and
   duplicated `.reg` files; `reg/` was used as the source.
-- `FG_ArtifactVault/Operation_BlueTrace.txt`, `BlueTrace_Archived.txt`,
-  `Project_Nebula_Report.txt`, and `Nebula_Evidence_Archive.txt.gz` are present
-  but are not listed in `case1_artifacts_parser.ARTIFACTS`, so they were not
-  emitted as events.
-- Integrity manifest lines are label/hash pairs without file paths. Three
-  manifest entries were emitted with `path_exists = false` and label targets.
-- No browser history, memory marker, scheduled task, service, or sample identity
-  artifacts were exported.
+- Recovered files and registry snapshots establish presence or state only.
+  Read, write, rename, and delete claims require operation telemetry.
 - Feature IDs are candidate associations, not verified behavior.

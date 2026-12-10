@@ -241,6 +241,26 @@ def case_summary(case_name):
         "sample": sample,
         "analysis_count": len(analyses),
         "event_count": len(events),
+        "normalized_row_count": len(events),
+        "grouped_artifact_count": (
+            common.grouped_event_count(events)
+        ),
+        "count_basis": {
+            "normalized_observations": len(events),
+            "grouped_distinct_artifacts": (
+                common.grouped_event_count(events)
+            )
+        },
+        "time_basis": (
+            analyses[0].get("time_basis")
+            if analyses
+            else None
+        ),
+        "identity_evidence": (
+            analyses[0].get("sample_identity_evidence")
+            if analyses
+            else None
+        ),
         "category_counts": dict(
             sorted(category_counts.items())
         ),
@@ -268,6 +288,11 @@ def build_overall(cases):
 
     total_analyses = sum(
         case["analysis_count"] for case in cases.values()
+    )
+
+    total_grouped = sum(
+        case["grouped_artifact_count"]
+        for case in cases.values()
     )
 
     built_cases = [
@@ -324,6 +349,8 @@ def build_overall(cases):
             set(cases) - set(built_cases)
         ),
         "total_event_count": total_events,
+        "total_normalized_row_count": total_events,
+        "total_grouped_artifact_count": total_grouped,
         "total_analysis_count": total_analyses,
         "integrity_statuses": integrity_statuses,
         "identity_verification_statuses": (
@@ -372,6 +399,7 @@ def main():
         print(
             f"{name}: {case['status']} | "
             f"events={case['event_count']} | "
+            f"grouped={case['grouped_artifact_count']} | "
             f"integrity={case['integrity']['status']} | "
             f"identity={case['identity_verification']['status']}"
         )
@@ -381,6 +409,10 @@ def main():
     print(
         "Total events:",
         document["overall"]["total_event_count"]
+    )
+    print(
+        "Total grouped artifacts:",
+        document["overall"]["total_grouped_artifact_count"]
     )
 
     print("\nFinal output:")

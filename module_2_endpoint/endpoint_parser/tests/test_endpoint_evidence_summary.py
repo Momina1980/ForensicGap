@@ -108,6 +108,19 @@ class TestSummaryReadyForHandover(unittest.TestCase):
 
             self.assertGreater(case["event_count"], 0)
 
+            self.assertEqual(
+                case["count_basis"][
+                    "normalized_observations"
+                ],
+                case["event_count"]
+            )
+            self.assertLessEqual(
+                case["count_basis"][
+                    "grouped_distinct_artifacts"
+                ],
+                case["event_count"]
+            )
+
             self.assertTrue(case["source_files"])
 
             self.assertTrue(case["category_counts"])

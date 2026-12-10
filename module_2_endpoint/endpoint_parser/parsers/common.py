@@ -423,6 +423,79 @@ def normalize_text(value):
     )
 
 
+def event_group_key(event):
+    details = event.get("details") or {}
+
+    normalized_target = (
+        details.get("normalized_target")
+        or normalize_text(event.get("target"))
+    )
+
+    return (
+        event.get("category"),
+        event.get("action"),
+        normalized_target,
+        event.get("timestamp_utc"),
+        event.get("process_name"),
+        event.get("process_id"),
+        clean(details.get("sha1")),
+        clean(details.get("sha256")),
+        clean(details.get("program_id")),
+        clean(details.get("key_path")),
+        clean(details.get("value_name")),
+        clean(details.get("recorded_sha256"))
+    )
+
+
+def grouped_event_count(events):
+    return len({
+        event_group_key(event)
+        for event in events
+    })
+
+
+def amcache_identity_evidence(events):
+    matches = []
+
+    for event in events:
+        details = event.get("details") or {}
+
+        if event.get("action") != "amcache_entry_observed":
+            continue
+
+        sha1 = clean(details.get("sha1"))
+
+        if (
+            sha1 is None
+            or sha1.casefold() != SYS_SHA1.casefold()
+        ):
+            continue
+
+        matches.append({
+            "source_file": event.get("source_file"),
+            "name": clean(details.get("name")),
+            "path": clean(details.get("full_path")),
+            "sha1": sha1
+        })
+
+    return {
+        "amcache_sha1": SYS_SHA1 if matches else None,
+        "reference_sha1": SYS_SHA1,
+        "sha1_matches_reference": bool(matches),
+        "matched_record_count": len(matches),
+        "source_files": sorted({
+            match["source_file"]
+            for match in matches
+            if match["source_file"]
+        }),
+        "limitation": (
+            "Amcache SHA-1 supports the reference identity "
+            "assessment but is not an independent in-image "
+            "SHA-256 verification."
+        )
+    }
+
+
 def extract_run_id(value):
     match = re.search(
         r"FG_Run_\d+_\d+",
@@ -725,7 +798,8 @@ def sample_identity_status(case_name, case_root):
                 "status": verified_status,
                 "source": result["source"],
                 "sha256": result["sha256"],
-                "reference_sha256": reference_sha256
+                "reference_sha256": reference_sha256,
+                "verification_basis": "verified_metadata"
             }
 
     if isinstance(metadata_identity, str):
@@ -749,7 +823,8 @@ def sample_identity_status(case_name, case_root):
                     "status": verified_status,
                     "source": "collection_metadata.json",
                     "sha256": metadata_sha256,
-                    "reference_sha256": reference_sha256
+                    "reference_sha256": reference_sha256,
+                    "verification_basis": "verified_metadata"
                 }
 
     patterns = [
@@ -788,14 +863,20 @@ def sample_identity_status(case_name, case_root):
                     "status": verified_status,
                     "source": relative,
                     "sha256": result["sha256"],
-                    "reference_sha256": reference_sha256
+                    "reference_sha256": reference_sha256,
+                    "verification_basis": "verified_identity_export"
                 }
 
     return {
         "status": default_status,
         "source": None,
         "sha256": reference_sha256,
-        "reference_sha256": reference_sha256
+        "reference_sha256": reference_sha256,
+        "verification_basis": (
+            "approved_reference"
+            if case_name == "custom"
+            else "unverified_reference"
+        )
     }
 
 

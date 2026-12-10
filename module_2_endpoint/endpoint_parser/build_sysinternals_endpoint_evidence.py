@@ -133,8 +133,10 @@ def missing_evidence_notes(parser_events):
 
 
 def build_limitations(
-    parser_events, identity
+    parser_events, identity, events
 ):
+    grouped_count = common.grouped_event_count(events)
+
     limitations = [
         "Challenge 7 image was analyzed read-only and "
         "was never booted.",
@@ -149,7 +151,24 @@ def build_limitations(
         "No controlled ground truth is available for "
         "Case 2.",
         "sample_identity_verification: "
-        + identity["status"]
+        + identity["status"],
+        "Timestamps are source-utc-assumed; the collection "
+        "did not declare a timezone, so the UTC basis must "
+        "be confirmed before publishing a timeline.",
+        "Case 2 exports are tool-generated CSV/JSON "
+        "artifacts; native EVTX, registry hives, Prefetch, "
+        "and Amcache files were not parsed directly.",
+        "Browser history, hosts file, scheduled-task, "
+        "service, sample-identity export, and Autopsy/FTK "
+        "export were not available; these are collection "
+        "gaps, not evidence of absence.",
+        "The output retains both repeated Amcache and "
+        "RECmd export rows across source files.",
+        (
+            f"Event count is {len(events)} normalized rows; "
+            f"grouping repeated export records gives "
+            f"{grouped_count} distinct artifact observations."
+        )
     ]
 
     limitations.extend(
@@ -160,6 +179,19 @@ def build_limitations(
         limitations.append(
             "Reference SHA-256 retained; in-image hash "
             "verification is pending."
+        )
+
+    amcache_identity = common.amcache_identity_evidence(
+        parser_events.get("prefetch_amcache", [])
+    )
+
+    if amcache_identity["sha1_matches_reference"]:
+        limitations.append(
+            "Amcache SHA-1 "
+            + amcache_identity["amcache_sha1"]
+            + " matches the reference sample SHA-1; this "
+            "supports identity but is not an in-image "
+            "SHA-256 verification."
         )
 
     return limitations
@@ -321,6 +353,10 @@ def main():
     }:
         network_configuration = "unknown"
 
+    amcache_identity = common.amcache_identity_evidence(
+        parser_events.get("prefetch_amcache", [])
+    )
+
     analysis = {
         "analysis_id": ANALYSIS_ID,
         "platform": "windows_endpoint",
@@ -333,8 +369,15 @@ def main():
         "source_files": analysis_source_files(
             CASE_ROOT, events
         ),
+        "normalized_row_count": len(events),
+        "grouped_artifact_count": (
+            common.grouped_event_count(events)
+        ),
+        "time_basis": "source-utc-assumed",
+        "identity_evidence": identity,
+        "sample_identity_evidence": amcache_identity,
         "limitations": build_limitations(
-            parser_events, identity
+            parser_events, identity, events
         )
     }
 
@@ -364,6 +407,10 @@ def main():
     print("Analysis ID:", ANALYSIS_ID)
     print("Sample identity:", identity["status"])
     print("Total observations:", len(events))
+    print(
+        "Grouped observations:",
+        common.grouped_event_count(events)
+    )
 
     for source, records in parser_events.items():
         print(f"{source}: {len(records)}")

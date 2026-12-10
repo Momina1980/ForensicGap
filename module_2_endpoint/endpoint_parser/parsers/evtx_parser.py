@@ -1,4 +1,3 @@
-
 import json
 import re
 from pathlib import PureWindowsPath
@@ -118,6 +117,33 @@ def row_value(row, aliases, payload_names=None):
     return value
 
 
+def event_source(row):
+    provider = (
+        row_value(row, ["Provider", "ProviderName"]) or ""
+    ).casefold()
+
+    channel = (
+        row_value(row, ["Channel", "ChannelName", "LogName"]) or ""
+    ).casefold()
+
+    return provider, channel
+
+
+def provider_is_sysmon(provider, channel):
+    return (
+        "sysmon" in provider
+        or "microsoft-windows-sysmon" in provider
+        or "sysmon" in channel
+    )
+
+
+def provider_is_security_auditing(provider, channel):
+    return (
+        "microsoft-windows-security-auditing" in provider
+        or channel == "security"
+    )
+
+
 def classify_event(event_id, row, export_type):
     rule_title = row_value(
         row,
@@ -132,58 +158,57 @@ def classify_event(event_id, row, export_type):
             "direct_event"
         )
 
-    if event_id in {1, 4688}:
+    provider, channel = event_source(row)
+
+    if provider_is_sysmon(provider, channel):
+        if event_id == 1:
+            return "process", "process_created", "direct_event"
+        if event_id == 5:
+            return "process", "process_terminated", "direct_event"
+        if event_id == 8:
+            return "process", "thread_created", "direct_event"
+        if event_id == 3:
+            return (
+                "network",
+                "network_connection_observed",
+                "direct_event"
+            )
+        if event_id == 22:
+            return "network", "dns_query_observed", "direct_event"
+        if event_id in {11, 15}:
+            return "filesystem", "file_created", "direct_event"
+        if event_id in {23, 26}:
+            return "filesystem", "file_deleted", "direct_event"
+        if event_id == 2:
+            return (
+                "filesystem",
+                "file_creation_time_changed",
+                "direct_event"
+            )
+        if event_id == 12:
+            return (
+                "registry",
+                "registry_key_created_or_deleted",
+                "direct_event"
+            )
+        if event_id == 13:
+            return (
+                "registry",
+                "registry_value_written",
+                "direct_event"
+            )
+        if event_id == 14:
+            return (
+                "registry",
+                "registry_key_renamed",
+                "direct_event"
+            )
+
+    if (
+        provider_is_security_auditing(provider, channel)
+        and event_id == 4688
+    ):
         return "process", "process_created", "direct_event"
-
-    if event_id == 5:
-        return "process", "process_terminated", "direct_event"
-
-    if event_id == 8:
-        return "process", "thread_created", "direct_event"
-
-    if event_id == 3:
-        return (
-            "network",
-            "network_connection_observed",
-            "direct_event"
-        )
-
-    if event_id == 22:
-        return "network", "dns_query_observed", "direct_event"
-
-    if event_id in {11, 15}:
-        return "filesystem", "file_created", "direct_event"
-
-    if event_id in {23, 26}:
-        return "filesystem", "file_deleted", "direct_event"
-
-    if event_id == 2:
-        return (
-            "filesystem",
-            "file_creation_time_changed",
-            "direct_event"
-        )
-
-    if event_id == 12:
-        return (
-            "registry",
-            "registry_key_created_or_deleted",
-            "direct_event"
-        )
-
-    if event_id == 13:
-        return (
-            "registry",
-            "registry_value_written",
-            "direct_event"
-        )
-
-    if event_id == 14:
-        return (
-            "registry",
-            "registry_key_renamed",
-            "direct_event"
-        )
 
     return "system", "evtx_event_observed", "direct_event"
 
@@ -320,10 +345,12 @@ def parse_record(
         row_value(
             row,
             ["ParentProcessId", "ParentProcessID",
-             "ParentPID"],
-            ["ParentProcessId", "ParentPID"]
+             "ParentPID", "Parent PID"],
+            ["ParentProcessId", "Parent PID", "ParentPID"]
         )
     )
+
+    provider, channel = event_source(row)
 
     command_line = row_value(
         row,
@@ -391,6 +418,19 @@ def parse_record(
         "export_type": export_type,
         "event_id": event_id,
         "event_id_raw": event_id_value,
+        "classification_basis": {
+            "provider": provider or None,
+            "channel": channel or None,
+            "event_id": event_id,
+            "sysmon_provider": provider_is_sysmon(
+                provider, channel
+            ),
+            "security_auditing_provider": (
+                provider_is_security_auditing(
+                    provider, channel
+                )
+            )
+        },
         "channel": row_value(row, ["Channel", "ChannelName", "LogName"]),
         "provider": row_value(row, ["Provider", "ProviderName"]),
         "computer": row_value(row, ["Computer", "ComputerName"]),
