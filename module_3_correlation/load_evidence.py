@@ -89,6 +89,11 @@ def endpoint_identity_metadata(case_name, endpoint):
     return {
         "status": identity.get("status") or "undocumented",
         "source": identity.get("source"),
+        "verification_basis": identity.get("verification_basis"),
+        "recorded_sha256": endpoint_hash,
+        "reference_sha256": identity.get("reference_sha256"),
+        "identity_evidence": case.get("identity_evidence"),
+        "time_basis": case.get("time_basis"),
     }
 
 

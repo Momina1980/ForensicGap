@@ -8,6 +8,7 @@ import combine_case1
 import correlate_case2
 import match_files
 from load_evidence import ENDPOINT, load_evidence
+from verdict_rules import endpoint_only_rows, evaluate_registry_write, network_keys, verified_sample_hash
 
 
 def evidence(sha256="a" * 64):
@@ -117,6 +118,85 @@ class CorrelationTests(unittest.TestCase):
             [record["event_id"] for record in groups[0]["export_records"]],
             ["one", "two"],
         )
+
+
+class VerdictRuleTests(unittest.TestCase):
+    sample_hash = "a" * 64
+
+    def registry_write(self, value, **details):
+        return {
+            "event_id": "write-1",
+            "action": "registry_value_written",
+            "observation_type": "direct_event",
+            "details": {
+                "process_sha256": self.sample_hash,
+                "value_data": value,
+                **details,
+            },
+        }
+
+    def test_independent_identity_requires_provenance_and_same_sha256(self):
+        sandbox = evidence()
+        for identity, endpoint, expected in (
+            ({"status": "verified", "source": "image inventory"}, evidence(), self.sample_hash),
+            ({"status": "verified", "source": "image inventory"}, evidence("b" * 64), None),
+            ({"status": "approved_reference_hash", "source": None}, evidence(), None),
+        ):
+            with self.subTest(identity=identity, expected=expected):
+                self.assertEqual(verified_sample_hash(sandbox, endpoint, identity), expected)
+
+    def test_verified_registry_write_requires_attribution_and_value_agreement(self):
+        sandbox = {"details": {"value_data": "example"}}
+        self.assertEqual(
+            evaluate_registry_write(sandbox, [self.registry_write("example")], self.sample_hash)[0],
+            "Verified",
+        )
+        self.assertEqual(
+            evaluate_registry_write(sandbox, [self.registry_write("example")], None)[0],
+            "Unverified",
+        )
+
+    def test_contradiction_requires_a_link_to_the_same_operation(self):
+        sandbox = {"details": {"value_data": "expected", "correlation_id": "operation-1"}}
+        linked = self.registry_write("different", correlation_id="operation-1")
+        unrelated = self.registry_write("different", correlation_id="operation-2")
+        self.assertEqual(
+            evaluate_registry_write(sandbox, [linked], self.sample_hash)[0], "Contradicted"
+        )
+        self.assertEqual(
+            evaluate_registry_write(sandbox, [unrelated], self.sample_hash)[0], "Unverified"
+        )
+
+    def test_registry_snapshot_and_missing_evidence_remain_unverified(self):
+        sandbox = {"details": {"value_data": "example"}}
+        snapshot = {**self.registry_write("example"), "observation_type": "artifact_metadata"}
+        for rows in ([], [snapshot]):
+            self.assertEqual(evaluate_registry_write(sandbox, rows, self.sample_hash)[0], "Unverified")
+
+    def test_network_destinations_and_queries_are_compared_by_kind(self):
+        dns = {"action": "dns_request", "target": "Example.ORG."}
+        connection = {
+            "action": "network_connection_observed",
+            "details": {"destination_hostname": "example.org", "destination_ip": "192.0.2.2"},
+        }
+        self.assertEqual(network_keys(dns), {("dns_query", "example.org")})
+        self.assertEqual(
+            network_keys(connection),
+            {("destination_hostname", "example.org"), ("destination_ip", "192.0.2.2")},
+        )
+        self.assertFalse(network_keys(dns) & network_keys(connection))
+
+    def test_endpoint_only_requires_attribution_and_sandbox_coverage(self):
+        sandbox = [{"action": "dns_request", "target": "first.example"}]
+        endpoint = [{
+            "event_id": "dns-1",
+            "action": "dns_query_observed",
+            "observation_type": "direct_event",
+            "details": {"query_name": "second.example", "process_sha256": self.sample_hash},
+        }]
+        self.assertEqual(endpoint_only_rows(sandbox, endpoint, self.sample_hash)[0]["status"], "Endpoint-only")
+        self.assertEqual(endpoint_only_rows([], endpoint, self.sample_hash), [])
+        self.assertEqual(endpoint_only_rows(sandbox, endpoint, None), [])
 
 
 if __name__ == "__main__":

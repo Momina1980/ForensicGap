@@ -1,0 +1,3 @@
+__pycache__/
+*.pyc
+/module_3_correlation/custom_file_results.json

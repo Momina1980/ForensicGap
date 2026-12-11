@@ -5,6 +5,7 @@ from pathlib import Path
 from load_evidence import ENDPOINT, SANDBOX, endpoint_identity_metadata, load_evidence
 from match_files import compare_files, evidence_reference
 from match_registry import registry_value_id
+from verdict_rules import evaluate_registry_write, verified_sample_hash
 
 
 FOLDER = Path(__file__).resolve().parent
@@ -18,6 +19,7 @@ def main():
     }
     case_id = sandbox["case_id"]
     identity = endpoint_identity_metadata("custom", endpoint)
+    sample_hash = verified_sample_hash(sandbox, endpoint, identity)
 
     endpoint_registry = {}
     for event in endpoint["events"]:
@@ -36,6 +38,7 @@ def main():
         status = "Not evaluated"
         reason = "No matching rule has been implemented for this category."
         candidates = []
+        evidence = []
         if category == "registry":
             status = "Unverified"
             value_id = registry_value_id(event, "registry_key")
@@ -43,18 +46,17 @@ def main():
                 reason = "The exact-value rule requires separate key and value fields."
             else:
                 candidates = endpoint_registry.get(value_id, [])
-                reason = (
-                    "An exact registry value candidate requires verification."
-                    if candidates
-                    else "No exact registry key and value candidate was found."
-                )
+                if candidates:
+                    status, reason, evidence = evaluate_registry_write(event, candidates, sample_hash)
+                else:
+                    reason = "No exact registry key and value candidate was found."
 
         results.append({
             "category": category,
             "sandbox": evidence_reference(event),
             "status": status,
             "reason": reason,
-            "endpoint_evidence": [],
+            "endpoint_evidence": evidence,
             "endpoint_candidates": [evidence_reference(item) for item in candidates],
         })
 
@@ -65,6 +67,9 @@ def main():
                 "A file recovered in a separate endpoint run matched the "
                 "experiment-relative path, supporting artifact presence."
             )
+        elif row["status"] in {"Verified", "Contradicted"}:
+            row["confidence_score"] = 100
+            row["confidence_reason"] = row["reason"]
         elif row["status"] == "Unverified":
             row["confidence_score"] = 0
             row["confidence_reason"] = row["reason"]

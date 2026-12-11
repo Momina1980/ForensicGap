@@ -2,7 +2,12 @@
   "case_id": "FG_CUSTOM_001",
   "endpoint_sample_identity": {
     "status": "approved_reference_hash",
-    "source": null
+    "source": null,
+    "verification_basis": "approved_reference",
+    "recorded_sha256": "d7b75e23eae7a78c0141ad179b79ff2eca28b0ca750f1abf5cb1ed06314d7f8a",
+    "reference_sha256": "d7b75e23eae7a78c0141ad179b79ff2eca28b0ca750f1abf5cb1ed06314d7f8a",
+    "identity_evidence": null,
+    "time_basis": null
   },
   "counts": {
     "Partially verified": 18,

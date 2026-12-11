@@ -3,7 +3,22 @@
   "sample_identity_status": "unverified_reference_hash",
   "endpoint_sample_identity": {
     "status": "unverified_reference_hash",
-    "source": null
+    "source": null,
+    "verification_basis": "unverified_reference",
+    "recorded_sha256": "72e6d1728a546c2f3ee32c063ed09fa6ba8c46ac33b0dd2e354087c1ad26ef48",
+    "reference_sha256": "72e6d1728a546c2f3ee32c063ed09fa6ba8c46ac33b0dd2e354087c1ad26ef48",
+    "identity_evidence": {
+      "amcache_sha1": "fa1002b02fc5551e075ec44bb4ff9cc13d563dcf",
+      "reference_sha1": "fa1002b02fc5551e075ec44bb4ff9cc13d563dcf",
+      "sha1_matches_reference": true,
+      "matched_record_count": 2,
+      "source_files": [
+        "exports/amcache/20261208202543_Amcache_UnassociatedFileEntries.csv",
+        "exports/amcache/20261208203317_Amcache_UnassociatedFileEntries.csv"
+      ],
+      "limitation": "Amcache SHA-1 supports the reference identity assessment but is not an independent in-image SHA-256 verification."
+    },
+    "time_basis": "source-utc-assumed"
   },
   "counts": {
     "Unverified": 20,
@@ -132,8 +147,9 @@
   "network_coverage": {
     "endpoint_network_labeled_rows": 0,
     "endpoint_rows_with_destination_or_query": 0,
-    "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query."
+    "reason": "The endpoint export has no comparable network destination or DNS query fields."
   },
+  "endpoint_only_results": [],
   "results": [
     {
       "category": "filesystem",
@@ -322,7 +338,7 @@
         "source_locator": "Lines 9-17"
       },
       "status": "Not evaluated",
-      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "reason": "The endpoint export has no comparable network destination or DNS query fields.",
       "confidence_score": null,
       "endpoint_evidence": [],
       "endpoint_candidates": []
@@ -338,7 +354,7 @@
         "source_locator": "Lines 18-26"
       },
       "status": "Not evaluated",
-      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "reason": "The endpoint export has no comparable network destination or DNS query fields.",
       "confidence_score": null,
       "endpoint_evidence": [],
       "endpoint_candidates": []
@@ -354,7 +370,7 @@
         "source_locator": "Lines 27-35"
       },
       "status": "Not evaluated",
-      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "reason": "The endpoint export has no comparable network destination or DNS query fields.",
       "confidence_score": null,
       "endpoint_evidence": [],
       "endpoint_candidates": []
@@ -370,7 +386,7 @@
         "source_locator": "Lines 36-44"
       },
       "status": "Not evaluated",
-      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "reason": "The endpoint export has no comparable network destination or DNS query fields.",
       "confidence_score": null,
       "endpoint_evidence": [],
       "endpoint_candidates": []
@@ -386,7 +402,7 @@
         "source_locator": "Lines 45-53"
       },
       "status": "Not evaluated",
-      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "reason": "The endpoint export has no comparable network destination or DNS query fields.",
       "confidence_score": null,
       "endpoint_evidence": [],
       "endpoint_candidates": []
@@ -402,7 +418,7 @@
         "source_locator": "Lines 54-62"
       },
       "status": "Not evaluated",
-      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "reason": "The endpoint export has no comparable network destination or DNS query fields.",
       "confidence_score": null,
       "endpoint_evidence": [],
       "endpoint_candidates": []
@@ -418,7 +434,7 @@
         "source_locator": "Lines 63-71"
       },
       "status": "Not evaluated",
-      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "reason": "The endpoint export has no comparable network destination or DNS query fields.",
       "confidence_score": null,
       "endpoint_evidence": [],
       "endpoint_candidates": []
@@ -434,7 +450,7 @@
         "source_locator": "Lines 72-80"
       },
       "status": "Not evaluated",
-      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "reason": "The endpoint export has no comparable network destination or DNS query fields.",
       "confidence_score": null,
       "endpoint_evidence": [],
       "endpoint_candidates": []
@@ -450,7 +466,7 @@
         "source_locator": "Lines 12-20"
       },
       "status": "Not evaluated",
-      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "reason": "The endpoint export has no comparable network destination or DNS query fields.",
       "confidence_score": null,
       "endpoint_evidence": [],
       "endpoint_candidates": []
@@ -466,7 +482,7 @@
         "source_locator": "Lines 21-27"
       },
       "status": "Not evaluated",
-      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "reason": "The endpoint export has no comparable network destination or DNS query fields.",
       "confidence_score": null,
       "endpoint_evidence": [],
       "endpoint_candidates": []
@@ -482,7 +498,7 @@
         "source_locator": "Lines 28-36"
       },
       "status": "Not evaluated",
-      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "reason": "The endpoint export has no comparable network destination or DNS query fields.",
       "confidence_score": null,
       "endpoint_evidence": [],
       "endpoint_candidates": []
@@ -498,7 +514,7 @@
         "source_locator": "Lines 37-45"
       },
       "status": "Not evaluated",
-      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "reason": "The endpoint export has no comparable network destination or DNS query fields.",
       "confidence_score": null,
       "endpoint_evidence": [],
       "endpoint_candidates": []
@@ -514,7 +530,7 @@
         "source_locator": "Lines 46-55"
       },
       "status": "Not evaluated",
-      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "reason": "The endpoint export has no comparable network destination or DNS query fields.",
       "confidence_score": null,
       "endpoint_evidence": [],
       "endpoint_candidates": []
@@ -530,7 +546,7 @@
         "source_locator": "Lines 56-65"
       },
       "status": "Not evaluated",
-      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "reason": "The endpoint export has no comparable network destination or DNS query fields.",
       "confidence_score": null,
       "endpoint_evidence": [],
       "endpoint_candidates": []
@@ -546,7 +562,7 @@
         "source_locator": "Lines 66-75"
       },
       "status": "Not evaluated",
-      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "reason": "The endpoint export has no comparable network destination or DNS query fields.",
       "confidence_score": null,
       "endpoint_evidence": [],
       "endpoint_candidates": []
@@ -562,7 +578,7 @@
         "source_locator": "Lines 76-85"
       },
       "status": "Not evaluated",
-      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "reason": "The endpoint export has no comparable network destination or DNS query fields.",
       "confidence_score": null,
       "endpoint_evidence": [],
       "endpoint_candidates": []
@@ -578,7 +594,7 @@
         "source_locator": "Lines 86-95"
       },
       "status": "Not evaluated",
-      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "reason": "The endpoint export has no comparable network destination or DNS query fields.",
       "confidence_score": null,
       "endpoint_evidence": [],
       "endpoint_candidates": []
@@ -594,7 +610,7 @@
         "source_locator": "Lines 96-105"
       },
       "status": "Not evaluated",
-      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "reason": "The endpoint export has no comparable network destination or DNS query fields.",
       "confidence_score": null,
       "endpoint_evidence": [],
       "endpoint_candidates": []
@@ -610,7 +626,7 @@
         "source_locator": "Lines 106-115"
       },
       "status": "Not evaluated",
-      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "reason": "The endpoint export has no comparable network destination or DNS query fields.",
       "confidence_score": null,
       "endpoint_evidence": [],
       "endpoint_candidates": []
@@ -626,7 +642,7 @@
         "source_locator": "Lines 116-125"
       },
       "status": "Not evaluated",
-      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "reason": "The endpoint export has no comparable network destination or DNS query fields.",
       "confidence_score": null,
       "endpoint_evidence": [],
       "endpoint_candidates": []
@@ -642,7 +658,7 @@
         "source_locator": "Lines 126-135"
       },
       "status": "Not evaluated",
-      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "reason": "The endpoint export has no comparable network destination or DNS query fields.",
       "confidence_score": null,
       "endpoint_evidence": [],
       "endpoint_candidates": []
@@ -658,7 +674,7 @@
         "source_locator": "Lines 136-145"
       },
       "status": "Not evaluated",
-      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "reason": "The endpoint export has no comparable network destination or DNS query fields.",
       "confidence_score": null,
       "endpoint_evidence": [],
       "endpoint_candidates": []
@@ -674,7 +690,7 @@
         "source_locator": "Lines 146-155"
       },
       "status": "Not evaluated",
-      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "reason": "The endpoint export has no comparable network destination or DNS query fields.",
       "confidence_score": null,
       "endpoint_evidence": [],
       "endpoint_candidates": []
@@ -690,7 +706,7 @@
         "source_locator": "Lines 156-165"
       },
       "status": "Not evaluated",
-      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "reason": "The endpoint export has no comparable network destination or DNS query fields.",
       "confidence_score": null,
       "endpoint_evidence": [],
       "endpoint_candidates": []
@@ -706,7 +722,7 @@
         "source_locator": "Lines 166-175"
       },
       "status": "Not evaluated",
-      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "reason": "The endpoint export has no comparable network destination or DNS query fields.",
       "confidence_score": null,
       "endpoint_evidence": [],
       "endpoint_candidates": []
@@ -722,7 +738,7 @@
         "source_locator": "Lines 176-185"
       },
       "status": "Not evaluated",
-      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "reason": "The endpoint export has no comparable network destination or DNS query fields.",
       "confidence_score": null,
       "endpoint_evidence": [],
       "endpoint_candidates": []
@@ -738,7 +754,7 @@
         "source_locator": "Lines 186-195"
       },
       "status": "Not evaluated",
-      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "reason": "The endpoint export has no comparable network destination or DNS query fields.",
       "confidence_score": null,
       "endpoint_evidence": [],
       "endpoint_candidates": []
@@ -754,7 +770,7 @@
         "source_locator": "Lines 196-202"
       },
       "status": "Not evaluated",
-      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "reason": "The endpoint export has no comparable network destination or DNS query fields.",
       "confidence_score": null,
       "endpoint_evidence": [],
       "endpoint_candidates": []
@@ -770,7 +786,7 @@
         "source_locator": "Lines 203-212"
       },
       "status": "Not evaluated",
-      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "reason": "The endpoint export has no comparable network destination or DNS query fields.",
       "confidence_score": null,
       "endpoint_evidence": [],
       "endpoint_candidates": []
@@ -786,7 +802,7 @@
         "source_locator": "Lines 213-222"
       },
       "status": "Not evaluated",
-      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "reason": "The endpoint export has no comparable network destination or DNS query fields.",
       "confidence_score": null,
       "endpoint_evidence": [],
       "endpoint_candidates": []
@@ -802,7 +818,7 @@
         "source_locator": "Lines 223-232"
       },
       "status": "Not evaluated",
-      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "reason": "The endpoint export has no comparable network destination or DNS query fields.",
       "confidence_score": null,
       "endpoint_evidence": [],
       "endpoint_candidates": []
@@ -818,7 +834,7 @@
         "source_locator": "Lines 233-242"
       },
       "status": "Not evaluated",
-      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "reason": "The endpoint export has no comparable network destination or DNS query fields.",
       "confidence_score": null,
       "endpoint_evidence": [],
       "endpoint_candidates": []
@@ -834,7 +850,7 @@
         "source_locator": "Lines 243-252"
       },
       "status": "Not evaluated",
-      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "reason": "The endpoint export has no comparable network destination or DNS query fields.",
       "confidence_score": null,
       "endpoint_evidence": [],
       "endpoint_candidates": []
@@ -850,7 +866,7 @@
         "source_locator": "Lines 253-262"
       },
       "status": "Not evaluated",
-      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "reason": "The endpoint export has no comparable network destination or DNS query fields.",
       "confidence_score": null,
       "endpoint_evidence": [],
       "endpoint_candidates": []
@@ -866,7 +882,7 @@
         "source_locator": "Lines 263-272"
       },
       "status": "Not evaluated",
-      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "reason": "The endpoint export has no comparable network destination or DNS query fields.",
       "confidence_score": null,
       "endpoint_evidence": [],
       "endpoint_candidates": []
@@ -882,7 +898,7 @@
         "source_locator": "Lines 273-282"
       },
       "status": "Not evaluated",
-      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "reason": "The endpoint export has no comparable network destination or DNS query fields.",
       "confidence_score": null,
       "endpoint_evidence": [],
       "endpoint_candidates": []
@@ -898,7 +914,7 @@
         "source_locator": "Lines 283-292"
       },
       "status": "Not evaluated",
-      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "reason": "The endpoint export has no comparable network destination or DNS query fields.",
       "confidence_score": null,
       "endpoint_evidence": [],
       "endpoint_candidates": []
@@ -914,7 +930,7 @@
         "source_locator": "Lines 293-302"
       },
       "status": "Not evaluated",
-      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "reason": "The endpoint export has no comparable network destination or DNS query fields.",
       "confidence_score": null,
       "endpoint_evidence": [],
       "endpoint_candidates": []
@@ -930,7 +946,7 @@
         "source_locator": "Lines 303-312"
       },
       "status": "Not evaluated",
-      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "reason": "The endpoint export has no comparable network destination or DNS query fields.",
       "confidence_score": null,
       "endpoint_evidence": [],
       "endpoint_candidates": []
@@ -946,7 +962,7 @@
         "source_locator": "Lines 313-322"
       },
       "status": "Not evaluated",
-      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "reason": "The endpoint export has no comparable network destination or DNS query fields.",
       "confidence_score": null,
       "endpoint_evidence": [],
       "endpoint_candidates": []
@@ -962,7 +978,7 @@
         "source_locator": "Lines 323-332"
       },
       "status": "Not evaluated",
-      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "reason": "The endpoint export has no comparable network destination or DNS query fields.",
       "confidence_score": null,
       "endpoint_evidence": [],
       "endpoint_candidates": []
@@ -978,7 +994,7 @@
         "source_locator": "Lines 333-339"
       },
       "status": "Not evaluated",
-      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "reason": "The endpoint export has no comparable network destination or DNS query fields.",
       "confidence_score": null,
       "endpoint_evidence": [],
       "endpoint_candidates": []
@@ -994,7 +1010,7 @@
         "source_locator": "Lines 340-349"
       },
       "status": "Not evaluated",
-      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "reason": "The endpoint export has no comparable network destination or DNS query fields.",
       "confidence_score": null,
       "endpoint_evidence": [],
       "endpoint_candidates": []
@@ -1010,7 +1026,7 @@
         "source_locator": "Lines 350-359"
       },
       "status": "Not evaluated",
-      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "reason": "The endpoint export has no comparable network destination or DNS query fields.",
       "confidence_score": null,
       "endpoint_evidence": [],
       "endpoint_candidates": []
@@ -1026,7 +1042,7 @@
         "source_locator": "Lines 360-369"
       },
       "status": "Not evaluated",
-      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "reason": "The endpoint export has no comparable network destination or DNS query fields.",
       "confidence_score": null,
       "endpoint_evidence": [],
       "endpoint_candidates": []
@@ -1042,7 +1058,7 @@
         "source_locator": "Lines 370-379"
       },
       "status": "Not evaluated",
-      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "reason": "The endpoint export has no comparable network destination or DNS query fields.",
       "confidence_score": null,
       "endpoint_evidence": [],
       "endpoint_candidates": []
@@ -1058,7 +1074,7 @@
         "source_locator": "Lines 380-389"
       },
       "status": "Not evaluated",
-      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "reason": "The endpoint export has no comparable network destination or DNS query fields.",
       "confidence_score": null,
       "endpoint_evidence": [],
       "endpoint_candidates": []
@@ -1074,7 +1090,7 @@
         "source_locator": "Lines 390-399"
       },
       "status": "Not evaluated",
-      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "reason": "The endpoint export has no comparable network destination or DNS query fields.",
       "confidence_score": null,
       "endpoint_evidence": [],
       "endpoint_candidates": []
@@ -1090,7 +1106,7 @@
         "source_locator": "Lines 1-4"
       },
       "status": "Not evaluated",
-      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "reason": "The endpoint export has no comparable network destination or DNS query fields.",
       "confidence_score": null,
       "endpoint_evidence": [],
       "endpoint_candidates": []
@@ -1106,7 +1122,7 @@
         "source_locator": "Lines 5-8"
       },
       "status": "Not evaluated",
-      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "reason": "The endpoint export has no comparable network destination or DNS query fields.",
       "confidence_score": null,
       "endpoint_evidence": [],
       "endpoint_candidates": []
@@ -1122,7 +1138,7 @@
         "source_locator": "Lines 9-12"
       },
       "status": "Not evaluated",
-      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "reason": "The endpoint export has no comparable network destination or DNS query fields.",
       "confidence_score": null,
       "endpoint_evidence": [],
       "endpoint_candidates": []
@@ -1138,7 +1154,7 @@
         "source_locator": "Lines 13-16"
       },
       "status": "Not evaluated",
-      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "reason": "The endpoint export has no comparable network destination or DNS query fields.",
       "confidence_score": null,
       "endpoint_evidence": [],
       "endpoint_candidates": []
@@ -1154,7 +1170,7 @@
         "source_locator": "Lines 17-20"
       },
       "status": "Not evaluated",
-      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "reason": "The endpoint export has no comparable network destination or DNS query fields.",
       "confidence_score": null,
       "endpoint_evidence": [],
       "endpoint_candidates": []
@@ -1170,7 +1186,7 @@
         "source_locator": "Lines 21-24"
       },
       "status": "Not evaluated",
-      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "reason": "The endpoint export has no comparable network destination or DNS query fields.",
       "confidence_score": null,
       "endpoint_evidence": [],
       "endpoint_candidates": []
@@ -1186,7 +1202,7 @@
         "source_locator": "Lines 25-28"
       },
       "status": "Not evaluated",
-      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "reason": "The endpoint export has no comparable network destination or DNS query fields.",
       "confidence_score": null,
       "endpoint_evidence": [],
       "endpoint_candidates": []
@@ -1202,7 +1218,7 @@
         "source_locator": "Lines 29-32"
       },
       "status": "Not evaluated",
-      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "reason": "The endpoint export has no comparable network destination or DNS query fields.",
       "confidence_score": null,
       "endpoint_evidence": [],
       "endpoint_candidates": []
@@ -1218,7 +1234,7 @@
         "source_locator": "Lines 33-36"
       },
       "status": "Not evaluated",
-      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "reason": "The endpoint export has no comparable network destination or DNS query fields.",
       "confidence_score": null,
       "endpoint_evidence": [],
       "endpoint_candidates": []
@@ -1234,7 +1250,7 @@
         "source_locator": "Lines 37-40"
       },
       "status": "Not evaluated",
-      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "reason": "The endpoint export has no comparable network destination or DNS query fields.",
       "confidence_score": null,
       "endpoint_evidence": [],
       "endpoint_candidates": []
@@ -1250,7 +1266,7 @@
         "source_locator": "Lines 41-44"
       },
       "status": "Not evaluated",
-      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "reason": "The endpoint export has no comparable network destination or DNS query fields.",
       "confidence_score": null,
       "endpoint_evidence": [],
       "endpoint_candidates": []
@@ -1266,7 +1282,7 @@
         "source_locator": "Lines 45-48"
       },
       "status": "Not evaluated",
-      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "reason": "The endpoint export has no comparable network destination or DNS query fields.",
       "confidence_score": null,
       "endpoint_evidence": [],
       "endpoint_candidates": []
@@ -1282,7 +1298,7 @@
         "source_locator": "Lines 49-52"
       },
       "status": "Not evaluated",
-      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "reason": "The endpoint export has no comparable network destination or DNS query fields.",
       "confidence_score": null,
       "endpoint_evidence": [],
       "endpoint_candidates": []
@@ -1298,7 +1314,7 @@
         "source_locator": "Lines 53-63"
       },
       "status": "Not evaluated",
-      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "reason": "The endpoint export has no comparable network destination or DNS query fields.",
       "confidence_score": null,
       "endpoint_evidence": [],
       "endpoint_candidates": []
@@ -1314,7 +1330,7 @@
         "source_locator": "Lines 64-67"
       },
       "status": "Not evaluated",
-      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "reason": "The endpoint export has no comparable network destination or DNS query fields.",
       "confidence_score": null,
       "endpoint_evidence": [],
       "endpoint_candidates": []
@@ -1330,7 +1346,7 @@
         "source_locator": "Lines 68-71"
       },
       "status": "Not evaluated",
-      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "reason": "The endpoint export has no comparable network destination or DNS query fields.",
       "confidence_score": null,
       "endpoint_evidence": [],
       "endpoint_candidates": []
@@ -1346,7 +1362,7 @@
         "source_locator": "Lines 72-75"
       },
       "status": "Not evaluated",
-      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "reason": "The endpoint export has no comparable network destination or DNS query fields.",
       "confidence_score": null,
       "endpoint_evidence": [],
       "endpoint_candidates": []
@@ -1362,7 +1378,7 @@
         "source_locator": "Lines 76-79"
       },
       "status": "Not evaluated",
-      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "reason": "The endpoint export has no comparable network destination or DNS query fields.",
       "confidence_score": null,
       "endpoint_evidence": [],
       "endpoint_candidates": []
@@ -1378,7 +1394,7 @@
         "source_locator": "Lines 80-83"
       },
       "status": "Not evaluated",
-      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "reason": "The endpoint export has no comparable network destination or DNS query fields.",
       "confidence_score": null,
       "endpoint_evidence": [],
       "endpoint_candidates": []
@@ -1394,7 +1410,7 @@
         "source_locator": "Lines 84-87"
       },
       "status": "Not evaluated",
-      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "reason": "The endpoint export has no comparable network destination or DNS query fields.",
       "confidence_score": null,
       "endpoint_evidence": [],
       "endpoint_candidates": []
@@ -1410,7 +1426,7 @@
         "source_locator": "Lines 88-91"
       },
       "status": "Not evaluated",
-      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "reason": "The endpoint export has no comparable network destination or DNS query fields.",
       "confidence_score": null,
       "endpoint_evidence": [],
       "endpoint_candidates": []
@@ -1426,7 +1442,7 @@
         "source_locator": "Lines 92-95"
       },
       "status": "Not evaluated",
-      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "reason": "The endpoint export has no comparable network destination or DNS query fields.",
       "confidence_score": null,
       "endpoint_evidence": [],
       "endpoint_candidates": []
@@ -1442,7 +1458,7 @@
         "source_locator": "Lines 96-99"
       },
       "status": "Not evaluated",
-      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "reason": "The endpoint export has no comparable network destination or DNS query fields.",
       "confidence_score": null,
       "endpoint_evidence": [],
       "endpoint_candidates": []
@@ -1458,7 +1474,7 @@
         "source_locator": "Lines 6-11"
       },
       "status": "Not evaluated",
-      "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query.",
+      "reason": "The endpoint export has no comparable network destination or DNS query fields.",
       "confidence_score": null,
       "endpoint_evidence": [],
       "endpoint_candidates": []

@@ -5,7 +5,13 @@ from pathlib import Path
 
 from load_evidence import ROOT, endpoint_identity_metadata, load_evidence
 from match_files import evidence_reference
-from match_registry import registry_value_id  # Step 25: reuse the Case 1 matcher.
+from match_registry import registry_value_id
+from verdict_rules import (
+    endpoint_only_rows,
+    evaluate_registry_write,
+    network_keys,
+    verified_sample_hash,
+)
 
 
 SANDBOX_PATH = (
@@ -97,10 +103,11 @@ def compare_registry(event, endpoint_registry):
     }
     value_id = registry_value_id(sandbox_record, "key_path")
     if value_id is None:
-        return [], "The sandbox record lacks a usable registry key or value name."
+        return [], [], "The sandbox record lacks a usable registry key or value name."
 
+    records = endpoint_registry.get(value_id, [])
     matches = []
-    for endpoint_event in endpoint_registry.get(value_id, []):
+    for endpoint_event in records:
         endpoint_details = endpoint_event.get("details") or {}
         matches.append({
             **evidence_reference(endpoint_event),
@@ -110,12 +117,12 @@ def compare_registry(event, endpoint_registry):
         })
 
     if matches:
-        return matches, (
+        return records, matches, (
             "The registry key and value name match. Review the operation, "
             "value data, and process attribution before verifying the write."
         )
 
-    return [], (
+    return [], [], (
         "No exact key and value name candidate was found among endpoint "
         "registry records with an explicit comparable key and value name."
     )
@@ -174,6 +181,7 @@ def main():
         raise ValueError("The sandbox and endpoint case IDs differ.")
 
     identity = endpoint_identity_metadata("sysinternals", endpoint)
+    sample_hash = verified_sample_hash(sandbox, endpoint, identity)
     candidates, artifact_groups = collect_candidates(endpoint["events"])
 
     # Step 25: index endpoint registry values once by normalized key and value name.
@@ -184,30 +192,21 @@ def main():
             if value_id is not None:
                 endpoint_registry.setdefault(value_id, []).append(event)
 
-        # Step 29: measure coverage in the normalized endpoint export.
-    network_rows = [
-        event for event in endpoint["events"]
-        if event["category"] == "network"
-    ]
-    destination_fields = ("destination_ip", "destination_hostname", "query_name")
-    comparable_network_rows = sum(
-        any(
-            (event.get("details") or {}).get(field)
-            for field in destination_fields
-        )
-        for event in network_rows
+    network_rows = [event for event in endpoint["events"] if event["category"] == "network"]
+    network_index = {}
+    comparable_network_rows = 0
+    for event in network_rows:
+        keys = network_keys(event)
+        if keys:
+            comparable_network_rows += 1
+        for key in keys:
+            network_index.setdefault(key, []).append(event)
+    comparable_types = {field for field, _ in network_index}
+    network_reason = (
+        "The endpoint export has no comparable network destination or DNS query fields."
+        if not network_index else
+        "The endpoint export contains comparable network destination or DNS query fields."
     )
-
-    if comparable_network_rows == 0:
-        network_reason = (
-            "The endpoint export has no network-labeled records with a "
-            "normalized destination IP, destination hostname, or DNS query."
-        )
-    else:
-        network_reason = (
-            "The endpoint export has destination or query fields, but the "
-            "current rules have not compared them."
-        )
 
     endpoint_files = [
         event for event in endpoint["events"]
@@ -231,16 +230,45 @@ def main():
 
         # Step 25: evaluate registry writes before the sample-process rule.
         if event["category"] == "registry" and event.get("action") == "write":
-            registry_candidates, reason = compare_registry(event, endpoint_registry)
+            records, registry_candidates, reason = compare_registry(event, endpoint_registry)
+            status, evidence = "Unverified", []
+            if records:
+                status, reason, evidence = evaluate_registry_write(event, records, sample_hash)
             results.append({
                 "category": "registry",
                 "sandbox": evidence_reference(event),
-                "status": "Unverified",
+                "status": status,
                 "reason": reason,
-                # An exact candidate still needs review before receiving a score.
-                "confidence_score": None if registry_candidates else 0,
-                "endpoint_evidence": [],
+                "confidence_score": 100 if evidence else (None if registry_candidates else 0),
+                "endpoint_evidence": evidence,
                 "endpoint_candidates": registry_candidates,
+            })
+            continue
+
+        if event["category"] == "network":
+            keys = network_keys(event)
+            comparable = any(field in comparable_types for field, _ in keys)
+            matches = {
+                candidate["event_id"]: candidate
+                for key in keys
+                for candidate in network_index.get(key, [])
+            }
+            reason = network_reason
+            if network_index:
+                reason = "The sandbox observation lacks a comparable network identifier."
+                if comparable:
+                    reason = (
+                        "A network identifier matches; process attribution and the operation need review."
+                        if matches else "No comparable endpoint destination or DNS query matched."
+                    )
+            results.append({
+                "category": "network",
+                "sandbox": evidence_reference(event),
+                "status": "Unverified" if comparable else "Not evaluated",
+                "reason": reason,
+                "confidence_score": 0 if comparable and not matches else None,
+                "endpoint_evidence": [],
+                "endpoint_candidates": [evidence_reference(item) for item in matches.values()],
             })
             continue
 
@@ -251,7 +279,6 @@ def main():
 
         # Explain which evidence or comparison is missing for each category.
         unevaluated_reasons = {
-            "network": network_reason,
             "process": (
                 "The sandbox labels this as another process and supplies no "
                 "parent PID. The current rule cannot link it to SysInternals."
@@ -268,7 +295,11 @@ def main():
             "status": "Unverified" if is_sample_process else "Not evaluated",
             "reason": (
                 "Endpoint artifacts were checked by name and source. "
-                "The historical endpoint binary's identity remains unresolved."
+                + (
+                    "Sample identity is supported by documented SHA-256 provenance; "
+                    "these name-based artifacts still require operation verification."
+                    if sample_hash else "The historical endpoint binary's identity remains unresolved."
+                )
                 if is_sample_process
                 else unevaluated_reasons.get(
                     event["category"],
@@ -294,6 +325,9 @@ def main():
             "endpoint_rows_with_destination_or_query": comparable_network_rows,
             "reason": network_reason,
         },
+        "endpoint_only_results": endpoint_only_rows(
+            sandbox["events"], network_rows, sample_hash
+        ),
         "results": results,
     }
 
