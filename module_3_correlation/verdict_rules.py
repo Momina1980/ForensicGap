@@ -5,11 +5,19 @@ from ipaddress import ip_address
 from match_files import evidence_reference
 
 
+VERIFIED_STATUS_BY_CASE = {
+    "FG_CUSTOM_001": "verified_in_vm_hash",
+    "FG_SYSINTERNALS_001": "verified_in_image_hash",
+}
+
+
 def verified_sample_hash(sandbox, endpoint, identity):
     sandbox_hash = sandbox["sample"]["sha256"].lower()
     if (
-        identity["status"] == "verified"
-        and identity["source"]
+        sandbox["case_id"] == endpoint["case_id"]
+        and identity["status"] == VERIFIED_STATUS_BY_CASE.get(sandbox["case_id"])
+        and isinstance(identity["source"], str)
+        and identity["source"].strip()
         and sandbox_hash == endpoint["sample"]["sha256"].lower()
     ):
         return sandbox_hash

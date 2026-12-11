@@ -135,15 +135,29 @@ class VerdictRuleTests(unittest.TestCase):
             },
         }
 
+    def test_case1_accepts_verified_in_vm_hash(self):
+        document = evidence()
+        identity = {"status": "verified_in_vm_hash", "source": "VM inventory"}
+        self.assertEqual(verified_sample_hash(document, document, identity), self.sample_hash)
+
+    def test_case2_accepts_verified_in_image_hash(self):
+        document = {**evidence(), "case_id": "FG_SYSINTERNALS_001"}
+        identity = {"status": "verified_in_image_hash", "source": "image inventory"}
+        self.assertEqual(verified_sample_hash(document, document, identity), self.sample_hash)
+
     def test_independent_identity_requires_provenance_and_same_sha256(self):
         sandbox = evidence()
-        for identity, endpoint, expected in (
-            ({"status": "verified", "source": "image inventory"}, evidence(), self.sample_hash),
-            ({"status": "verified", "source": "image inventory"}, evidence("b" * 64), None),
-            ({"status": "approved_reference_hash", "source": None}, evidence(), None),
+        for status, source, endpoint in (
+            ("verified_in_vm_hash", "VM inventory", evidence("b" * 64)),
+            ("verified_in_vm_hash", None, evidence()),
+            ("verified_in_vm_hash", "   ", evidence()),
+            ("verified_in_image_hash", "image inventory", evidence()),
+            ("approved_reference_hash", "reference inventory", evidence()),
+            ("unverified_reference_hash", "reference inventory", evidence()),
         ):
-            with self.subTest(identity=identity, expected=expected):
-                self.assertEqual(verified_sample_hash(sandbox, endpoint, identity), expected)
+            with self.subTest(status=status, source=source):
+                identity = {"status": status, "source": source}
+                self.assertIsNone(verified_sample_hash(sandbox, endpoint, identity))
 
     def test_verified_registry_write_requires_attribution_and_value_agreement(self):
         sandbox = {"details": {"value_data": "example"}}
