@@ -105,7 +105,7 @@
         {
           "event_id": "EP_SYSINTERNALS_6098",
           "analysis_id": "SYS_ENDPOINT_001",
-          "action": "usn_change_observed",
+          "action": "amcache_entry_observed",
           "target": "c:\\users\\public\\downloads\\sysinternals.exe",
           "source_file": "exports/amcache/20261208202543_Amcache_UnassociatedFileEntries.csv",
           "source_locator": "row 28",
@@ -117,7 +117,7 @@
         {
           "event_id": "EP_SYSINTERNALS_6133",
           "analysis_id": "SYS_ENDPOINT_001",
-          "action": "usn_change_observed",
+          "action": "amcache_entry_observed",
           "target": "c:\\users\\public\\downloads\\sysinternals.exe",
           "source_file": "exports/amcache/20261208203317_Amcache_UnassociatedFileEntries.csv",
           "source_locator": "row 28",
@@ -130,7 +130,7 @@
     }
   ],
   "network_coverage": {
-    "endpoint_network_labeled_rows": 12,
+    "endpoint_network_labeled_rows": 0,
     "endpoint_rows_with_destination_or_query": 0,
     "reason": "The endpoint export has no network-labeled records with a normalized destination IP, destination hostname, or DNS query."
   },
@@ -1553,7 +1553,7 @@
         {
           "event_id": "EP_SYSINTERNALS_6098",
           "analysis_id": "SYS_ENDPOINT_001",
-          "action": "usn_change_observed",
+          "action": "amcache_entry_observed",
           "target": "c:\\users\\public\\downloads\\sysinternals.exe",
           "source_file": "exports/amcache/20261208202543_Amcache_UnassociatedFileEntries.csv",
           "source_locator": "row 28",
@@ -1565,7 +1565,7 @@
         {
           "event_id": "EP_SYSINTERNALS_6133",
           "analysis_id": "SYS_ENDPOINT_001",
-          "action": "usn_change_observed",
+          "action": "amcache_entry_observed",
           "target": "c:\\users\\public\\downloads\\sysinternals.exe",
           "source_file": "exports/amcache/20261208203317_Amcache_UnassociatedFileEntries.csv",
           "source_locator": "row 28",

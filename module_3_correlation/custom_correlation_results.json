@@ -5,11 +5,11 @@
     "source": null
   },
   "counts": {
-    "Partially verified": 12,
-    "Unverified": 64,
+    "Partially verified": 18,
+    "Unverified": 58,
     "Not evaluated": 31
   },
-  "distinct_supporting_endpoint_records": 7,
+  "distinct_supporting_endpoint_records": 11,
   "results": [
     {
       "sandbox": {
@@ -25,7 +25,7 @@
       "reason": "A file was recovered at the same experiment-relative path in the endpoint run. This supports file presence across runs. The modification and the process responsible remain unresolved.",
       "endpoint_evidence": [
         {
-          "event_id": "EP_CUSTOM_0002",
+          "event_id": "EP_CUSTOM_0003",
           "analysis_id": "CUSTOM_ENDPOINT_001",
           "action": "experiment_profile_recovered",
           "target": "raw/filesystem/experiments/FG_Run_1796841894113513700_5940/Experiment_Profile.json",
@@ -47,12 +47,21 @@
         "source_locator": "Modified files record 2"
       },
       "experiment_relative_path": "fg_artifactvault/operation_bluetrace.txt",
-      "status": "Unverified",
-      "reason": "No recovered endpoint file matched the experiment-relative path.",
-      "endpoint_evidence": [],
+      "status": "Partially verified",
+      "reason": "A file was recovered at the same experiment-relative path in the endpoint run. This supports file presence across runs. The modification and the process responsible remain unresolved.",
+      "endpoint_evidence": [
+        {
+          "event_id": "EP_CUSTOM_0014",
+          "analysis_id": "CUSTOM_ENDPOINT_001",
+          "action": "recovered_file_artifact_observed",
+          "target": "raw/filesystem/experiments/FG_Run_1796841894113513700_5940/FG_ArtifactVault/Operation_BlueTrace.txt",
+          "source_file": "raw/filesystem/experiments/FG_Run_1796841894113513700_5940/FG_ArtifactVault/Operation_BlueTrace.txt",
+          "source_locator": "file"
+        }
+      ],
       "category": "filesystem",
-      "confidence_score": 0,
-      "confidence_reason": "No recovered endpoint file matched the experiment-relative path."
+      "confidence_score": 50,
+      "confidence_reason": "A file recovered in a separate endpoint run matched the experiment-relative path, supporting artifact presence."
     },
     {
       "sandbox": {
@@ -81,12 +90,21 @@
         "source_locator": "Modified files record 4"
       },
       "experiment_relative_path": "fg_artifactvault/bluetrace_archived.txt",
-      "status": "Unverified",
-      "reason": "No recovered endpoint file matched the experiment-relative path.",
-      "endpoint_evidence": [],
+      "status": "Partially verified",
+      "reason": "A file was recovered at the same experiment-relative path in the endpoint run. This supports file presence across runs. The modification and the process responsible remain unresolved.",
+      "endpoint_evidence": [
+        {
+          "event_id": "EP_CUSTOM_0013",
+          "analysis_id": "CUSTOM_ENDPOINT_001",
+          "action": "recovered_file_artifact_observed",
+          "target": "raw/filesystem/experiments/FG_Run_1796841894113513700_5940/FG_ArtifactVault/BlueTrace_Archived.txt",
+          "source_file": "raw/filesystem/experiments/FG_Run_1796841894113513700_5940/FG_ArtifactVault/BlueTrace_Archived.txt",
+          "source_locator": "file"
+        }
+      ],
       "category": "filesystem",
-      "confidence_score": 0,
-      "confidence_reason": "No recovered endpoint file matched the experiment-relative path."
+      "confidence_score": 50,
+      "confidence_reason": "A file recovered in a separate endpoint run matched the experiment-relative path, supporting artifact presence."
     },
     {
       "sandbox": {
@@ -141,12 +159,21 @@
         "source_locator": "Modified files record 7"
       },
       "experiment_relative_path": "fg_artifactvault/advanced_evidence/project_nebula_report.txt",
-      "status": "Unverified",
-      "reason": "No recovered endpoint file matched the experiment-relative path.",
-      "endpoint_evidence": [],
+      "status": "Partially verified",
+      "reason": "A file was recovered at the same experiment-relative path in the endpoint run. This supports file presence across runs. The modification and the process responsible remain unresolved.",
+      "endpoint_evidence": [
+        {
+          "event_id": "EP_CUSTOM_0012",
+          "analysis_id": "CUSTOM_ENDPOINT_001",
+          "action": "recovered_file_artifact_observed",
+          "target": "raw/filesystem/experiments/FG_Run_1796841894113513700_5940/FG_ArtifactVault/Advanced_Evidence/Project_Nebula_Report.txt",
+          "source_file": "raw/filesystem/experiments/FG_Run_1796841894113513700_5940/FG_ArtifactVault/Advanced_Evidence/Project_Nebula_Report.txt",
+          "source_locator": "file"
+        }
+      ],
       "category": "filesystem",
-      "confidence_score": 0,
-      "confidence_reason": "No recovered endpoint file matched the experiment-relative path."
+      "confidence_score": 50,
+      "confidence_reason": "A file recovered in a separate endpoint run matched the experiment-relative path, supporting artifact presence."
     },
     {
       "sandbox": {
@@ -262,12 +289,21 @@
         "source_locator": "Modified files record 12"
       },
       "experiment_relative_path": "fg_artifactvault/advanced_evidence/nebula_evidence_archive.txt.gz",
-      "status": "Unverified",
-      "reason": "No recovered endpoint file matched the experiment-relative path.",
-      "endpoint_evidence": [],
+      "status": "Partially verified",
+      "reason": "A file was recovered at the same experiment-relative path in the endpoint run. This supports file presence across runs. The modification and the process responsible remain unresolved.",
+      "endpoint_evidence": [
+        {
+          "event_id": "EP_CUSTOM_0011",
+          "analysis_id": "CUSTOM_ENDPOINT_001",
+          "action": "recovered_file_artifact_observed",
+          "target": "raw/filesystem/experiments/FG_Run_1796841894113513700_5940/FG_ArtifactVault/Advanced_Evidence/Nebula_Evidence_Archive.txt.gz",
+          "source_file": "raw/filesystem/experiments/FG_Run_1796841894113513700_5940/FG_ArtifactVault/Advanced_Evidence/Nebula_Evidence_Archive.txt.gz",
+          "source_locator": "file"
+        }
+      ],
       "category": "filesystem",
-      "confidence_score": 0,
-      "confidence_reason": "No recovered endpoint file matched the experiment-relative path."
+      "confidence_score": 50,
+      "confidence_reason": "A file recovered in a separate endpoint run matched the experiment-relative path, supporting artifact presence."
     },
     {
       "sandbox": {
@@ -300,7 +336,7 @@
       "reason": "A file was recovered at the same experiment-relative path in the endpoint run. This supports file presence across runs. The modification and the process responsible remain unresolved.",
       "endpoint_evidence": [
         {
-          "event_id": "EP_CUSTOM_0003",
+          "event_id": "EP_CUSTOM_0002",
           "analysis_id": "CUSTOM_ENDPOINT_001",
           "action": "experiment_summary_recovered",
           "target": "raw/filesystem/experiments/FG_Run_1796841894113513700_5940/Experiment_Summary.json",
@@ -1108,7 +1144,7 @@
       "reason": "A file was recovered at the same experiment-relative path in the endpoint run. This supports file presence across runs. The modification and the process responsible remain unresolved.",
       "endpoint_evidence": [
         {
-          "event_id": "EP_CUSTOM_0002",
+          "event_id": "EP_CUSTOM_0003",
           "analysis_id": "CUSTOM_ENDPOINT_001",
           "action": "experiment_profile_recovered",
           "target": "raw/filesystem/experiments/FG_Run_1796841894113513700_5940/Experiment_Profile.json",
@@ -1147,12 +1183,21 @@
         "source_locator": "Dropped files row 6"
       },
       "experiment_relative_path": "fg_artifactvault/advanced_evidence/project_nebula_report.txt",
-      "status": "Unverified",
-      "reason": "No recovered endpoint file matched the experiment-relative path.",
-      "endpoint_evidence": [],
+      "status": "Partially verified",
+      "reason": "A file was recovered at the same experiment-relative path in the endpoint run. This supports file presence across runs. The modification and the process responsible remain unresolved.",
+      "endpoint_evidence": [
+        {
+          "event_id": "EP_CUSTOM_0012",
+          "analysis_id": "CUSTOM_ENDPOINT_001",
+          "action": "recovered_file_artifact_observed",
+          "target": "raw/filesystem/experiments/FG_Run_1796841894113513700_5940/FG_ArtifactVault/Advanced_Evidence/Project_Nebula_Report.txt",
+          "source_file": "raw/filesystem/experiments/FG_Run_1796841894113513700_5940/FG_ArtifactVault/Advanced_Evidence/Project_Nebula_Report.txt",
+          "source_locator": "file"
+        }
+      ],
       "category": "filesystem",
-      "confidence_score": 0,
-      "confidence_reason": "No recovered endpoint file matched the experiment-relative path."
+      "confidence_score": 50,
+      "confidence_reason": "A file recovered in a separate endpoint run matched the experiment-relative path, supporting artifact presence."
     },
     {
       "sandbox": {
@@ -1280,7 +1325,7 @@
       "reason": "A file was recovered at the same experiment-relative path in the endpoint run. This supports file presence across runs. The modification and the process responsible remain unresolved.",
       "endpoint_evidence": [
         {
-          "event_id": "EP_CUSTOM_0003",
+          "event_id": "EP_CUSTOM_0002",
           "analysis_id": "CUSTOM_ENDPOINT_001",
           "action": "experiment_summary_recovered",
           "target": "raw/filesystem/experiments/FG_Run_1796841894113513700_5940/Experiment_Summary.json",
@@ -1472,12 +1517,21 @@
         "source_locator": "Part 4.6 Files, record 2"
       },
       "experiment_relative_path": "fg_artifactvault/operation_bluetrace.txt",
-      "status": "Unverified",
-      "reason": "No recovered endpoint file matched the experiment-relative path.",
-      "endpoint_evidence": [],
+      "status": "Partially verified",
+      "reason": "A file was recovered at the same experiment-relative path in the endpoint run. This supports file presence across runs. The modification and the process responsible remain unresolved.",
+      "endpoint_evidence": [
+        {
+          "event_id": "EP_CUSTOM_0014",
+          "analysis_id": "CUSTOM_ENDPOINT_001",
+          "action": "recovered_file_artifact_observed",
+          "target": "raw/filesystem/experiments/FG_Run_1796841894113513700_5940/FG_ArtifactVault/Operation_BlueTrace.txt",
+          "source_file": "raw/filesystem/experiments/FG_Run_1796841894113513700_5940/FG_ArtifactVault/Operation_BlueTrace.txt",
+          "source_locator": "file"
+        }
+      ],
       "category": "filesystem",
-      "confidence_score": 0,
-      "confidence_reason": "No recovered endpoint file matched the experiment-relative path."
+      "confidence_score": 50,
+      "confidence_reason": "A file recovered in a separate endpoint run matched the experiment-relative path, supporting artifact presence."
     },
     {
       "sandbox": {
