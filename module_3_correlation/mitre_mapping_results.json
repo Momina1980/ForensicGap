@@ -1,0 +1,147 @@
+{
+  "cases": [
+    {
+      "case_id": "FG_CUSTOM_001",
+      "mapped_sandbox_observation_count": 0,
+      "techniques": []
+    },
+    {
+      "case_id": "FG_SYSINTERNALS_001",
+      "mapped_sandbox_observation_count": 9,
+      "techniques": [
+        {
+          "technique_id": "T1012",
+          "technique_name": "Query Registry",
+          "sandbox_observations": [
+            {
+              "sandbox_event_id": "SYS_HTML_BEH_002",
+              "behavior": "Checks Windows Trust Settings",
+              "mapping_source": "ANY.RUN",
+              "source_file": "anyrun/reports/8e1a02c1-e5e0-453d-9a1c-2d372662a1e3.report.html",
+              "source_locator": "Behavior activities: Checks Windows Trust Settings",
+              "correlation_status": "Not evaluated",
+              "endpoint_evidence": []
+            },
+            {
+              "sandbox_event_id": "SYS_HTML_BEH_003",
+              "behavior": "Reads security settings of Internet Explorer",
+              "mapping_source": "ANY.RUN",
+              "source_file": "anyrun/reports/8e1a02c1-e5e0-453d-9a1c-2d372662a1e3.report.html",
+              "source_locator": "Behavior activities: Reads security settings of Internet Explorer",
+              "correlation_status": "Not evaluated",
+              "endpoint_evidence": []
+            },
+            {
+              "sandbox_event_id": "SYS_HTML_BEH_008",
+              "behavior": "Reads the software policy settings",
+              "mapping_source": "ANY.RUN",
+              "source_file": "anyrun/reports/8e1a02c1-e5e0-453d-9a1c-2d372662a1e3.report.html",
+              "source_locator": "Behavior activities: Reads the software policy settings",
+              "correlation_status": "Not evaluated",
+              "endpoint_evidence": []
+            },
+            {
+              "sandbox_event_id": "SYS_HTML_BEH_010",
+              "behavior": "Checks proxy server information",
+              "mapping_source": "ANY.RUN",
+              "source_file": "anyrun/reports/8e1a02c1-e5e0-453d-9a1c-2d372662a1e3.report.html",
+              "source_locator": "Behavior activities: Checks proxy server information",
+              "correlation_status": "Not evaluated",
+              "endpoint_evidence": []
+            },
+            {
+              "sandbox_event_id": "SYS_HTML_BEH_012",
+              "behavior": "Reads the computer name",
+              "mapping_source": "ANY.RUN",
+              "source_file": "anyrun/reports/8e1a02c1-e5e0-453d-9a1c-2d372662a1e3.report.html",
+              "source_locator": "Behavior activities: Reads the computer name",
+              "correlation_status": "Not evaluated",
+              "endpoint_evidence": []
+            },
+            {
+              "sandbox_event_id": "SYS_HTML_BEH_013",
+              "behavior": "Checks supported languages",
+              "mapping_source": "ANY.RUN",
+              "source_file": "anyrun/reports/8e1a02c1-e5e0-453d-9a1c-2d372662a1e3.report.html",
+              "source_locator": "Behavior activities: Checks supported languages",
+              "correlation_status": "Not evaluated",
+              "endpoint_evidence": []
+            },
+            {
+              "sandbox_event_id": "SYS_HTML_BEH_014",
+              "behavior": "Reads the machine GUID from the registry",
+              "mapping_source": "ANY.RUN",
+              "source_file": "anyrun/reports/8e1a02c1-e5e0-453d-9a1c-2d372662a1e3.report.html",
+              "source_locator": "Behavior activities: Reads the machine GUID from the registry",
+              "correlation_status": "Not evaluated",
+              "endpoint_evidence": []
+            }
+          ]
+        },
+        {
+          "technique_id": "T1059.003",
+          "technique_name": "Windows Command Shell",
+          "sandbox_observations": [
+            {
+              "sandbox_event_id": "SYS_HTML_BEH_004",
+              "behavior": "Starts CMD.EXE for commands execution",
+              "mapping_source": "ANY.RUN",
+              "source_file": "anyrun/reports/8e1a02c1-e5e0-453d-9a1c-2d372662a1e3.report.html",
+              "source_locator": "Behavior activities: Starts CMD.EXE for commands execution",
+              "correlation_status": "Not evaluated",
+              "endpoint_evidence": []
+            }
+          ]
+        },
+        {
+          "technique_id": "T1082",
+          "technique_name": "System Information Discovery",
+          "sandbox_observations": [
+            {
+              "sandbox_event_id": "SYS_HTML_BEH_012",
+              "behavior": "Reads the computer name",
+              "mapping_source": "ANY.RUN",
+              "source_file": "anyrun/reports/8e1a02c1-e5e0-453d-9a1c-2d372662a1e3.report.html",
+              "source_locator": "Behavior activities: Reads the computer name",
+              "correlation_status": "Not evaluated",
+              "endpoint_evidence": []
+            },
+            {
+              "sandbox_event_id": "SYS_HTML_BEH_013",
+              "behavior": "Checks supported languages",
+              "mapping_source": "ANY.RUN",
+              "source_file": "anyrun/reports/8e1a02c1-e5e0-453d-9a1c-2d372662a1e3.report.html",
+              "source_locator": "Behavior activities: Checks supported languages",
+              "correlation_status": "Not evaluated",
+              "endpoint_evidence": []
+            },
+            {
+              "sandbox_event_id": "SYS_HTML_BEH_014",
+              "behavior": "Reads the machine GUID from the registry",
+              "mapping_source": "ANY.RUN",
+              "source_file": "anyrun/reports/8e1a02c1-e5e0-453d-9a1c-2d372662a1e3.report.html",
+              "source_locator": "Behavior activities: Reads the machine GUID from the registry",
+              "correlation_status": "Not evaluated",
+              "endpoint_evidence": []
+            }
+          ]
+        },
+        {
+          "technique_id": "T1614",
+          "technique_name": "System Location Discovery",
+          "sandbox_observations": [
+            {
+              "sandbox_event_id": "SYS_HTML_BEH_015",
+              "behavior": "Process checks computer location settings",
+              "mapping_source": "ANY.RUN",
+              "source_file": "anyrun/reports/8e1a02c1-e5e0-453d-9a1c-2d372662a1e3.report.html",
+              "source_locator": "Behavior activities: Process checks computer location settings",
+              "correlation_status": "Not evaluated",
+              "endpoint_evidence": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
