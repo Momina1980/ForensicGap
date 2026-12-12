@@ -1,0 +1,423 @@
+{
+  "cases": [
+    {
+      "case_id": "FG_CUSTOM_001",
+      "sandbox_observation_count": 107,
+      "status_counts": {
+        "Partially verified": 18,
+        "Unverified": 58,
+        "Not evaluated": 31
+      },
+      "endpoint_sample_identity": {
+        "status": "approved_reference_hash",
+        "source": null,
+        "verification_basis": "approved_reference",
+        "recorded_sha256": "d7b75e23eae7a78c0141ad179b79ff2eca28b0ca750f1abf5cb1ed06314d7f8a",
+        "reference_sha256": "d7b75e23eae7a78c0141ad179b79ff2eca28b0ca750f1abf5cb1ed06314d7f8a",
+        "identity_evidence": null,
+        "time_basis": null
+      },
+      "network_coverage": null,
+      "gap_groups": [
+        {
+          "category": "filesystem",
+          "status": "Partially verified",
+          "reason": "A file was recovered at the same experiment-relative path in the endpoint run. This supports file presence across runs. The modification and the process responsible remain unresolved.",
+          "gap_type": "partial_artifact_support",
+          "observation_count": 18,
+          "sandbox_event_ids": [
+            "AR-FS-001",
+            "AR-FS-002",
+            "AR-FS-004",
+            "AR-FS-006",
+            "AR-FS-007",
+            "AR-FS-008",
+            "AR-FS-009",
+            "AR-FS-010",
+            "AR-FS-011",
+            "AR-FS-012",
+            "AR-FS-014",
+            "AR-DROP-001",
+            "AR-DROP-003",
+            "AR-DROP-004",
+            "AR-DROP-007",
+            "AR-DROP-008",
+            "AR-DROP-009",
+            "TR-W10-010"
+          ]
+        },
+        {
+          "category": "filesystem",
+          "status": "Unverified",
+          "reason": "No recovered endpoint file matched the experiment-relative path.",
+          "gap_type": "no_matching_endpoint_candidate",
+          "observation_count": 12,
+          "sandbox_event_ids": [
+            "AR-FS-003",
+            "AR-FS-005",
+            "AR-FS-013",
+            "AR-FS-015",
+            "AR-DROP-002",
+            "AR-DROP-005",
+            "AR-DROP-006",
+            "TR-W10-009",
+            "TR-W10-011",
+            "TR-W10-012",
+            "TR-W10-013",
+            "TR-W10-014"
+          ]
+        },
+        {
+          "category": "registry",
+          "status": "Unverified",
+          "reason": "No exact registry key and value candidate was found.",
+          "gap_type": "no_matching_endpoint_candidate",
+          "observation_count": 30,
+          "sandbox_event_ids": [
+            "AR-REG-001",
+            "AR-REG-002",
+            "AR-REG-003",
+            "AR-REG-004",
+            "AR-REG-005",
+            "AR-REG-006",
+            "AR-REG-007",
+            "AR-REG-008",
+            "AR-REG-009",
+            "AR-REG-010",
+            "AR-REG-011",
+            "AR-REG-012",
+            "AR-REG-013",
+            "AR-REG-014",
+            "AR-REG-015",
+            "AR-REG-016",
+            "AR-REG-017",
+            "AR-REG-018",
+            "AR-REG-019",
+            "AR-REG-020",
+            "AR-REG-021",
+            "AR-REG-022",
+            "AR-REG-023",
+            "AR-REG-024",
+            "AR-REG-025",
+            "AR-REG-026",
+            "AR-REG-027",
+            "AR-REG-028",
+            "AR-REG-029",
+            "AR-REG-030"
+          ]
+        },
+        {
+          "category": "process",
+          "status": "Not evaluated",
+          "reason": "No matching rule has been implemented for this category.",
+          "gap_type": "rule_coverage_limit",
+          "observation_count": 15,
+          "sandbox_event_ids": [
+            "AR-PROC-1648",
+            "AR-PROC-2932",
+            "AR-PROC-3548",
+            "AR-PROC-4648",
+            "AR-PROC-4860",
+            "AR-PROC-4896",
+            "AR-PROC-5944",
+            "AR-PROC-6308",
+            "AR-PROC-6612",
+            "TR-W10-001",
+            "TR-W10-002",
+            "TR-W10-003",
+            "TR-W10-015",
+            "TR-W10-016",
+            "TR-W10-017"
+          ]
+        },
+        {
+          "category": "behavioral_indicator",
+          "status": "Not evaluated",
+          "reason": "No matching rule has been implemented for this category.",
+          "gap_type": "rule_coverage_limit",
+          "observation_count": 9,
+          "sandbox_event_ids": [
+            "AR-BEH-001",
+            "AR-BEH-002",
+            "AR-BEH-003",
+            "AR-BEH-004",
+            "AR-BEH-005",
+            "AR-BEH-006",
+            "TR-W10-004",
+            "TR-W10-005",
+            "TR-W10-006"
+          ]
+        },
+        {
+          "category": "filesystem",
+          "status": "Unverified",
+          "reason": "The sandbox target has no recognizable experiment-relative path.",
+          "gap_type": "missing_comparison_fields",
+          "observation_count": 1,
+          "sandbox_event_ids": [
+            "AR-DROP-010"
+          ]
+        },
+        {
+          "category": "network",
+          "status": "Not evaluated",
+          "reason": "No matching rule has been implemented for this category.",
+          "gap_type": "rule_coverage_limit",
+          "observation_count": 5,
+          "sandbox_event_ids": [
+            "TR-W10-007",
+            "TR-W10-008",
+            "TR-W10-033",
+            "TR-W10-034",
+            "TR-W10-035"
+          ]
+        },
+        {
+          "category": "registry",
+          "status": "Unverified",
+          "reason": "The exact-value rule requires separate key and value fields.",
+          "gap_type": "missing_comparison_fields",
+          "observation_count": 15,
+          "sandbox_event_ids": [
+            "TR-W10-018",
+            "TR-W10-019",
+            "TR-W10-020",
+            "TR-W10-021",
+            "TR-W10-022",
+            "TR-W10-023",
+            "TR-W10-024",
+            "TR-W10-025",
+            "TR-W10-026",
+            "TR-W10-027",
+            "TR-W10-028",
+            "TR-W10-029",
+            "TR-W10-030",
+            "TR-W10-031",
+            "TR-W10-032"
+          ]
+        },
+        {
+          "category": "memory",
+          "status": "Not evaluated",
+          "reason": "No matching rule has been implemented for this category.",
+          "gap_type": "rule_coverage_limit",
+          "observation_count": 2,
+          "sandbox_event_ids": [
+            "TR-MEM-001",
+            "TR-MEM-002"
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "FG_SYSINTERNALS_001",
+      "sandbox_observation_count": 113,
+      "status_counts": {
+        "Unverified": 20,
+        "Not evaluated": 93
+      },
+      "endpoint_sample_identity": {
+        "status": "unverified_reference_hash",
+        "source": null,
+        "verification_basis": "unverified_reference",
+        "recorded_sha256": "72e6d1728a546c2f3ee32c063ed09fa6ba8c46ac33b0dd2e354087c1ad26ef48",
+        "reference_sha256": "72e6d1728a546c2f3ee32c063ed09fa6ba8c46ac33b0dd2e354087c1ad26ef48",
+        "identity_evidence": {
+          "amcache_sha1": "fa1002b02fc5551e075ec44bb4ff9cc13d563dcf",
+          "reference_sha1": "fa1002b02fc5551e075ec44bb4ff9cc13d563dcf",
+          "sha1_matches_reference": true,
+          "matched_record_count": 2,
+          "source_files": [
+            "exports/amcache/20261208202543_Amcache_UnassociatedFileEntries.csv",
+            "exports/amcache/20261208203317_Amcache_UnassociatedFileEntries.csv"
+          ],
+          "limitation": "Amcache SHA-1 supports the reference identity assessment but is not an independent in-image SHA-256 verification."
+        },
+        "time_basis": "source-utc-assumed"
+      },
+      "network_coverage": {
+        "endpoint_network_labeled_rows": 0,
+        "endpoint_rows_with_destination_or_query": 0,
+        "reason": "The endpoint export has no comparable network destination or DNS query fields."
+      },
+      "gap_groups": [
+        {
+          "category": "filesystem",
+          "status": "Unverified",
+          "reason": "No exact path candidate was found in the endpoint filesystem export.",
+          "gap_type": "no_matching_endpoint_candidate",
+          "observation_count": 12,
+          "sandbox_event_ids": [
+            "SYS_FS_001",
+            "SYS_FS_002",
+            "SYS_FS_003",
+            "SYS_FS_004",
+            "SYS_FS_005",
+            "SYS_FS_006",
+            "SYS_HTML_DROP_001",
+            "SYS_HTML_DROP_002",
+            "SYS_HTML_DROP_003",
+            "SYS_HTML_DROP_004",
+            "SYS_HTML_DROP_005",
+            "SYS_HTML_DROP_006"
+          ]
+        },
+        {
+          "category": "filesystem",
+          "status": "Unverified",
+          "reason": "No exact path candidate was found in the endpoint filesystem export. The ZIP filename search also returned no candidates.",
+          "gap_type": "no_matching_endpoint_candidate",
+          "observation_count": 4,
+          "sandbox_event_ids": [
+            "SYS_FS_007",
+            "SYS_FS_008",
+            "SYS_HTML_DROP_007",
+            "SYS_HTML_DROP_008"
+          ]
+        },
+        {
+          "category": "registry",
+          "status": "Unverified",
+          "reason": "No exact key and value name candidate was found among endpoint registry records with an explicit comparable key and value name.",
+          "gap_type": "no_matching_endpoint_candidate",
+          "observation_count": 3,
+          "sandbox_event_ids": [
+            "SYS_REG_001",
+            "SYS_REG_002",
+            "SYS_REG_003"
+          ]
+        },
+        {
+          "category": "network",
+          "status": "Not evaluated",
+          "reason": "The endpoint export has no comparable network destination or DNS query fields.",
+          "gap_type": "no_comparable_endpoint_network_data",
+          "observation_count": 72,
+          "sandbox_event_ids": [
+            "SYS_HTTP_001",
+            "SYS_HTTP_002",
+            "SYS_HTTP_003",
+            "SYS_HTTP_004",
+            "SYS_HTTP_005",
+            "SYS_HTTP_006",
+            "SYS_HTTP_007",
+            "SYS_HTTP_008",
+            "SYS_CONN_001",
+            "SYS_CONN_002",
+            "SYS_CONN_003",
+            "SYS_CONN_004",
+            "SYS_CONN_005",
+            "SYS_CONN_006",
+            "SYS_CONN_007",
+            "SYS_CONN_008",
+            "SYS_CONN_009",
+            "SYS_CONN_010",
+            "SYS_CONN_011",
+            "SYS_CONN_012",
+            "SYS_CONN_013",
+            "SYS_CONN_014",
+            "SYS_CONN_015",
+            "SYS_CONN_016",
+            "SYS_CONN_017",
+            "SYS_CONN_018",
+            "SYS_CONN_019",
+            "SYS_CONN_020",
+            "SYS_CONN_021",
+            "SYS_CONN_022",
+            "SYS_CONN_023",
+            "SYS_CONN_024",
+            "SYS_CONN_025",
+            "SYS_CONN_026",
+            "SYS_CONN_027",
+            "SYS_CONN_028",
+            "SYS_CONN_029",
+            "SYS_CONN_030",
+            "SYS_CONN_031",
+            "SYS_CONN_032",
+            "SYS_CONN_033",
+            "SYS_CONN_034",
+            "SYS_CONN_035",
+            "SYS_CONN_036",
+            "SYS_CONN_037",
+            "SYS_CONN_038",
+            "SYS_CONN_039",
+            "SYS_CONN_040",
+            "SYS_DNS_001",
+            "SYS_DNS_002",
+            "SYS_DNS_003",
+            "SYS_DNS_004",
+            "SYS_DNS_005",
+            "SYS_DNS_006",
+            "SYS_DNS_007",
+            "SYS_DNS_008",
+            "SYS_DNS_009",
+            "SYS_DNS_010",
+            "SYS_DNS_011",
+            "SYS_DNS_012",
+            "SYS_DNS_013",
+            "SYS_DNS_014",
+            "SYS_DNS_015",
+            "SYS_DNS_016",
+            "SYS_DNS_017",
+            "SYS_DNS_018",
+            "SYS_DNS_019",
+            "SYS_DNS_020",
+            "SYS_DNS_021",
+            "SYS_DNS_022",
+            "SYS_DNS_023",
+            "SYS_NETTHREAT_001"
+          ]
+        },
+        {
+          "category": "process",
+          "status": "Unverified",
+          "reason": "Endpoint artifacts were checked by name and source. The historical endpoint binary's identity remains unresolved.",
+          "gap_type": "sample_identity_unresolved",
+          "observation_count": 1,
+          "sandbox_event_ids": [
+            "SYS_HTML_PROC_001"
+          ]
+        },
+        {
+          "category": "process",
+          "status": "Not evaluated",
+          "reason": "The sandbox labels this as another process and supplies no parent PID. The current rule cannot link it to SysInternals.",
+          "gap_type": "missing_process_attribution",
+          "observation_count": 6,
+          "sandbox_event_ids": [
+            "SYS_HTML_PROC_002",
+            "SYS_HTML_PROC_003",
+            "SYS_HTML_PROC_004",
+            "SYS_HTML_PROC_005",
+            "SYS_HTML_PROC_006",
+            "SYS_HTML_PROC_007"
+          ]
+        },
+        {
+          "category": "behavioral_indicator",
+          "status": "Not evaluated",
+          "reason": "This is a sandbox-reported indicator. It requires a behavior-specific comparison with endpoint evidence.",
+          "gap_type": "rule_coverage_limit",
+          "observation_count": 15,
+          "sandbox_event_ids": [
+            "SYS_HTML_BEH_001",
+            "SYS_HTML_BEH_002",
+            "SYS_HTML_BEH_003",
+            "SYS_HTML_BEH_004",
+            "SYS_HTML_BEH_005",
+            "SYS_HTML_BEH_006",
+            "SYS_HTML_BEH_007",
+            "SYS_HTML_BEH_008",
+            "SYS_HTML_BEH_009",
+            "SYS_HTML_BEH_010",
+            "SYS_HTML_BEH_011",
+            "SYS_HTML_BEH_012",
+            "SYS_HTML_BEH_013",
+            "SYS_HTML_BEH_014",
+            "SYS_HTML_BEH_015"
+          ]
+        }
+      ]
+    }
+  ]
+}
