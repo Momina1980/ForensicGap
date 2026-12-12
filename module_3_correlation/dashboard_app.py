@@ -21,17 +21,14 @@ from dashboard_data import (
     CASE_SYSINTERNALS,
     CASE_LABELS,
     TIMELINE_TABS,
-    filter_evidence_results,
     get_all_report_names,
     get_case_counts,
     get_case_identity,
     get_case_label,
     get_case_network_coverage,
     get_correlation_results,
-    get_evidence_categories,
     get_evidence_results,
     get_evidence_row_by_event_id,
-    get_evidence_verdicts,
     get_gap_groups,
     get_mitre_techniques,
     get_report_download_payload,
@@ -250,11 +247,12 @@ header[data-testid="stHeader"] { visibility: hidden; height: 0; }
 /* ------------------------------------------------------------------ */
 
 .st-key-workbench_bar {
-    background: var(--surface);
+    background: linear-gradient(112deg, #F2F7FF 0%, #FFFFFF 62%);
     border: 1px solid var(--border);
+    border-left: 5px solid var(--accent);
     border-radius: 18px;
-    padding: 16px 22px;
-    box-shadow: var(--shadow);
+    padding: 18px 22px;
+    box-shadow: 0 10px 26px -24px rgba(20, 45, 78, 0.7), var(--shadow);
     margin: 0 0 22px 0;
     min-width: 0;
 }
@@ -283,7 +281,14 @@ header[data-testid="stHeader"] { visibility: hidden; height: 0; }
     align-items: center;
     line-height: 1.5;
 }
-.wb-meta .chip { max-width: 100%; }
+.wb-meta .chip {
+    max-width: 100%;
+    padding: 4px 10px;
+    background: #E9F1FD;
+    border-color: #CFE0FA;
+    color: #2459A8 !important;
+    font-weight: 700;
+}
 .wb-right-label {
     font-size: 10.5px;
     letter-spacing: 0.16em;
@@ -293,15 +298,22 @@ header[data-testid="stHeader"] { visibility: hidden; height: 0; }
     margin: 0 0 8px 2px;
 }
 
-.st-key-case_switch [data-testid="stHorizontalBlock"] { gap: 10px !important; }
+.st-key-case_switch {
+    padding: 5px;
+    background: rgba(247, 249, 252, 0.92);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+}
+.st-key-case_switch [data-testid="stHorizontalBlock"] { gap: 12px !important; }
 .st-key-case_switch [data-testid="stButton"] button {
-    border-radius: 9px !important;
-    font-size: 13.5px !important;
-    font-weight: 600 !important;
-    padding: 10px 14px !important;
-    min-height: 42px !important;
+    border-radius: 10px !important;
+    font-size: 14px !important;
+    font-weight: 700 !important;
+    padding: 11px 14px !important;
+    min-height: 46px !important;
     line-height: 1.35 !important;
     white-space: normal !important;
+    overflow-wrap: normal !important;
     transition: background var(--transition), color var(--transition),
         border-color var(--transition) !important;
 }
@@ -311,12 +323,14 @@ header[data-testid="stHeader"] { visibility: hidden; height: 0; }
     font-size: inherit !important;
     line-height: inherit !important;
     white-space: normal !important;
-    overflow-wrap: anywhere !important;
+    overflow-wrap: normal !important;
+    word-break: normal !important;
 }
 .st-key-case_switch [data-testid="stButton"] button[kind="secondary"] {
     background: #FFFFFF !important;
     color: #26364A !important;
-    border: 1px solid var(--border) !important;
+    border: 1px solid #C8D5E5 !important;
+    box-shadow: 0 2px 5px rgba(20, 45, 78, 0.04) !important;
 }
 .st-key-case_switch [data-testid="stButton"] button[kind="secondary"]:hover {
     background: #F5F9FF !important;
@@ -324,14 +338,14 @@ header[data-testid="stHeader"] { visibility: hidden; height: 0; }
     color: #0F172A !important;
 }
 .st-key-case_switch [data-testid="stButton"] button[kind="primary"] {
-    background: #EAF2FE !important;
-    color: #0F172A !important;
-    border: 1px solid #3478E5 !important;
-    box-shadow: inset 0 -2px 0 #3478E5 !important;
+    background: #142D4E !important;
+    color: #FFFFFF !important;
+    border: 1px solid #142D4E !important;
+    box-shadow: 0 5px 12px -7px rgba(20, 45, 78, 0.85) !important;
 }
 .st-key-case_switch [data-testid="stButton"] button[kind="primary"]:hover {
-    background: #E1ECFD !important;
-    border-color: #2E6BD4 !important;
+    background: #1B3D67 !important;
+    border-color: #1B3D67 !important;
 }
 
 /* ------------------------------------------------------------------ */
@@ -397,7 +411,6 @@ header[data-testid="stHeader"] { visibility: hidden; height: 0; }
 }
 .card-sub { font-size: 14px; color: var(--muted); margin-top: 3px; line-height: 1.5; }
 
-.st-key-evidence_filters,
 .st-key-evidence_table_card,
 .st-key-timeline_filters,
 .st-key-download_card,
@@ -637,6 +650,8 @@ header[data-testid="stHeader"] { visibility: hidden; height: 0; }
     border-radius: 12px;
     margin-top: 10px;
 }
+/* Keep dense evidence/timeline columns readable; the wrapper scrolls on narrow layouts. */
+.table-scroll table.fg-table { min-width: 1120px; }
 table.fg-table {
     width: 100%;
     table-layout: fixed;
@@ -798,15 +813,20 @@ table.fg-table {
 }
 .stTabs [data-baseweb="tab"] {
     height: auto;
-    padding: 9px 16px;
+    padding: 10px 17px;
     border-radius: 9px 9px 0 0;
-    font-size: 13.5px;
+    font-size: 14px;
     font-weight: 600;
-    color: var(--muted);
+    color: #475569 !important;
+    opacity: 1 !important;
     transition: background var(--transition), color var(--transition);
 }
-.stTabs [data-baseweb="tab"]:hover { color: var(--accent); background: #EFF5FE; }
-.stTabs [aria-selected="true"] { color: var(--accent) !important; background: #E9F1FD !important; }
+.stTabs [data-baseweb="tab"] p { color: inherit !important; opacity: 1 !important; }
+.stTabs [data-baseweb="tab"]:hover { color: #2459A8 !important; background: #EFF5FE; }
+.stTabs [data-baseweb="tab"][aria-selected="true"] {
+    color: #1E5FBF !important;
+    background: #E9F1FD !important;
+}
 .stTabs [data-baseweb="tab-panel"] { padding-top: 14px; }
 
 .filter-note { padding: 2px 2px 0 4px; }
@@ -819,7 +839,14 @@ table.fg-table {
 }
 .filter-note .fn-text { font-size: 14px; color: var(--text); margin-top: 4px; line-height: 1.5; }
 
-.page-info { font-size: 13.5px; color: var(--muted); padding-top: 9px; }
+.page-info {
+    display: flex;
+    align-items: center;
+    min-height: 46px;
+    font-size: 14px;
+    color: #475569;
+    padding: 0 4px;
+}
 .page-info strong { color: var(--text-strong); }
 
 .assumed-banner {
@@ -933,12 +960,22 @@ table.fg-table {
 }
 [data-baseweb="select"] > div,
 .stTextInput input {
-    border-color: var(--border) !important;
+    border: 1px solid #DCE5F0 !important;
     border-radius: 9px !important;
-    background: #FFFFFF !important;
-    color: var(--text) !important;
+    background-color: #FFFFFF !important;
+    color: #26364A !important;
     font-size: 14px !important;
+    box-shadow: none !important;
 }
+[data-baseweb="select"] > div > div { background: transparent !important; color: #26364A !important; }
+[data-baseweb="select"] input { color: #26364A !important; }
+[data-baseweb="popover"], [role="listbox"] {
+    background: #FFFFFF !important;
+    color: #26364A !important;
+    border-color: #DCE5F0 !important;
+}
+[role="option"] { background: #FFFFFF !important; color: #26364A !important; }
+[role="option"]:hover { background: #EFF5FE !important; color: #142D4E !important; }
 [data-baseweb="select"] > div:hover { border-color: var(--accent-2) !important; }
 .stTextInput input:focus {
     border-color: var(--accent) !important;
@@ -965,20 +1002,21 @@ table.fg-table {
 .stDownloadButton > button {
     width: 100% !important;
     justify-content: flex-start !important;
-    background: #FFFFFF !important;
-    color: var(--text-strong) !important;
-    border: 1px solid #C7D8EE !important;
+    background: #142D4E !important;
+    color: #FFFFFF !important;
+    border: 1px solid #142D4E !important;
     border-radius: 9px !important;
-    font-size: 12.5px !important;
+    font-size: 13.5px !important;
     font-weight: 600 !important;
     padding: 9px 12px !important;
     transition: background var(--transition), border-color var(--transition),
         color var(--transition), transform var(--transition) !important;
 }
+.stDownloadButton > button p { color: inherit !important; }
 .stDownloadButton > button:hover {
-    background: #E9F1FD !important;
-    border-color: var(--accent) !important;
-    color: #1E4E9C !important;
+    background: #1B3D67 !important;
+    border-color: #3478E5 !important;
+    color: #FFFFFF !important;
     transform: translateY(-1px);
 }
 
@@ -1475,57 +1513,25 @@ def build_category_card_html() -> str:
 def render_evidence_comparison() -> None:
     page_header("Evidence Comparison")
 
-    with st.container(key="evidence_filters"):
-        search_col, category_col, verdict_col = st.columns([2.4, 1.2, 1.2], gap="medium")
-        with search_col:
-            search_text = st.text_input(
-                "Search observations",
-                placeholder="Event ID, target, action, source file...",
-                key=f"ev_search_{case_id}",
-            )
-        with category_col:
-            category_options = ["All"] + get_evidence_categories(case_id)
-            category = st.selectbox(
-                "Category",
-                options=category_options,
-                index=0,
-                key=f"ev_category_{case_id}",
-            )
-        with verdict_col:
-            verdict_options = ["All"] + get_evidence_verdicts(case_id)
-            verdict = st.selectbox(
-                "Verdict",
-                options=verdict_options,
-                index=0,
-                key=f"ev_verdict_{case_id}",
-            )
-
-    filtered_rows = filter_evidence_results(
-        case_id,
-        search_text=search_text,
-        category=None if category == "All" else category,
-        verdict=None if verdict == "All" else verdict,
-    )
-
     st.markdown(
-        f'<div class="result-line">Showing <strong>{len(filtered_rows)}</strong> '
-        f"of <strong>{len(evidence_rows)}</strong> observations "
+        f'<div class="result-line">Showing all <strong>{len(evidence_rows)}</strong> '
+        "committed observations "
         f"for {chip(case_label, 'chip-plain')}</div>",
         unsafe_allow_html=True,
     )
 
-    if not filtered_rows:
+    if not evidence_rows:
         st.markdown(
             empty_state(
-                "No observations match the current filters",
-                "Adjust the search text, category, or verdict filters to widen the result set.",
+                "No observations are available",
+                "The committed correlation report contains no observation rows for this case.",
             ),
             unsafe_allow_html=True,
         )
         return
 
     table_rows: List[str] = []
-    for row in filtered_rows:
+    for row in evidence_rows:
         sandbox = row.get("sandbox") or {}
         confidence = row.get("confidence_score")
         table_rows.append(
@@ -1542,14 +1548,14 @@ def render_evidence_comparison() -> None:
     with st.container(key="evidence_table_card"):
         st.markdown(
             '<div class="card-title">Observations</div>'
-            '<div class="card-sub">Searchable, filterable correlation rows. Scroll the table to browse.</div>',
+            '<div class="card-sub">Committed correlation rows. Scroll the table horizontally and vertically to browse.</div>',
             unsafe_allow_html=True,
         )
         st.markdown(
             html_table(
                 ["Event ID", "Category", "Action", "Verdict", "Confidence", "Target"],
                 table_rows,
-                widths=["13%", "12%", "17%", "14%", "9%", "35%"],
+                widths=["13%", "12%", "17%", "14%", "11%", "33%"],
             ),
             unsafe_allow_html=True,
         )
@@ -1561,7 +1567,7 @@ def render_evidence_comparison() -> None:
 
     event_ids = [
         str((row.get("sandbox") or {}).get("event_id"))
-        for row in filtered_rows
+        for row in evidence_rows
         if (row.get("sandbox") or {}).get("event_id")
     ]
     selected_event_id = st.selectbox(
@@ -1913,23 +1919,23 @@ def render_timeline_tab(tab_name: str, events: List[Dict[str, Any]]) -> None:
         return
 
     key_base = f"tl_{case_id}_{tab_name.lower()}"
-    size_col, info_col = st.columns([1, 3], gap="medium")
-    with size_col:
-        page_size = st.selectbox(
-            "Rows per page",
-            options=[15, 25, 50, 100],
-            index=1,
-            key=f"{key_base}_size",
-        )
-
     total_items = len(events)
-    total_pages = max(1, -(-total_items // page_size))
     page_key = f"{key_base}_page"
+
+    size_col, info_col, prev_col, next_col = st.columns(
+        [1.25, 3.25, 1, 1], gap="small", vertical_alignment="bottom"
+    )
+    page_size = size_col.selectbox(
+        "Rows per page",
+        options=[15, 25, 50, 100],
+        index=1,
+        key=f"{key_base}_size",
+    )
+    total_pages = max(1, -(-total_items // page_size))
     if page_key not in st.session_state:
         st.session_state[page_key] = 1
     page = max(1, min(int(st.session_state[page_key]), total_pages))
 
-    control_info, prev_col, next_col = st.columns([3, 1, 1], gap="small")
     if prev_col.button("Previous", key=f"{key_base}_prev", disabled=page <= 1, use_container_width=True):
         page -= 1
     if next_col.button("Next", key=f"{key_base}_next", disabled=page >= total_pages, use_container_width=True):
@@ -1940,7 +1946,7 @@ def render_timeline_tab(tab_name: str, events: List[Dict[str, Any]]) -> None:
     page_items, total_items, total_pages, start_index, end_index = paginate_events(
         events, page, page_size
     )
-    control_info.markdown(
+    info_col.markdown(
         f'<div class="page-info">Showing <strong>{start_index + 1}-{end_index}</strong> '
         f"of <strong>{total_items}</strong> events &middot; page {page} of {total_pages}</div>",
         unsafe_allow_html=True,
