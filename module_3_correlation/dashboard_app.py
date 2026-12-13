@@ -590,48 +590,8 @@ header[data-testid="stHeader"] { visibility: hidden; height: 0; }
     overflow: hidden;
 }
 
-.lim-panel {
-    margin-top: 16px;
-    background: #FDF6E8;
-    border: 1px solid #F2D9A8;
-    border-radius: 12px;
-    padding: 15px 18px 14px 18px;
-}
-.lim-title {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    font-size: 11px;
-    letter-spacing: 0.12em;
-    text-transform: uppercase;
-    font-weight: 800;
-    color: #8A5A12;
-    margin-bottom: 9px;
-}
-.lim-dot {
-    width: 18px;
-    height: 18px;
-    border-radius: 50%;
-    background: #E9A23B;
-    color: #FFFFFF;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 12px;
-    font-weight: 800;
-    flex: 0 0 auto;
-}
-.lim-panel ul { margin: 0; padding-left: 18px; }
-.lim-panel li {
-    font-size: 14px;
-    line-height: 1.65;
-    color: #7A5310;
-    margin-bottom: 7px;
-}
-.lim-panel li:last-child { margin-bottom: 0; }
-
 /* ------------------------------------------------------------------ */
-/* Tables                                                             */
+                    /* Tables                                                             */
 /* ------------------------------------------------------------------ */
 
 .table-scroll {
@@ -642,6 +602,10 @@ header[data-testid="stHeader"] { visibility: hidden; height: 0; }
     border-radius: 12px;
     margin-top: 10px;
 }
+.table-scroll table.fg-table {
+    min-width: 1120px;
+    width: 100%;
+}
 .table-plain {
     max-width: 100%;
     overflow-x: auto;
@@ -651,7 +615,6 @@ header[data-testid="stHeader"] { visibility: hidden; height: 0; }
     margin-top: 10px;
 }
 /* Keep dense evidence/timeline columns readable; the wrapper scrolls on narrow layouts. */
-.table-scroll table.fg-table { min-width: 1120px; }
 table.fg-table {
     width: 100%;
     table-layout: fixed;
@@ -659,6 +622,7 @@ table.fg-table {
     border-spacing: 0;
     font-size: 14px;
     color: var(--text);
+    min-width: 0;
 }
 .fg-table thead th {
     position: sticky;
@@ -804,7 +768,7 @@ table.fg-table {
 }
 
 /* ------------------------------------------------------------------ */
-/* Tabs & filters                                                     */
+                    /* Tabs & filters                                                     */
 /* ------------------------------------------------------------------ */
 
 .stTabs [data-baseweb="tab-list"] {
@@ -817,7 +781,7 @@ table.fg-table {
     border-radius: 9px 9px 0 0;
     font-size: 14px;
     font-weight: 600;
-    color: #475569 !important;
+    color: var(--muted) !important;
     opacity: 1 !important;
     transition: background var(--transition), color var(--transition);
 }
@@ -843,9 +807,11 @@ table.fg-table {
     display: flex;
     align-items: center;
     min-height: 46px;
-    font-size: 14px;
-    color: #475569;
-    padding: 0 4px;
+    font-size: 13px;
+    color: var(--muted);
+    padding: 0 8px;
+    letter-spacing: 0.02em;
+    gap: 4px;
 }
 .page-info strong { color: var(--text-strong); }
 
@@ -879,7 +845,37 @@ table.fg-table {
 }
 
 /* ------------------------------------------------------------------ */
-/* Reports                                                            */
+                    /* Expanders                                                          */
+/* ------------------------------------------------------------------ */
+
+section[data-testid="stExpander"] {
+    background: #FFFFFF !important;
+    border: 1px solid var(--border) !important;
+    border-radius: var(--radius) !important;
+}
+section[data-testid="stExpander"] summary {
+    font-size: 14px !important;
+    font-weight: 600 !important;
+    color: var(--text-strong) !important;
+    padding: 12px 16px !important;
+}
+section[data-testid="stExpander"] details > summary::before {
+    content: "" !important;
+}
+section[data-testid="stExpander"] .streamlit-expanderContent {
+    background: #FFFFFF !important;
+    border-top: 1px solid var(--border) !important;
+    border-radius: 0 var(--radius) var(--radius) !important;
+    padding: 12px 16px !important;
+    color: var(--text) !important;
+}
+section[data-testid="stExpander"] hr {
+    border-color: var(--border) !important;
+    margin: 0.5rem 0 !important;
+}
+
+/* ------------------------------------------------------------------ */
+                    /* Reports                                                            */
 /* ------------------------------------------------------------------ */
 
 .report-card {
@@ -1340,103 +1336,17 @@ def render_overview() -> None:
         for label, count, color in segments
     )
 
-    limitations = build_limitations_html()
     st.markdown(
         '<div class="card">'
-        '<div class="card-title">Correlation Breakdown &amp; Limitations</div>'
+        '<div class="card-title">Correlation Breakdown</div>'
         '<div class="card-sub">Verdict distribution across the committed correlation report.</div>'
         f'<div class="stack-wrap"><div class="stack-legend">{legend}</div>'
         f'<div class="stack-bar">{bar_segments}</div></div>'
-        f"{limitations}"
         "</div>",
         unsafe_allow_html=True,
     )
 
     st.markdown(build_category_card_html(), unsafe_allow_html=True)
-
-
-def build_limitations_html() -> str:
-    items: List[str] = []
-
-    identity_status = identity.get("status")
-    verification_basis = identity.get("verification_basis")
-    recorded_hash = identity.get("recorded_sha256")
-    reference_hash = identity.get("reference_sha256")
-
-    if identity_status or verification_basis:
-        items.append(
-            "Sample identity "
-            + chip(identity_status, "chip-accent")
-            + " with verification basis "
-            + chip(verification_basis)
-            + "."
-        )
-
-    if recorded_hash and reference_hash and recorded_hash == reference_hash:
-        if str(identity_status or "").startswith("approved"):
-            items.append(
-                "Recorded SHA-256 matches the approved reference hash: "
-                + chip(recorded_hash, "chip-hash")
-                + "."
-            )
-        else:
-            items.append(
-                "Recorded SHA-256 equals the reference value: "
-                + chip(recorded_hash, "chip-hash")
-                + ". The reference identity itself remains unverified."
-            )
-    else:
-        if recorded_hash:
-            items.append(
-                "Recorded SHA-256: " + chip(recorded_hash, "chip-hash") + "."
-            )
-        if reference_hash:
-            items.append(
-                "Reference SHA-256: " + chip(reference_hash, "chip-hash") + "."
-            )
-
-    identity_evidence = identity.get("identity_evidence")
-    if isinstance(identity_evidence, dict):
-        if identity_evidence.get("sha1_matches_reference"):
-            items.append(
-                "Amcache SHA-1 matches the reference: "
-                + chip(identity_evidence.get("amcache_sha1"), "chip-hash")
-                + "."
-            )
-        limitation_text = identity_evidence.get("limitation")
-        if limitation_text:
-            items.append(esc(limitation_text))
-
-    time_basis = identity.get("time_basis")
-    if not time_basis and isinstance(network_coverage, dict):
-        time_basis = network_coverage.get("time_basis")
-
-    if time_basis == "source-utc-assumed":
-        items.append(
-            "Endpoint timestamps are labelled "
-            + chip("Assumed UTC", "chip-warn")
-            + " ("
-            + chip(time_basis)
-            + "). The collection timezone must be confirmed before a timeline is published."
-        )
-    elif time_basis:
-        items.append("Timeline time basis: " + chip(time_basis) + ".")
-
-    if isinstance(network_coverage, dict) and network_coverage.get("reason"):
-        items.append("Network coverage: " + esc(network_coverage.get("reason")))
-
-    items.append(
-        "Collection gaps for Procmon, MFT/USN, Prefetch/Amcache, browser, memory, and "
-        "persistence telemetry are reported as gaps, not as evidence of absence."
-    )
-
-    bullets = "".join(f"<li>{item}</li>" for item in items)
-    return (
-        '<div class="lim-panel">'
-        '<div class="lim-title"><span class="lim-dot">!</span>'
-        "Evidence Limitations &amp; Collection Gaps</div>"
-        f"<ul>{bullets}</ul></div>"
-    )
 
 
 def build_category_card_html() -> str:
